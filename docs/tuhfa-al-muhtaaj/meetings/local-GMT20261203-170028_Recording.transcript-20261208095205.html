@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kitab al-Waqf: Conditions of Waqf (Tuhfa) + Fiqh Academy: Scientific Projects & Recommendations - December 3, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { background: #fafaf9; color: #37352f; color-scheme: light; }
+      body {
+        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+        color: #37352f;
+        background: #fafaf9;
+      }
+
+      /* ── Site Header ── */
+      .site-header {
+        background: #0a1530;
+        padding: 0 32px;
+        height: 56px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .site-header a {
+        color: #a4a0c8;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: color 0.12s;
+      }
+      .site-header a:hover { color: #ffffff; }
+      .site-header .sep { color: #3a4a72; font-size: 14px; }
+      .site-header .current {
+        color: #d0ccf0;
+        font-size: 14px;
+        font-weight: 500;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 320px;
+      }
+
+      /* ── Page Header ── */
+      .page-header {
+        background: #0a1530;
+        padding: 36px 32px 48px;
+        border-bottom: 1px solid #1a2a52;
+      }
+      .page-header-inner {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .page-header h1 {
+        font-size: clamp(22px, 3.5vw, 32px);
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+        color: #ffffff;
+        margin-bottom: 12px;
+      }
+      .session-meta {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .meta-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 12px;
+        font-weight: 500;
+        color: #a4a0c8;
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(255,255,255,0.10);
+        border-radius: 9999px;
+        padding: 3px 10px;
+      }
+
+      /* ── Content ── */
+      .content-wrapper {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 32px 80px;
+      }
+
+      /* Markdown content typography */
+      .summary-content {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #37352f;
+      }
+      .summary-content h1 {
+        font-size: 26px;
+        font-weight: 600;
+        letter-spacing: -0.3px;
+        color: #1a1a1a;
+        margin-top: 2.2em;
+        margin-bottom: 0.7em;
+        padding-bottom: 0.3em;
+        border-bottom: 2px solid #e5e3df;
+      }
+      .summary-content h2 {
+        font-size: 21px;
+        font-weight: 600;
+        letter-spacing: -0.2px;
+        color: #1a1a1a;
+        margin-top: 2em;
+        margin-bottom: 0.6em;
+        padding-bottom: 0.25em;
+        border-bottom: 1px solid #e5e3df;
+      }
+      .summary-content h3 {
+        font-size: 18px;
+        font-weight: 600;
+        color: #1a1a1a;
+        margin-top: 1.6em;
+        margin-bottom: 0.5em;
+      }
+      .summary-content h4 {
+        font-size: 15px;
+        font-weight: 600;
+        color: #5d5b54;
+        margin-top: 1.4em;
+        margin-bottom: 0.4em;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .summary-content p {
+        margin: 1em 0;
+      }
+      .summary-content ul,
+      .summary-content ol {
+        margin: 1em 0;
+        padding-left: 1.8em;
+      }
+      .summary-content li {
+        margin: 0.45em 0;
+      }
+      .summary-content strong {
+        font-weight: 600;
+        color: #1a1a1a;
+      }
+      .summary-content em {
+        color: #5d5b54;
+      }
+      .summary-content blockquote {
+        border-left: 3px solid #5645d4;
+        padding: 0.6em 0 0.6em 1.2em;
+        margin: 1.2em 0;
+        color: #5d5b54;
+        background: #f4f0fc;
+        border-radius: 0 8px 8px 0;
+      }
+      .summary-content hr {
+        border: none;
+        border-top: 2px solid #e5e3df;
+        margin: 2.5em 0;
+      }
+      .summary-content code {
+        background: #f0eeec;
+        padding: 0.1em 0.35em;
+        border-radius: 4px;
+        font-size: 0.9em;
+        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+      }
+      .summary-content pre {
+        background: #f0eeec;
+        padding: 1.2em;
+        border-radius: 8px;
+        overflow-x: auto;
+        margin: 1.2em 0;
+      }
+      .summary-content pre code {
+        background: none;
+        padding: 0;
+      }
+      /* first h1/h2 shouldn't have a huge top margin */
+      .summary-content > h1:first-child,
+      .summary-content > h2:first-child,
+      .summary-content > h3:first-child {
+        margin-top: 0;
+      }
+
+      /* ── Footer ── */
+      footer {
+        border-top: 1px solid #e5e3df;
+        padding: 28px 32px;
+        text-align: center;
+        font-size: 13px;
+        color: #a4a097;
+      }
+
+      @media (max-width: 560px) {
+        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
+        .content-wrapper { padding-left: 20px; padding-right: 20px; }
+        .site-header .current { max-width: 160px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="site-header">
+      <a href="../../index.html">Islamic Learning Materials</a>
+      <span class="sep">/</span>
+      <a href="../index.html">Sessions</a>
+      <span class="sep">/</span>
+      <span class="current">Kitab al-Waqf: Conditions of Waqf (Tuhfa) + Fiqh Academy: Scientific Projects & Recommendations - December 3, 2026</span>
+    </header>
+
+    <div class="page-header">
+      <div class="page-header-inner">
+        <h1>Kitab al-Waqf: Conditions of Waqf (Tuhfa) + Fiqh Academy: Scientific Projects & Recommendations - December 3, 2026</h1>
+        <div class="session-meta">
+          <span class="meta-chip">📅 2026-12-03</span>
+          
+          <span class="meta-chip">🕐 17:00</span>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="summary-content"><h2>Overview</h2>
+<p><strong>Book 1 (Tuhfat al-Muhtaj, Kitab al-Waqf, the conditions of waqf):</strong> the class covers the conditions of waqf (perpetuity, immediacy and naming the beneficiary): why a time-limited waqf, a waqf on an unspecified beneficiary, or a conditional waqf is invalid; the exceptions where it is tied to death or resembles manumission; the waqif's own conditions (which are followed unless against the Shari'a, e.g. celibacy for students), the conditions on renting, necessity overriding them, and rotation (muhaya'a) of residence. <strong>Book 2 (Fatawa al-Majma' al-Fiqhi al-Islami al-Duwali, International Islamic Fiqh Academy, Third Session, Amman, October 1986):</strong> Resolution 24 (12/3) on the Academy's scientific projects and Resolution 25 (13/3) on the session's recommendations (relief programs, Zakat funds, Al-Aqsa and unity, separating research from fatwa), with a discussion of the Academy's projects. A short Q&A on a fitness wristband or ring and the state of ihram, and a note on class timing, close the session.</p>
+<hr>
+<h2>Book 1: Tuhfat al-Muhtaj, Kitab al-Waqf</h2>
+<h3>1. Perpetuity, Immediacy and Naming the Beneficiary</h3>
+<p><em>(Having finished the four pillars, the author turns to the conditions: perpetuity (ta'bid), immediacy (tanjiz), and a specified beneficiary.)</em></p>
+<ul>
+<li><strong>Perpetuity:</strong> "I endowed this on the poor for a year" is void since the wording rests on perpetuity. But "I made it a mosque for a year" is a valid perpetual waqf (as Imam al-Haramayn said); the time limit is disregarded, as in al-Zarkashi's discussion of a limit that cannot be exceeded.</li>
+<li><strong>If he says only "I endowed" and does not name the beneficiary,</strong> or names a beneficiary who cannot exist, the waqf is void on the relied-upon view, even if he says "for Allah" (Ibn Hajar, al-Nihaya, al-Mughni, Shaykh al-Islam). Al-Subki and Ba Makhrama (the grandson) hold it valid if he says "for Allah," spent on pious purposes. The teacher read <em>Bughyat al-Mustarshidin</em>: Ibn Hajar rejects validity, distinguishing it from "in the way of Allah" (which has a known beneficiary), and Ba Makhrama validates it like a bequest. The teacher said the two views agree on validity and differ on whether he must designate a beneficiary afterward, and that the wording "he then designates" comes from <em>Sharh al-Rawd</em>.</li>
+<li><strong>"I endowed it on a group"</strong> without specifying who is void; "on whom I wish" or "whom Allah wishes" is void, since waqf means transferring benefit and ownership needs a specified owner (as with sales). In bequests the unspecified is valid ("I bequeath a third of mine," spent on the poor) because most bequests are for them, and bequests are broader: valid with unknown and impure things, unlike waqf.</li>
+<li><strong>Al-Adhra'i's compromise:</strong> if he intended the beneficiary and acknowledged it outwardly, it is valid. Al-Ghazzi rejected it: if one says "tariq" ("divorced") meaning his wife, it is not valid, since intention only works with a wording that can bear it, and no wording here points to a beneficiary. From this it follows that "on a group" with a specific group intended is accepted, since the wording can bear it.</li>
+<li><strong>A case the teacher mentioned:</strong> a man whose wife locked him in said to her in anger "go to your family, divorced by three" without "you." He found a source (al-Khalili) that "ruhi" (go) may take the meaning of "you" if divorce was intended, and read Ibn Hajar's rule in al-Tuhfa that a verbal indicator existed here (the feminine "ruhi"), so the sources may conflict, and he left it to be checked.</li>
+</ul>
+<h3>2. Conditional Waqf</h3>
+<ul>
+<li>It is not permissible or valid to make waqf conditional (e.g. "if Zayd comes I have endowed this"), because it is a contract that transfers ownership at once to Allah or the beneficiary, like a sale.</li>
+<li><strong>Exception: tied to the endower's own death:</strong> "If I die my house is a waqf on such" or "I endowed it after my death" is valid and works like a bequest. The text says "idha mat" (died) but Ibn Qasim suggests "idha mut" (I die); the teacher followed Ibn Qasim, noting the printed "mat" versus manuscripts, and that al-Basri's remark is a printing issue. The difference between "if I die, I have endowed it" (starting a conditional wording) and "if I die, I endowed it" (making the starting conditional) is that the second is a mere promise (al-Subki). Tied to someone else's death it is invalid. Since it is like a bequest, offering it for sale counts as retraction (differing from a mudabbar, whose right is stronger).</li>
+<li><strong>Immediate waqf with delivery delayed until death:</strong> al-Zarkashi cites al-Qadi that it is valid and works like a bequest (the one-third limit, heirs' consent, retraction allowed). The teacher said there are two forms: conditioning the waqf (invalid except on death) and making the waqf immediate while conditioning delivery on death (valid).</li>
+<li><strong>Where the waqf resembles manumission</strong> (mosques, schools, ribats and such, whose ownership is agreed to be Allah's): "if Ramadan comes I made this a mosque" is valid (Ibn al-Rif'a), as it is like freeing. The teacher explained the disagreement over whom ownership passes to in a waqf on a specified person applies only there.</li>
+<li><strong>Option conditions:</strong> a waqf with a right of option to revoke, sell, or change it is void, since waqf is like sale and gift (unlike manumission, which a void condition does not spoil).</li>
+</ul>
+<h3>3. The Waqif's Conditions</h3>
+<ul>
+<li>A waqif's conditions are followed (as with all his conditions not contrary to the Shari'a), except in necessity: e.g. "do not rent it," or "do not rent for more than a year," or "the beneficiary must live there and bear the upkeep." The teacher mentioned a house in a market endowed on a scholar's family on condition they live in it, which they would not, so renting it becomes possible.</li>
+<li><strong>Contrary to the Shari'a</strong> is not valid: e.g. a condition of celibacy for the students of a school (al-Bulqini). The waqf of a non-Muslim on his children "except whoever becomes Muslim": al-Subki says valid with the condition struck (the teacher: far-fetched).</li>
+<li><strong>The Turkish awqaf</strong> (Mamluk-era): their conditions are not applied since the donors were slaves of the treasury.</li>
+<li><strong>Rotation (muhaya'a):</strong> if a beneficiary cannot be housed together, they rotate by lots; al-Adhra'i and Ibn al-Rif'a differ on whether rotation is obligatory; the relied-upon view is that those who refuse are not forced (though forcing an obstinate one is not far-fetched).</li>
+<li><strong>Necessity:</strong> if the house collapses or nearly collapses and can only be repaired by renting it for longer than the condition allows, it is rented at the fair rent, with a longer term and advance payment giving some tolerance; the teacher said this must be calculated to cover only the repair and considers the waqif's intent (not the beneficiary's interest). Several contracts are needed where the condition limits a term (Ibn al-Salah), though his pupil Ibn Ziyad and the scholars of his time allowed it in one contract. Al-Adhra'i's view that a long lease for repair is forbidden because it dissolves the waqf was rejected.</li>
+</ul>
+<hr>
+<h2>Book 2: Fatawa al-Majma' al-Fiqhi al-Islami al-Duwali (International Islamic Fiqh Academy)</h2>
+<p><em>Third Session, Amman, October 1986.</em></p>
+<h3>Resolution 24 (12/3) — The Academy's scientific projects</h3>
+<ul>
+<li>The council approved, after amendments: the Economic Fiqh Encyclopedia; the glossary of fiqh terms; a compendium of fiqh maxims (<em>Mu'allama of Fiqh Rules</em>); a register of the evidence for rulings; the revival of the fiqh heritage; financial regulations for the projects; and a working method and rules for the council's sessions. It also formed a committee of four to set the methodology of the fiqh maxims and evidence projects.</li>
+<li><strong>Discussion:</strong> the teacher asked if the economic encyclopedia was ever published; the students did not know. He recalled the <em>Mu'allama Zayid</em> of fiqh and usul rules (Emirates, led by a Shaykh of the Burnu family), and a student mentioned a work on fiqh rules in financial transactions by a Shaykh 'Ali al-Nadwi (graduate of Nadwat al-'Ulama, later in Dubai), which the teacher called useful, and Wahba al-Zuhayli's book.</li>
+</ul>
+<h3>Resolution 25 (13/3) — Recommendations of the Third Session</h3>
+<p>After hearing the statement of Crown Prince Hasan of Jordan on the urgent problems of Muslims in economic and social development, and his appeal to relieve Sudan, and noting that the session met near Al-Aqsa, the Academy recommends: (1) a broad Islamic relief program, with an independent fund from Zakat, donations and charitable awqaf; (2) an appeal to the Muslim nations to work to free the first qibla and the third sanctuary, building themselves, uniting ranks, setting aside disputes and applying Allah's law; (3) directing the Academy's work to issues of social and economic life, unity and solidarity; (4) separating research topics from fatwa topics, with the planning division preparing scholarly seminars and study days. The teacher said funding from donations and awqaf is fine where they qualify; using Zakat needs rules, since it is given to the poor except in cases the Shari'a excepts, and relief should not go to those who are not entitled.</p>
+<hr>
+<h2>Q&A: A Fitness Wristband or Ring and Ihram</h2>
+<p>A student asked about a fabric wristband with a plastic piece that tracks heart rate and activity, linked to a phone app, and whether a person in ihram may wear it. The teacher: it does not encircle a whole limb, like a watch, so it is permitted: what is forbidden is what encloses a complete limb, which is why a ring and a watch are allowed. If it resembles a woman's bracelet it would be forbidden as imitation, but need removes that, as for a watch used to tell time or a bracelet used for treatment; without any reason it would be imitation. A ring for the same purpose on the index finger: the teacher said the issue concerns wearing a ring on a finger other than the little finger; Ibn Hajar and al-Ramli say it is permitted but disliked (the teacher said he would check the Muslim hadith and whether the dislike rests on it), though need removes the dislike. If it is only luxury, the dislike may remain, but wanting to know heart rate or oxygen level for a real need removes it; pure luxury might not.</p>
+<p>A note on class timing: the teacher asked whether the lesson could start earlier; he raised moving it to 6 instead of 8, and asked a student to confirm with the others.</p></div>
+    </div>
+
+    <footer>
+      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← Back to sessions</a>
+    </footer>
+
+  </body>
+</html>
