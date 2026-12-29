@@ -100,6 +100,13 @@ def load_config() -> AppConfig:
             description="Majma Al-Fatawa Bilhind sessions",
             source_dir="majma-al-fatawa-bilhind",
             output_dir="majma-al-fatawa-bilhind"
+        ),
+        "tuhfa-nikah-fatawa-hind": MeetingTypeConfig(
+            name="tuhfa-nikah-fatawa-hind",
+            display_name="Tuhfa: Kitab al-Nikah + Fatawa al-Hind",
+            description="Tuesday lessons: Tuhfat al-Muhtaj, Kitab al-Nikah, and Fatawa al-Hind",
+            source_dir="tuhfa-nikah-fatawa-hind",
+            output_dir="tuhfa-nikah-fatawa-hind"
         )
     }
 
