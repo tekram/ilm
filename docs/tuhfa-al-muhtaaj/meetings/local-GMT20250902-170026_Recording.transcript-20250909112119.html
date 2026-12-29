@@ -4,223 +4,141 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>## Sale of Land with Trees and Water Rights - September 02, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>## Sale of Land with Trees and Water Rights - September 02, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">## Sale of Land with Trees and Water Rights - September 02, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Comprehensive Summary of Islamic Fiqh Lessons on Property Sales, Impurity, Intercession, and Related Issues</a></li>
+          
+          <li><a href="#s2">1. Sale of Land with Trees, Water, and Related Rights</a></li>
+          
+          <li class="sub"><a href="#s3">Case and Issue</a></li>
+          
+          <li class="sub"><a href="#s4">Key Rulings</a></li>
+          
+          <li class="sub"><a href="#s5">Definitions</a></li>
+          
+          <li class="sub"><a href="#s6">Evidences and Opinions</a></li>
+          
+          <li class="sub"><a href="#s7">Practical Actions</a></li>
+          
+          <li><a href="#s8">2. Sale of Property Surrounded by Seller’s or Others’ Land (Right of Passage)</a></li>
+          
+          <li class="sub"><a href="#s9">Core Issue</a></li>
+          
+          <li class="sub"><a href="#s10">Definitions and Conditions</a></li>
+          
+          <li class="sub"><a href="#s11">Five Cases of Passage Rights</a></li>
+          
+          <li class="sub"><a href="#s12">Additional Points</a></li>
+          
+          <li class="sub"><a href="#s13">Evidences</a></li>
+          
+          <li class="sub"><a href="#s14">Practical Actions</a></li>
+          
+          <li><a href="#s15">3. Sale of Ambiguous Property and Right of Passage (Mawarr)</a></li>
+          
+          <li><a href="#s16">4. Impurity (Najasa) and Its Effects on Food and Animals</a></li>
+          
+          <li class="sub"><a href="#s17">Watermelon Irrigated with Urine</a></li>
+          
+          <li class="sub"><a href="#s18">Concept of Jallalah (Impurity Transfer by Feeding/Nursing)</a></li>
+          
+          <li class="sub"><a href="#s19">Impurity in Agricultural Soil and Crops</a></li>
+          
+          <li class="sub"><a href="#s20">Waiting Period for Animals Fed on Impurity</a></li>
+          
+          <li class="sub"><a href="#s21">Feeding Animals on Haram Substances</a></li>
+          
+          <li class="sub"><a href="#s22">Practical Actions</a></li>
+          
+          <li><a href="#s23">5. Liability for Consuming Others’ Food and Mosque Construction Materials</a></li>
+          
+          <li class="sub"><a href="#s24">Liability for Consuming Others’ Food</a></li>
+          
+          <li class="sub"><a href="#s25">Mosque Construction with Impure Materials</a></li>
+          
+          <li class="sub"><a href="#s26">Purification of Impure Materials</a></li>
+          
+          <li class="sub"><a href="#s27">Practical Actions</a></li>
+          
+          <li><a href="#s28">6. Managing Impurity in Mosques and Permissibility of Tawassul and Istighatha</a></li>
+          
+          <li class="sub"><a href="#s29">Impurity Management in Mosques</a></li>
+          
+          <li class="sub"><a href="#s30">Tawassul and Istighatha Explained</a></li>
+          
+          <li class="sub"><a href="#s31">Evidences</a></li>
+          
+          <li class="sub"><a href="#s32">Practical Actions</a></li>
+          
+          <li><a href="#s33">7. Seeking Help from the Prophet (Istighatha) and Related Issues</a></li>
+          
+          <li class="sub"><a href="#s34">Definitions</a></li>
+          
+          <li class="sub"><a href="#s35">Scholarly Opinions</a></li>
+          
+          <li class="sub"><a href="#s36">Differences of Opinion</a></li>
+          
+          <li class="sub"><a href="#s37">Practical Actions</a></li>
+          
+          <li><a href="#s38">8. Devotional Expressions, Wahhabi Impact, and Theological Clarifications</a></li>
+          
+          <li class="sub"><a href="#s39">Key Points</a></li>
+          
+          <li class="sub"><a href="#s40">Evidences</a></li>
+          
+          <li class="sub"><a href="#s41">Practical Actions</a></li>
+          
+          <li><a href="#s42">9. Euphemisms, Ambiguity in Speech, and Spiritual Realities</a></li>
+          
+          <li class="sub"><a href="#s43">Issues</a></li>
+          
+          <li class="sub"><a href="#s44">Scholarly References</a></li>
+          
+          <li class="sub"><a href="#s45">Practical Actions</a></li>
+          
+          <li><a href="#s46">10. No Substantive Content</a></li>
+          
+          <li><a href="#s47">Overall Practical Recommendations</a></li>
+          
+          <li><a href="#s48">Key Evidences and Authorities Referenced</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>## Sale of Land with Trees and Water Rights - September 02, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-09-02</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Comprehensive Summary of Islamic Fiqh Lessons on Property Sales, Impurity, Intercession, and Related Issues</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>## Sale of Land with Trees and Water Rights</h1>
+          <time datetime="2025-09-02T17:00:26">Tuesday, September 2, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Comprehensive Summary of Islamic Fiqh Lessons on Property Sales, Impurity, Intercession, and Related Issues</h2>
 <hr>
-<h2>1. Sale of Land with Trees, Water, and Related Rights</h2>
-<h3>Case and Issue</h3>
+<h2 id="s2">1. Sale of Land with Trees, Water, and Related Rights</h2>
+<h3 id="s3">Case and Issue</h3>
 <ul>
 <li>Sale of land including trees, stones, and a water spring ("ain"), with small palm trees ("nakhil sagheer") explicitly excluded.</li>
 <li>Seller wished to irrigate excluded small palms using spring water sold to buyer.</li>
 <li>Question: Does buyer have the right to prevent seller’s use of spring water for excluded trees?</li>
 </ul>
-<h3>Key Rulings</h3>
+<h3 id="s4">Key Rulings</h3>
 <ul>
 <li><strong>Water spring sale validity:</strong> Must include existing water at contract time; mixing old and new water ownership is invalid.</li>
 <li>Once sold, seller loses all rights to spring water.</li>
@@ -228,18 +146,18 @@
 <li>Irrigation without buyer’s permission is trespassing ("dham").</li>
 <li>Exclusion of trees does not imply exclusion of water rights if water is sold.</li>
 </ul>
-<h3>Definitions</h3>
+<h3 id="s5">Definitions</h3>
 <ul>
 <li><strong>Small Palm Trees (Nakhil Sagheer):</strong> Young palms not yet separated or independently planted.</li>
 <li><strong>Water Spring (Ain):</strong> Natural water source with existing water at sale time.</li>
 </ul>
-<h3>Evidences and Opinions</h3>
+<h3 id="s6">Evidences and Opinions</h3>
 <ul>
 <li>Author states seller loses rights if sale conditions met.</li>
 <li><em>Ifada al-Hadramiyya</em> allows seller access to excluded trees if no other access exists, by analogy to reserved house rooms.</li>
 <li>For unknown water quantities, claimant must prove usage or swear oath.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s7">Practical Actions</h3>
 <ul>
 <li>Explicitly state inclusion of water present at sale.</li>
 <li>Seller cannot irrigate excluded trees with buyer’s water without permission.</li>
@@ -247,35 +165,35 @@
 <li>In disputes, claimant must provide evidence or oath.</li>
 </ul>
 <hr>
-<h2>2. Sale of Property Surrounded by Seller’s or Others’ Land (Right of Passage)</h2>
-<h3>Core Issue</h3>
+<h2 id="s8">2. Sale of Property Surrounded by Seller’s or Others’ Land (Right of Passage)</h2>
+<h3 id="s9">Core Issue</h3>
 <ul>
 <li>Validity of sale when property is completely surrounded by seller’s or third-party land without access.</li>
 </ul>
-<h3>Definitions and Conditions</h3>
+<h3 id="s10">Definitions and Conditions</h3>
 <ul>
 <li><strong>Surrounded Property (محفوفة):</strong> Enclosed on all sides by seller’s or others’ land.</li>
 <li><strong>Right of Passage (ممر):</strong> Legal access route for buyer.</li>
 </ul>
-<h3>Five Cases of Passage Rights</h3>
+<h3 id="s11">Five Cases of Passage Rights</h3>
 <p>1. Seller grants passage from all sides → Sale valid.</p>
 <p>2. Seller grants passage from one unspecified side → Sale invalid.</p>
 <p>3. Seller sells "with its rights" (بحقوقها) → Sale valid, passage from all sides.</p>
 <p>4. Seller silent on passage → Sale valid; passage presumed except if adjacent to buyer’s land or street.</p>
 <p>5. Seller denies passage → Sale invalid.</p>
-<h3>Additional Points</h3>
+<h3 id="s12">Additional Points</h3>
 <ul>
 <li>If property borders buyer’s land or street, passage limited to those borders.</li>
 <li>No access at sale time → Sale invalid, even if passage can be created later.</li>
 <li>Seller reserving part of property (e.g., a room) retains passage rights if no other access.</li>
 <li>Surrounded by third-party land with no access → Sale invalid.</li>
 </ul>
-<h3>Evidences</h3>
+<h3 id="s13">Evidences</h3>
 <ul>
 <li>Classical fiqh texts (<em>تحفة</em>, <em>الأنوار</em>) emphasize necessity of access.</li>
 <li>Ambiguity in passage invalidates sale.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s14">Practical Actions</h3>
 <ul>
 <li>Specify buyer’s passage rights explicitly.</li>
 <li>Avoid selling inaccessible property.</li>
@@ -283,7 +201,7 @@
 <li>Clarify passage rights when reserving parts of property.</li>
 </ul>
 <hr>
-<h2>3. Sale of Ambiguous Property and Right of Passage (Mawarr)</h2>
+<h2 id="s15">3. Sale of Ambiguous Property and Right of Passage (Mawarr)</h2>
 <ul>
 <li>Ambiguous or unspecified property sales are invalid until passage is defined.</li>
 <li>Passage from one side must be specified; otherwise, sale void.</li>
@@ -292,36 +210,36 @@
 <li>Clear passage rights are essential for valid sale.</li>
 </ul>
 <hr>
-<h2>4. Impurity (Najasa) and Its Effects on Food and Animals</h2>
-<h3>Watermelon Irrigated with Urine</h3>
+<h2 id="s16">4. Impurity (Najasa) and Its Effects on Food and Animals</h2>
+<h3 id="s17">Watermelon Irrigated with Urine</h3>
 <ul>
 <li>Permissible to eat watermelon watered with urine if no impurity taste or smell.</li>
 <li>If taste/smell present, some say disliked, others say prohibited.</li>
 <li>Watermelon acts as filter preventing impurity transfer.</li>
 </ul>
-<h3>Concept of <em>Jallalah</em> (Impurity Transfer by Feeding/Nursing)</h3>
+<h3 id="s18">Concept of <em>Jallalah</em> (Impurity Transfer by Feeding/Nursing)</h3>
 <ul>
 <li>Animals fed on impurity are permissible but disliked (makruh tanziih) by dominant opinion.</li>
 <li>Some scholars consider such animals prohibited.</li>
 <li>Fruits do not transmit impurity taste/smell; if they do, eating is disliked.</li>
 </ul>
-<h3>Impurity in Agricultural Soil and Crops</h3>
+<h3 id="s19">Impurity in Agricultural Soil and Crops</h3>
 <ul>
 <li>Crops grown on impure soil generally permissible unless impurity taste/smell present.</li>
 <li>Use of animal dung and urine in construction/agriculture is permissible.</li>
 <li>Washing/cooking does not remove impurity taste; feeding on pure substances required.</li>
 </ul>
-<h3>Waiting Period for Animals Fed on Impurity</h3>
+<h3 id="s20">Waiting Period for Animals Fed on Impurity</h3>
 <ul>
 <li>Camels: 40 days; Cattle: 30 days; Sheep/Chickens: 7 days.</li>
 <li>Ensures impurity taste removed before slaughter.</li>
 </ul>
-<h3>Feeding Animals on Haram Substances</h3>
+<h3 id="s21">Feeding Animals on Haram Substances</h3>
 <ul>
 <li>Animals fed haram substances remain permissible to eat.</li>
 <li>Prohibition applies to feeding act, not animal meat.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s22">Practical Actions</h3>
 <ul>
 <li>Eating produce watered with impurity allowed if no taste/smell.</li>
 <li>Observe waiting periods for animals fed on impurity.</li>
@@ -329,27 +247,27 @@
 <li>Avoid relying on washing/cooking to remove impurity taste.</li>
 </ul>
 <hr>
-<h2>5. Liability for Consuming Others’ Food and Mosque Construction Materials</h2>
-<h3>Liability for Consuming Others’ Food</h3>
+<h2 id="s23">5. Liability for Consuming Others’ Food and Mosque Construction Materials</h2>
+<h3 id="s24">Liability for Consuming Others’ Food</h3>
 <ul>
 <li>Consuming another’s food without permission is haram.</li>
 <li>Consumer liable to compensate owner.</li>
 <li>Debt remains until paid; estate cannot be sold or slaughtered before debt settled.</li>
 </ul>
-<h3>Mosque Construction with Impure Materials</h3>
+<h3 id="s25">Mosque Construction with Impure Materials</h3>
 <ul>
 <li>Building mosques with impure materials (e.g., mud mixed with impurities) generally prohibited.</li>
 <li>Some scholars allow under necessity but consider it disliked.</li>
 <li>Prayer on impure surfaces is disliked or invalid; barriers required.</li>
 <li>Impure materials should be removed or purified.</li>
 </ul>
-<h3>Purification of Impure Materials</h3>
+<h3 id="s26">Purification of Impure Materials</h3>
 <ul>
 <li>Cooking/washing may purify some impurities.</li>
 <li>Severe impurities (dog/pig excrement) require washing.</li>
 <li>Impurities mixed in mud/bricks remain impure if not purified.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s27">Practical Actions</h3>
 <ul>
 <li>Compensate owners if consuming their property unlawfully.</li>
 <li>Avoid building mosques with impure materials.</li>
@@ -357,15 +275,15 @@
 <li>Prevent prayer on impure surfaces.</li>
 </ul>
 <hr>
-<h2>6. Managing Impurity in Mosques and Permissibility of Tawassul and Istighatha</h2>
-<h3>Impurity Management in Mosques</h3>
+<h2 id="s28">6. Managing Impurity in Mosques and Permissibility of Tawassul and Istighatha</h2>
+<h3 id="s29">Impurity Management in Mosques</h3>
 <ul>
 <li>Spreading impurity inside mosques is forbidden.</li>
 <li>Clay/mud mixed with impurities is impermissible inside mosques.</li>
 <li>Washing required for heavy impurity contamination.</li>
 <li>Some impurities mixed with water may be excused.</li>
 </ul>
-<h3>Tawassul and Istighatha Explained</h3>
+<h3 id="s30">Tawassul and Istighatha Explained</h3>
 <ul>
 <li><strong>Tawassul:</strong> Seeking Allah’s help through a means (e.g., Prophet’s status).</li>
 <li><strong>Istighatha:</strong> Directly seeking help from the Prophet or righteous people.</li>
@@ -373,13 +291,13 @@
 <li>Addressing Prophet or saints is asking them to intercede with Allah, not worship.</li>
 <li>Misbelief arises only if divine power is attributed to them.</li>
 </ul>
-<h3>Evidences</h3>
+<h3 id="s31">Evidences</h3>
 <ul>
 <li>Historical practice of companions and scholars.</li>
 <li>Sheikh Nabhani’s works on Istighatha.</li>
 <li>Qur’anic monotheism and hadith emphasizing Allah as sole source.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s32">Practical Actions</h3>
 <ul>
 <li>Avoid spreading impurity in mosques.</li>
 <li>Wash impure objects thoroughly.</li>
@@ -387,25 +305,25 @@
 <li>Educate on correct understanding of tawassul and istighatha.</li>
 </ul>
 <hr>
-<h2>7. Seeking Help from the Prophet (Istighatha) and Related Issues</h2>
-<h3>Definitions</h3>
+<h2 id="s33">7. Seeking Help from the Prophet (Istighatha) and Related Issues</h2>
+<h3 id="s34">Definitions</h3>
 <ul>
 <li>Istighatha: Asking Prophet for help/intercession.</li>
 <li>Tawassul: Seeking means to Allah.</li>
 </ul>
-<h3>Scholarly Opinions</h3>
+<h3 id="s35">Scholarly Opinions</h3>
 <ul>
 <li>Permissible to address Prophet directly as intercessor.</li>
 <li>Some caution against misunderstanding leading to shirk.</li>
 <li>Figurative speech (majaz ‘aqli) explains phrases like "O Prophet, heal me."</li>
 </ul>
-<h3>Differences of Opinion</h3>
+<h3 id="s36">Differences of Opinion</h3>
 <ul>
 <li>Scholars permit such expressions if understood correctly.</li>
 <li>Laypeople advised to avoid ambiguous phrases.</li>
 <li>Declaring users of such phrases as disbelievers is a grave error.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s37">Practical Actions</h3>
 <ul>
 <li>Laypeople should ask Allah directly or seek intercession clearly.</li>
 <li>Scholars should educate on distinctions.</li>
@@ -413,8 +331,8 @@
 <li>Maintain proper etiquette in supplication.</li>
 </ul>
 <hr>
-<h2>8. Devotional Expressions, Wahhabi Impact, and Theological Clarifications</h2>
-<h3>Key Points</h3>
+<h2 id="s38">8. Devotional Expressions, Wahhabi Impact, and Theological Clarifications</h2>
+<h3 id="s39">Key Points</h3>
 <ul>
 <li>Devotional poetry and phrases often contain implied meanings.</li>
 <li>Wahhabi critiques led to clarifications to avoid accusations of shirk.</li>
@@ -422,32 +340,32 @@
 <li>Intercession is spiritual, not natural causation.</li>
 <li>Laypeople advised to avoid ambiguous or misleading phrases.</li>
 </ul>
-<h3>Evidences</h3>
+<h3 id="s40">Evidences</h3>
 <ul>
 <li>Quranic injunctions against ambiguous speech.</li>
 <li>Scholarly consensus on intercession and monotheism.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s41">Practical Actions</h3>
 <ul>
 <li>Explain devotional phrases to prevent misunderstanding.</li>
 <li>Avoid attributing natural phenomena to created beings.</li>
 <li>Educate public on tawhid and intercession.</li>
 </ul>
 <hr>
-<h2>9. Euphemisms, Ambiguity in Speech, and Spiritual Realities</h2>
-<h3>Issues</h3>
+<h2 id="s42">9. Euphemisms, Ambiguity in Speech, and Spiritual Realities</h2>
+<h3 id="s43">Issues</h3>
 <ul>
 <li>Dislike of euphemisms for sons/daughters linked to pagan customs.</li>
 <li>Ambiguous requests for intercession discouraged.</li>
 <li>Ignorance among laypeople causes inappropriate expressions.</li>
 <li>Distinction between spiritual realities (karamat) and legal proof emphasized.</li>
 </ul>
-<h3>Scholarly References</h3>
+<h3 id="s44">Scholarly References</h3>
 <ul>
 <li>Sheikh Fadl, Sheikh Muhammad Ba’udan, and stories illustrating limits of legal evidence.</li>
 <li>Affirmation of seeking help from Prophet and saints as legitimate.</li>
 </ul>
-<h3>Practical Actions</h3>
+<h3 id="s45">Practical Actions</h3>
 <ul>
 <li>Avoid ambiguous or euphemistic language.</li>
 <li>Clarify intercession requests respecting Prophet’s status.</li>
@@ -455,12 +373,12 @@
 <li>Uphold authentic Islamic teachings without extremes.</li>
 </ul>
 <hr>
-<h2>10. No Substantive Content</h2>
+<h2 id="s46">10. No Substantive Content</h2>
 <ul>
 <li>No rulings or discussions presented.</li>
 </ul>
 <hr>
-<h1>Overall Practical Recommendations</h1>
+<h1 id="s47">Overall Practical Recommendations</h1>
 <ul>
 <li>When selling land or property, explicitly state inclusion/exclusion of water, trees, and passage rights.</li>
 <li>Ensure buyer has clear, accessible right of passage at sale time.</li>
@@ -474,7 +392,7 @@
 <li>Respect spiritual realities while adhering to legal evidences and Islamic law.</li>
 </ul>
 <hr>
-<h1>Key Evidences and Authorities Referenced</h1>
+<h1 id="s48">Key Evidences and Authorities Referenced</h1>
 <ul>
 <li>Classical fiqh texts: <em>تحفة</em>, <em>الأنوار</em>, <em>Ifada al-Hadramiyya</em>, <em>Sharh al-Muhadhdhab</em>, <em>Fatawa Ibn Hajar</em>.</li>
 <li>Scholars: Ibn Abd al-Salam, Imam al-Ghazali, Imam al-Rafi'i, Sheikh Ibn Hajar al-Asqalani, Qadi Abu al-Tayyib, Sheikh Nabhani.</li>
@@ -482,12 +400,10 @@
 <li>Hadith: Prophet’s guidance on asking Allah alone, intercession, and impurity rulings.</li>
 </ul>
 <hr>
-<p>This summary consolidates key Islamic jurisprudence rulings and scholarly opinions on property sales involving water and passage rights, impurity in food and construction, intercession practices, and proper religious speech, providing clear guidance for practical application and theological understanding.</p></div>
+<p>This summary consolidates key Islamic jurisprudence rulings and scholarly opinions on property sales involving water and passage rights, impurity in food and construction, intercession practices, and proper religious speech, providing clear guidance for practical application and theological understanding.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

@@ -4,232 +4,72 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Agency and Payment Rights - August 12, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Agency and Payment Rights - August 12, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Agency and Payment Rights - August 12, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Case summary</a></li>
+          
+          <li><a href="#s2">Key legal questions</a></li>
+          
+          <li><a href="#s3">Definitions</a></li>
+          
+          <li><a href="#s4">Core legal principles and rulings</a></li>
+          
+          <li><a href="#s5">Evidences &amp; authorities cited</a></li>
+          
+          <li><a href="#s6">Differences of opinion (summary)</a></li>
+          
+          <li><a href="#s7">Practical action items</a></li>
+          
+          <li><a href="#s8">Practical examples and applications</a></li>
+          
+          <li><a href="#s9">Conclusion</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Agency and Payment Rights - August 12, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-08-12</span>
-          <span class="meta-chip">&#128336; 17:02</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Case summary</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Agency and Payment Rights</h1>
+          <time datetime="2025-08-12T17:02:25">Tuesday, August 12, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Case summary</h2>
 <ul>
 <li>A woman authorized an agent to hire a pilgrim to perform Hajj on behalf of her daughter. The agent demanded his fee afterwards; the principal refused, claiming the authorized act was not performed (or that the written record differed). The agent insists he fulfilled the contract. Central dispute: did performance occur or is the issue only a defect in writing/documentation?</li>
 </ul>
-<h2>Key legal questions</h2>
+<h2 id="s2">Key legal questions</h2>
 <ul>
 <li>When principal and agent disagree about performance, whose claim is accepted absent evidence?</li>
 <li>Does a mistake in the written record (wrong name/wording) invalidate the agency act (e.g., Hajj on behalf of another)?</li>
 <li>If the hired pilgrim intended (made niyyah) for the intended person despite name confusion, is the Hajj valid?</li>
 <li>In related disputes (e.g., allegations of sale at gross loss—ghubn fahish), whose allegation is presumed?</li>
 </ul>
-<h2>Definitions</h2>
+<h2 id="s3">Definitions</h2>
 <ul>
 <li>Muwakkil: principal (who appoints/hires).</li>
 <li>Wakil: agent/contractor.</li>
 <li>Iqrār: admission/confession by a party.</li>
 <li>Muʾathir vs. ghayr muʾathir: whether an error/admission affects the legal ruling (material vs. non‑material).</li>
 </ul>
-<h2>Core legal principles and rulings</h2>
+<h2 id="s4">Core legal principles and rulings</h2>
 <ul>
 <li>Presumption (al‑asl): The default rule is non‑occurrence — actions are presumed not to have happened unless proven. Thus when a principal denies performance and the agent merely claims it occurred, the principal’s denial generally prevails absent proof.</li>
 <li>Burden of proof: The claimant who asserts that the contractual duty was performed must prove it (witnesses, receipts, corroboration).</li>
@@ -238,19 +78,19 @@
 <li>Credibility for exculpatory claims: If the agent claims a fact that would absolve him from liability (loss, return, damage), courts may be prepared to accept his claim to avoid imposing liability without evidence. This is applied more readily where acceptance of the claim removes liability rather than imposes rights.</li>
 <li>Confession (iqrār): An agent’s admission that he failed or erred is significant. One must then assess whether the admission establishes a material breach (requires remedy) or only a non‑affecting error.</li>
 </ul>
-<h2>Evidences & authorities cited</h2>
+<h2 id="s5">Evidences & authorities cited</h2>
 <ul>
 <li>Classical fiqh authorities and commentaries referenced: Ali al‑Shibramalsi (gloss), Hashiyat al‑Rawd, Sheikh Abd al‑Rahman al‑Mashlul (citing Al‑Kurdi).</li>
 <li>No explicit Qur’anic verses or Prophetic hadith were cited in this portion of the lesson; reliance was on fiqh evidentiary maxims (presumption, value of admission).</li>
 </ul>
-<h2>Differences of opinion (summary)</h2>
+<h2 id="s6">Differences of opinion (summary)</h2>
 <ul>
 <li>View A (majority position applied here): In absence of proof, favor the denier (principal) — presume non‑performance (al‑asl).</li>
 <li>View B (alternative): In some contexts one may accept the claimant who asserts correctness (belief in the claimant of validity), which can support the agent’s assertion that the task was performed; applicability is contested and context‑dependent.</li>
 <li>Nuance: Courts are likelier to accept the agent’s statement when it serves to exonerate him from liability (e.g., claiming return or loss) than when it creates entitlement without corroboration.</li>
 <li>Specific disputes (e.g., ghubn fahish) may require different treatments depending on particulars and stronger proof rules explained in the glosses.</li>
 </ul>
-<h2>Practical action items</h2>
+<h2 id="s7">Practical action items</h2>
 <ul>
 <li>For principals (muwakkil):</li>
 <li>Obtain witnesses and documentary evidence at appointment and completion (written authorization, receipts, confirmations).</li>
@@ -263,22 +103,20 @@
 <li>Apply the default rule (al‑asl) where appropriate, but consider accepting agent testimony when it reasonably serves to exonerate him and is not contradicted by stronger evidence.</li>
 <li>When an agent admits failure, determine whether the admission is legally material and apply remedies accordingly (repayment, replacement, compensation).</li>
 </ul>
-<h2>Practical examples and applications</h2>
+<h2 id="s8">Practical examples and applications</h2>
 <ul>
 <li>Hiring someone to recite Qur’an at a grave or hiring a pilgrim for Hajj: If principal denies the act and agent claims performance, require proof (witnesses, pilgrim’s declaration). If the pilgrim declares he performed the rite for the intended person, the worship is valid even if a name was written incorrectly.</li>
 <li>Name/writing mistakes: If context or pointing identifies the intended person, or the actual intent (niyyah) by the performer is established, the act is upheld.</li>
 </ul>
-<h2>Conclusion</h2>
+<h2 id="s9">Conclusion</h2>
 <ul>
 <li>The dispute is fundamentally evidentiary: without corroboration the principal’s denial generally stands (presumption of non‑occurrence). However, convincing evidence by the agent (witnesses, pilgrim’s declaration of niyyah, receipts) will validate the agent’s claim and discharge his obligation.</li>
 <li>Mistakes in writing or naming do not automatically invalidate worship when intention and context show who was meant.</li>
 <li>Best practice to avoid such disputes: document transactions, obtain witnesses, and secure explicit confirmation of niyyah at the time of performance.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

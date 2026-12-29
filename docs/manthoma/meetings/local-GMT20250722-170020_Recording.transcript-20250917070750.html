@@ -4,214 +4,60 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Eid Moon Sighting Rules - July 22, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Eid Moon Sighting Rules - July 22, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Eid Moon Sighting Rules - July 22, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Case: Moon-sighting dispute (Shawwal, 30th of Ramadan)</a></li>
+          
+          <li class="sub"><a href="#s2">Legal questions</a></li>
+          
+          <li><a href="#s3">Main rulings on moon-sighting and public proclamation</a></li>
+          
+          <li><a href="#s4">Evidences and scholarly positions</a></li>
+          
+          <li><a href="#s5">Practical action items (moon-sighting)</a></li>
+          
+          <li><a href="#s6">Witness reliability (al-ʿadālah): definitions, criteria, and rulings</a></li>
+          
+          <li><a href="#s7">Practical action items (witness reliability)</a></li>
+          
+          <li><a href="#s8">Food, impurity, and small creatures</a></li>
+          
+          <li><a href="#s9">Practical action items (food)</a></li>
+          
+          <li><a href="#s10">Use of apocalyptic hadiths and claims of the Mahdī</a></li>
+          
+          <li><a href="#s11">Differences of opinion — summary</a></li>
+          
+          <li><a href="#s12">Brief practical takeaway (concise)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Eid Moon Sighting Rules - July 22, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-07-22</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Case: Moon-sighting dispute (Shawwal, 30th of Ramadan)</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Eid Moon Sighting Rules</h1>
+          <time datetime="2025-07-22T17:00:20">Tuesday, July 22, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Case: Moon-sighting dispute (Shawwal, 30th of Ramadan)</h2>
 <ul>
 <li>Facts</li>
 <li>Two men received a written report that the new moon was sighted in another town (about a stage away) on the night of the 30th of Ramadan.</li>
@@ -219,13 +65,13 @@
 <li>Despite the judge’s rejection, the two men publicly proclaimed takbīr in streets and mosques, announced Eid for the next day, and coerced some people to break their fast.</li>
 <li>Many others later claimed to have seen the crescent around one-third of an hour before sunrise on the 29th morning; however, skilled observers in the area did not see it.</li>
 </ul>
-<h3>Legal questions</h3>
+<h3 id="s2">Legal questions</h3>
 <ul>
 <li>May the two men lawfully break their fast based on that report?</li>
 <li>May they publicly proclaim Eid (takbīr, Eid prayer) and compel others?</li>
 <li>May the ruler punish or restrain them if their action is impermissible?</li>
 </ul>
-<h2>Main rulings on moon-sighting and public proclamation</h2>
+<h2 id="s3">Main rulings on moon-sighting and public proclamation</h2>
 <ul>
 <li>Public proclamation of Eid (public takbīr, Eid prayer, public announcement) based on a disputed or unconfirmed sighting is impermissible.</li>
 <li>The ruler (walī al-amr) must prevent and restrain such public acts and may impose disciplinary measures (taʿzīr).</li>
@@ -239,14 +85,14 @@
 <li>When reliable calculation or expert consensus demonstrates the physical impossibility of a sighting, eyewitness testimony claiming the contrary is to be rejected.</li>
 <li>There is debate over whether calculation alone suffices or whether many eyewitnesses/judicial acceptance can outweigh calculation; many scholars accept decisive astronomical proof (or tawātur of works) as controlling.</li>
 </ul>
-<h2>Evidences and scholarly positions</h2>
+<h2 id="s4">Evidences and scholarly positions</h2>
 <ul>
 <li>Ibn Hajar: allowed a person who sincerely believes a sighting to break fast privately even if the judge did not accept, but forbade publicizing it and warned of punishment if done publicly.</li>
 <li>Astronomical/technical arguments (Ibrāhīm ibn ʿUbay al‑Asbahī, al‑Yawāqīt): used to show some reported sightings (especially before sunrise) are impossible; such testimony is rejected.</li>
 <li>Numerous classical transmitters and jurists refused to accept dawn-sighting testimonies (examples cited in lessons: Muḥammad ibn ʿAlī, ʿAbd al‑ʿAzīz, Aḥmad, ʿAlawī ibn ʿAbd Allāh, Ṭāhir ibn Muḥammad ibn Hāshim, ʿAbd Allāh ibn Qutn).</li>
 <li>Usūl (methodology): balance witnesses’ quality and numbers against scientific/astronomical certainty; prefer rulings that preserve communal order.</li>
 </ul>
-<h2>Practical action items (moon-sighting)</h2>
+<h2 id="s5">Practical action items (moon-sighting)</h2>
 <ul>
 <li>For rulers/judges:</li>
 <li>Prevent and stop public takbīr/Eid prayer based on unconfirmed or impossible sighting reports.</li>
@@ -260,7 +106,7 @@
 <li>Weigh eyewitness testimony against astronomical possibility and the number/quality of witnesses.</li>
 <li>Prioritize community unity and avoid rulings that invite fitna.</li>
 </ul>
-<h2>Witness reliability (al-ʿadālah): definitions, criteria, and rulings</h2>
+<h2 id="s6">Witness reliability (al-ʿadālah): definitions, criteria, and rulings</h2>
 <ul>
 <li>Definition: al-ʿadālah is the moral/legal uprightness required of a witness for their testimony to be accepted.</li>
 <li>Core criteria commonly cited:</li>
@@ -278,13 +124,13 @@
 <li>Do not reject testimony wholesale on the assumption “everyone sins”; assess whether sinful actions actually dominate the person’s life.</li>
 <li>If reliable proof shows sins outweigh obedience, disqualify; otherwise preserve trustworthiness and seek reform where needed.</li>
 </ul>
-<h2>Practical action items (witness reliability)</h2>
+<h2 id="s7">Practical action items (witness reliability)</h2>
 <ul>
 <li>Individuals: avoid persistent minor sins; make good deeds observable; avoid aiding or normalizing sin (e.g., spreading forbidden images, slander).</li>
 <li>Courts: examine overall moral balance; prefer corrections and rehabilitation rather than blanket exclusion; treat habitual repetition of sins seriously.</li>
 <li>Communities: use caution before labeling people fāsiq; require clear evidence of predominance of disobedience.</li>
 </ul>
-<h2>Food, impurity, and small creatures</h2>
+<h2 id="s8">Food, impurity, and small creatures</h2>
 <ul>
 <li>General rulings</li>
 <li>Small worms/insects mixed in foods (vinegar, fruit, cheese, honey) that are difficult to separate: generally excused (maʿfūw) and permissible to eat with the food.</li>
@@ -299,14 +145,14 @@
 <li>Vessels and small impurity</li>
 <li>Be cautious about accepting novel modern assertions that a vessel or its contents are excused without classical precedent; prefer transmitted opinions from established scholars.</li>
 </ul>
-<h2>Practical action items (food)</h2>
+<h2 id="s9">Practical action items (food)</h2>
 <ul>
 <li>If tiny creatures are mixed with food and separation is burdensome, eat the food including the creatures.</li>
 <li>Do not deliberately collect/eat the creatures alone.</li>
 <li>For suspicious or clearly decomposed fish (feseekh), prefer washing and avoid if significant doubt; consult local scholarly opinion if necessary.</li>
 <li>Prefer rulings traceable to established authorities; be skeptical of isolated modern claims without precedent.</li>
 </ul>
-<h2>Use of apocalyptic hadiths and claims of the Mahdī</h2>
+<h2 id="s10">Use of apocalyptic hadiths and claims of the Mahdī</h2>
 <ul>
 <li>Basis and evidences</li>
 <li>The idea of the Mahdī is derived mainly from hadith literature; the Qurʾān does not explicitly mention him.</li>
@@ -320,14 +166,14 @@
 <li>Avoid spreading unverified claims on social media; prevent fitna.</li>
 <li>If a claimant incites sedition or unlawful acts, refuse cooperation and notify appropriate authorities and learned scholars.</li>
 </ul>
-<h2>Differences of opinion — summary</h2>
+<h2 id="s11">Differences of opinion — summary</h2>
 <ul>
 <li>Moon-sighting: private reliance vs. public proclamation; acceptance of morning sightings; weight of astronomical calculation vs. eyewitness testimony.</li>
 <li>Al-ʿadālah: whether persistence in minor sins alone invalidates reliability vs. balance-of-deeds test.</li>
 <li>Food/impurity: permissibility of small creatures mixed with food; permissibility of fish with innards or fermented fish (feseekh).</li>
 <li>Apocalyptic evidence: appropriate scope and weight of end-times hadith in everyday legal decisions.</li>
 </ul>
-<h2>Brief practical takeaway (concise)</h2>
+<h2 id="s12">Brief practical takeaway (concise)</h2>
 <ul>
 <li>Do not publicly announce Eid, perform communal takbīr, or coerce others based on unconfirmed or astronomically impossible sightings; rulers must prevent and may discipline such acts.</li>
 <li>Private reliance on a reliable local sighting may be permitted, but keep it private if authorities haven’t confirmed it.</li>
@@ -335,12 +181,10 @@
 <li>Assess witnesses’ reliability by overall moral balance; major sins disqualify, persistent minor sins may disqualify if they predominate.</li>
 <li>Small insects/worms mixed with foods are generally excused when separation is impractical; eating such creatures alone is not permitted.</li>
 <li>Treat claims of the Mahdī and apocalyptic signs with caution; require strong, scholarly evidence before taking action or pledging support.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

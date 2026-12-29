@@ -4,221 +4,69 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Rules of Agency - July 24, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Rules of Agency - July 24, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Rules of Agency - July 24, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Topic</a></li>
+          
+          <li><a href="#s2">Definition</a></li>
+          
+          <li><a href="#s3">Core legal principles / key rulings</a></li>
+          
+          <li><a href="#s4">Evidences and authorities</a></li>
+          
+          <li><a href="#s5">Who may not validly serve as agent (general prohibitions)</a></li>
+          
+          <li><a href="#s6">Notable exceptions and nuanced cases</a></li>
+          
+          <li><a href="#s7">Agency in acts of worship, oaths, vows and personal status</a></li>
+          
+          <li><a href="#s8">Agency over future or contingent property / suspended agency</a></li>
+          
+          <li><a href="#s9">Agency in litigation / rights arising after delegation</a></li>
+          
+          <li><a href="#s10">Agency and qabḍ / modern financial matters</a></li>
+          
+          <li><a href="#s11">Differences of opinion (main contested issues)</a></li>
+          
+          <li><a href="#s12">Practical action items (recommended practice)</a></li>
+          
+          <li><a href="#s13">Final notes / cautions</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Rules of Agency - July 24, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-07-24</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Topic</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Rules of Agency</h1>
+          <time datetime="2025-07-24T17:00:27">Thursday, July 24, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Topic</h2>
 <p>Conditions and limits of agency (wakāla): when an agent must be appointed, who may serve as agent, contested cases among classical jurists, and related transactional issues (future property, worship, qabḍ, modern financial instruments).</p>
-<h2>Definition</h2>
+<h2 id="s2">Definition</h2>
 <ul>
 <li>Agency (wakāla): one person empowers another to perform a legal act on his behalf.</li>
 <li>Taʿyīn (appointment/identification): naming or specifying the agent — a principal condition discussed: normally the agent must be identified (named or clearly designated).</li>
 </ul>
-<h2>Core legal principles / key rulings</h2>
+<h2 id="s3">Core legal principles / key rulings</h2>
 <ul>
 <li>General rule: the agent should be specifically appointed (taʿyīn). Vague formulas (e.g., “I appoint someone”) are generally invalid unless context or wording limits them or they occur in a jaʿāla (wage-for-service) structure.</li>
 <li>Principal competency test: if a person may validly perform the act personally, he may generally be a valid agent for others in that matter. If one cannot validly act for himself, he generally cannot validly act as agent in that same act.</li>
@@ -226,19 +74,19 @@
 <li>Acts intrinsically requiring personal intention (taʿabbud) or that are inherently personal (certain oaths, vows, testimony, some worship acts) are generally not delegable — with recognized exceptions (Hajj, ʿumrah, zakāh, sacrifice, etc., according to schools and conditions).</li>
 <li>Transactions that create obligations binding the principal (yulzim al-sayyid) require explicit authority; a servant/slave needs the master’s permission to bind the master’s liability.</li>
 </ul>
-<h2>Evidences and authorities</h2>
+<h2 id="s4">Evidences and authorities</h2>
 <ul>
 <li>No Qur’an or Prophetic hadith were quoted in the recorded segments. Rulings rely on classical juristic principles and analogy.</li>
 <li>Classical authorities cited: Ibn Hajar, Shaykh al-Islām Zakariyā al-Anṣārī, Muḥammad al‑Ramlī (and his adoption in al‑Mughni), Ibn Qāsim, al‑Māwardī, Khatīb al‑Sharbinī, Ibn al‑Ṣalāḥ, al‑Jūrī, al‑Adhrāʿī, and later works (al‑Mughni, Nihāya). These form the basis of the differences recorded.</li>
 </ul>
-<h2>Who may not validly serve as agent (general prohibitions)</h2>
+<h2 id="s5">Who may not validly serve as agent (general prohibitions)</h2>
 <ul>
 <li>Those who cannot validly perform the act for themselves: unconscious, insane, mentally incompetent (safīh/imbecile), and persons whose direct acts would be void in the same matter (e.g., an invalid marriage offer/acceptance).</li>
 <li>Openly untrustworthy sinners (fāsiq): generally barred from agency over guardianship or ward property and other trust-sensitive matters because of lack of reliability.</li>
 <li>Persons whose acts are legally ineffective for the same transaction (e.g., one forbidden to make the act by law).</li>
 <li>Animals and other non-human beings: cannot be agents nor valid sources of legal permission (even if trained to mimic speech).</li>
 </ul>
-<h2>Notable exceptions and nuanced cases</h2>
+<h2 id="s6">Notable exceptions and nuanced cases</h2>
 <ul>
 <li>Jaʿāla / wage-for-service: in work-for-pay contexts (e.g., “whoever performs Hajj for me, receives X”), the doer is treated as agent even without being named — classical allowance for jaʿāla.</li>
 <li>Child / minor:</li>
@@ -257,7 +105,7 @@
 <li>Narrow transactions (specific identified item and price, no custody transfer) — some jurists permit even a fāsiq on reduced-risk grounds (Ibn Hajar objected to a blanket disqualification in such cases).</li>
 <li>Animals and parroting slaves: statements made by animals are not accepted as legal permissions; a human’s false claim (slave or free) needs corroboration.</li>
 </ul>
-<h2>Agency in acts of worship, oaths, vows and personal status</h2>
+<h2 id="s7">Agency in acts of worship, oaths, vows and personal status</h2>
 <ul>
 <li>General rule: many acts of worship and personal acts requiring intention (prayer, taking an oath, vows, certain testimony) are not delegable.</li>
 <li>Recognized delegable religious acts (classical exceptions, subject to conditions):</li>
@@ -269,7 +117,7 @@
 <li>Washing the dead (ghusl) and testimony: many jurists treat as non‑delegable or limit delegability; testimony is an act tied to direct witnessing and is not transferred by agency except in necessity.</li>
 <li>Rationale: the personal, intentional, and worshipful character of these acts makes personal performance required; where jurists allow delegation, they rely on specific analogies and precedents.</li>
 </ul>
-<h2>Agency over future or contingent property / suspended agency</h2>
+<h2 id="s8">Agency over future or contingent property / suspended agency</h2>
 <ul>
 <li>Principle: agency normally applies to what the principal currently owns or has authority over at the time of delegation.</li>
 <li>Agency over future-acquired items:</li>
@@ -278,14 +126,14 @@
 <li>Disputed when agency is general and not clearly contingent: some jurists require present ownership; others (e.g., certain positions attributed to Ibn al‑Ṣalāḥ and later works) are more permissive.</li>
 <li>Effect of subsequent nullification: acts validly performed by an agent while agency was effective remain valid even if the agency later becomes void (majority/later authorities). Some earlier critics disputed this, but later mainstream works upheld validity of validly executed acts.</li>
 </ul>
-<h2>Agency in litigation / rights arising after delegation</h2>
+<h2 id="s9">Agency in litigation / rights arising after delegation</h2>
 <ul>
 <li>Dispute: whether an agency to pursue a principal’s rights covers rights arising after the agency was granted.</li>
 <li>Ibn al‑Ṣalāḥ: yes — agency to pursue includes subsequent rights.</li>
 <li>Some others (e.g., al‑Jūrī) disagreed.</li>
 <li>Later authorities (Nihāya, al‑Mughni) generally follow Ibn al‑Ṣalāḥ.</li>
 </ul>
-<h2>Agency and qabḍ / modern financial matters</h2>
+<h2 id="s10">Agency and qabḍ / modern financial matters</h2>
 <ul>
 <li>Qabḍ (taking/possession) is central to sales; classical requirement: delivery/possession (qabd) or a valid legal substitute required for valid transfer.</li>
 <li>Bank account credit as qabḍ:</li>
@@ -299,7 +147,7 @@
 <li>Treat bank receipts, digital tokens, or cheques as documentary claims; only when the mechanism actually effects irrevocable control/transfer (earmarking, physical custody, or bank irrevocable holding) can such instruments be treated as equivalent to qabḍ.</li>
 <li>Practical posture: prefer immediate, enforceable delivery or properly structured partnerships; consult a scholar for contract mechanics.</li>
 </ul>
-<h2>Differences of opinion (main contested issues)</h2>
+<h2 id="s11">Differences of opinion (main contested issues)</h2>
 <ul>
 <li>Taʿyīn vs. general wording:</li>
 <li>Some jurists (Zakariyā al‑Anṣārī, al‑Ramlī; followed in al‑Mughni) allow certain general-wordings in context; Ibn Ḥajar insisted on specific naming as the safe rule.</li>
@@ -314,7 +162,7 @@
 <li>Agency in worship:</li>
 <li>Majority restrict delegation; exceptions (Hajj, zakāh, udhiyya) accepted with conditions; specific acts like vows/oaths/testimony remain largely non‑delegable.</li>
 </ul>
-<h2>Practical action items (recommended practice)</h2>
+<h2 id="s12">Practical action items (recommended practice)</h2>
 <ul>
 <li>Appoint agents explicitly: name the agent, define the scope, limits, and timeframe in writing whenever possible. Avoid vague phrases unless the context is true jaʿāla-type work-for-wage.</li>
 <li>Confirm principal’s power to dispose: ensure the principal owns or legitimately controls the item at delegation, or explicitly state and condition agency over specified future acquisitions.</li>
@@ -326,16 +174,14 @@
 <li>For bank transfers and modern instruments: treat account credit as valid qabḍ when the recipient can dispose of funds; otherwise seek clarity. Avoid buying pre‑extraction commodity certificates that lack enforceable delivery; structure as partnership or guaranteed custody if necessary.</li>
 <li>When in doubt, prefer explicitity, written authorizations, and consult a qualified jurist for modern contract forms or disputed cases.</li>
 </ul>
-<h2>Final notes / cautions</h2>
+<h2 id="s13">Final notes / cautions</h2>
 <ul>
 <li>The lesson cites classical juristic reasoning and authorities; no direct Qurʾān or ḥadīth texts were quoted in the recorded segments.</li>
 <li>Some examples reflect historical institutions (slavery, sale of persons) and need to be adapted to modern legal and ethical contexts; always cross-check with contemporary law and a qualified mufti for practical application.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

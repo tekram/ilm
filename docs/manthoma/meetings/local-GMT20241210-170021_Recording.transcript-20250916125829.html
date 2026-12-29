@@ -4,219 +4,109 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Menstrual Laws in Islamic Fiqh - December 10, 2024</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Menstrual Laws in Islamic Fiqh - December 10, 2024</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Menstrual Laws in Islamic Fiqh - December 10, 2024</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Summary of the Lesson on Islamic Law (Fiqh) Regarding Menstruation</a></li>
+          
+          <li class="sub"><a href="#s2">Introduction</a></li>
+          
+          <li class="sub"><a href="#s3">Key Rulings on Menstruation</a></li>
+          
+          <li class="sub"><a href="#s4">Differences of Opinion</a></li>
+          
+          <li class="sub"><a href="#s5">Practical Action Items</a></li>
+          
+          <li class="sub"><a href="#s6">Conclusion</a></li>
+          
+          <li><a href="#s7">Summary of Islamic Law (Fiqh) on Menstrual Cycles</a></li>
+          
+          <li class="sub"><a href="#s8">Key Concepts</a></li>
+          
+          <li class="sub"><a href="#s9">Rulings on Menstrual Cycles</a></li>
+          
+          <li class="sub"><a href="#s10">Opinions on Irregular Bleeding</a></li>
+          
+          <li class="sub"><a href="#s11">Evidence</a></li>
+          
+          <li class="sub"><a href="#s12">Practical Action Items</a></li>
+          
+          <li class="sub"><a href="#s13">Conclusion</a></li>
+          
+          <li><a href="#s14">Summary of Key Issues Discussed</a></li>
+          
+          <li class="sub"><a href="#s15">Marriage Contract Validity</a></li>
+          
+          <li class="sub"><a href="#s16">Important Definitions</a></li>
+          
+          <li class="sub"><a href="#s17">Rulings and Evidences</a></li>
+          
+          <li class="sub"><a href="#s18">Differences of Opinion</a></li>
+          
+          <li class="sub"><a href="#s19">Practical Action Items</a></li>
+          
+          <li class="sub"><a href="#s20">Conclusion</a></li>
+          
+          <li><a href="#s21">Summary of Menstrual Blood Classification</a></li>
+          
+          <li class="sub"><a href="#s22">Key Concepts</a></li>
+          
+          <li class="sub"><a href="#s23">Rulings on Menstrual Blood</a></li>
+          
+          <li class="sub"><a href="#s24">Differences of Opinion</a></li>
+          
+          <li class="sub"><a href="#s25">Practical Action Items</a></li>
+          
+          <li class="sub"><a href="#s26">Recommendations for Further Study</a></li>
+          
+          <li class="sub"><a href="#s27">Conclusion</a></li>
+          
+          <li><a href="#s28">Summary of Lesson Part 6/6</a></li>
+          
+          <li class="sub"><a href="#s29">Introduction</a></li>
+          
+          <li class="sub"><a href="#s30">Key Rulings and Definitions</a></li>
+          
+          <li class="sub"><a href="#s31">Evidences</a></li>
+          
+          <li class="sub"><a href="#s32">Differences of Opinion</a></li>
+          
+          <li class="sub"><a href="#s33">Practical Action Items</a></li>
+          
+          <li class="sub"><a href="#s34">Conclusion</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Menstrual Laws in Islamic Fiqh - December 10, 2024</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2024-12-10</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Summary of the Lesson on Islamic Law (Fiqh) Regarding Menstruation</h2>
-<h3>Introduction</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Menstrual Laws in Islamic Fiqh</h1>
+          <time datetime="2024-12-10T17:00:21">Tuesday, December 10, 2024</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Summary of the Lesson on Islamic Law (Fiqh) Regarding Menstruation</h2>
+<h3 id="s2">Introduction</h3>
 <ul>
 <li>The lesson focuses on menstruation (haidh) and its rulings based on Islamic jurisprudence.</li>
 </ul>
-<h3>Key Rulings on Menstruation</h3>
+<h3 id="s3">Key Rulings on Menstruation</h3>
 <ul>
 <li><strong>Establishment of Menstruation</strong>:</li>
 <li>Menstruation is determined by a woman's habit, regardless of its duration. It can be established even if it exceeds 90 days, contrary to some scholars' views.</li>
@@ -225,126 +115,124 @@
 <li><strong>Example of a New Menstruant</strong>:</li>
 <li>A new menstruant who sees blood for one day and night, followed by 15 days of purity, would have a cycle of 16 days.</li>
 </ul>
-<h3>Differences of Opinion</h3>
+<h3 id="s4">Differences of Opinion</h3>
 <ul>
 <li>Scholars differ on establishing habitual menstruation:</li>
 <li>Some require only one occurrence to establish a cycle, while others insist on multiple occurrences.</li>
 </ul>
-<h3>Practical Action Items</h3>
+<h3 id="s5">Practical Action Items</h3>
 <ul>
 <li>Women should track their menstrual cycles to establish patterns and reassess if they experience changes.</li>
 <li>If a woman sees blood outside her habitual cycle, it may not count unless it aligns with her established pattern.</li>
 </ul>
-<h3>Conclusion</h3>
+<h3 id="s6">Conclusion</h3>
 <ul>
 <li>Understanding individual circumstances is crucial in determining menstruation and purity, emphasizing the need for careful consideration of habits.</li>
 </ul>
-<h2>Summary of Islamic Law (Fiqh) on Menstrual Cycles</h2>
-<h3>Key Concepts</h3>
+<h2 id="s7">Summary of Islamic Law (Fiqh) on Menstrual Cycles</h2>
+<h3 id="s8">Key Concepts</h3>
 <ul>
 <li><strong>Menstrual Cycle (Hayd)</strong>: Regular discharge of blood, typically lasting five days.</li>
 <li><strong>Purity (Tuhur)</strong>: The period between cycles, generally around 30 days.</li>
 </ul>
-<h3>Rulings on Menstrual Cycles</h3>
+<h3 id="s9">Rulings on Menstrual Cycles</h3>
 <ul>
 <li>A woman typically has five menstrual cycles followed by 30 days of purity. Bleeding after this is classified as irregular bleeding (istihada).</li>
 </ul>
-<h3>Opinions on Irregular Bleeding</h3>
+<h3 id="s10">Opinions on Irregular Bleeding</h3>
 <p>1. <strong>Abu Ishaq Al-Marwazi</strong>: Bleeding after five cycles means no menstrual cycle for that month.</p>
 <p>2. <strong>Majority Opinion</strong>: Bleeding after five cycles is still counted as menstruation.</p>
-<h3>Evidence</h3>
+<h3 id="s11">Evidence</h3>
 <ul>
 <li>The majority opinion is based on established habits, supported by Qur'an and Hadith emphasizing clarity in determining purity.</li>
 </ul>
-<h3>Practical Action Items</h3>
+<h3 id="s12">Practical Action Items</h3>
 <ul>
 <li>Women should track their cycles and consult scholars regarding irregular bleeding to determine their status.</li>
 </ul>
-<h3>Conclusion</h3>
+<h3 id="s13">Conclusion</h3>
 <ul>
 <li>Recognizing established patterns and differences of opinion among scholars is essential for understanding menstrual cycles in Islamic law.</li>
 </ul>
-<h2>Summary of Key Issues Discussed</h2>
-<h3>Marriage Contract Validity</h3>
+<h2 id="s14">Summary of Key Issues Discussed</h2>
+<h3 id="s15">Marriage Contract Validity</h3>
 <ul>
 <li>The validity of a marriage contract lacking explicit acceptance from the groom was discussed, highlighting the Hanafi school's view on the necessity of clear acceptance.</li>
 </ul>
-<h3>Important Definitions</h3>
+<h3 id="s16">Important Definitions</h3>
 <ul>
 <li><strong>Iddah</strong>: The waiting period after divorce or death before remarrying.</li>
 <li><strong>Istihada</strong>: Irregular bleeding outside the normal menstrual cycle.</li>
 </ul>
-<h3>Rulings and Evidences</h3>
+<h3 id="s17">Rulings and Evidences</h3>
 <ul>
 <li>Menstrual blood classification is based on color and duration, with specific Hadith supporting these classifications.</li>
 </ul>
-<h3>Differences of Opinion</h3>
+<h3 id="s18">Differences of Opinion</h3>
 <ul>
 <li>Scholars differ on how to classify overlapping bleeding with habitual cycles, with varying opinions on prioritizing color versus habitual patterns.</li>
 </ul>
-<h3>Practical Action Items</h3>
+<h3 id="s19">Practical Action Items</h3>
 <ul>
 <li>Ensure explicit agreement in marriage contracts and educate women on menstrual classifications.</li>
 </ul>
-<h3>Conclusion</h3>
+<h3 id="s20">Conclusion</h3>
 <ul>
 <li>The meeting underscored the importance of understanding Islamic laws on marriage and menstruation, with a commitment to further study.</li>
 </ul>
-<h2>Summary of Menstrual Blood Classification</h2>
-<h3>Key Concepts</h3>
+<h2 id="s21">Summary of Menstrual Blood Classification</h2>
+<h3 id="s22">Key Concepts</h3>
 <ul>
 <li><strong>Menstrual Blood (Hayd)</strong>: Classification based on color and duration, particularly distinguishing between black and red blood.</li>
 </ul>
-<h3>Rulings on Menstrual Blood</h3>
+<h3 id="s23">Rulings on Menstrual Blood</h3>
 <ul>
 <li>Black blood is considered menstrual blood, while red may have different implications based on duration.</li>
 </ul>
-<h3>Differences of Opinion</h3>
+<h3 id="s24">Differences of Opinion</h3>
 <ul>
 <li>Scholars have varying views on prioritizing habitual cycles versus distinguishing characteristics in blood classification.</li>
 </ul>
-<h3>Practical Action Items</h3>
+<h3 id="s25">Practical Action Items</h3>
 <ul>
 <li>Women should observe their menstrual patterns and consult scholars if confusion arises regarding classifications.</li>
 </ul>
-<h3>Recommendations for Further Study</h3>
+<h3 id="s26">Recommendations for Further Study</h3>
 <ul>
 <li>Suggested reading on Islamic jurisprudence to enhance understanding of menstrual issues.</li>
 </ul>
-<h3>Conclusion</h3>
+<h3 id="s27">Conclusion</h3>
 <ul>
 <li>The lesson emphasized the nuances of menstrual blood classification and the importance of recognizing scholarly differences.</li>
 </ul>
-<h2>Summary of Lesson Part 6/6</h2>
-<h3>Introduction</h3>
+<h2 id="s28">Summary of Lesson Part 6/6</h2>
+<h3 id="s29">Introduction</h3>
 <ul>
 <li>The lesson emphasizes the importance of peace and mercy in Islamic interactions.</li>
 </ul>
-<h3>Key Rulings and Definitions</h3>
+<h3 id="s30">Key Rulings and Definitions</h3>
 <ul>
 <li><strong>Islamic Law (Fiqh)</strong>: Governs Muslim actions based on the Qur'an and Sunnah.</li>
 </ul>
-<h3>Evidences</h3>
+<h3 id="s31">Evidences</h3>
 <ul>
 <li>Qur'an and Hadith are primary sources for deriving rulings.</li>
 </ul>
-<h3>Differences of Opinion</h3>
+<h3 id="s32">Differences of Opinion</h3>
 <ul>
 <li>Scholars may interpret rulings differently, and it's essential to respect these differences.</li>
 </ul>
-<h3>Practical Action Items</h3>
+<h3 id="s33">Practical Action Items</h3>
 <ul>
 <li>Engage in continuous learning about Islamic law and apply discussed rulings in daily life.</li>
 </ul>
-<h3>Conclusion</h3>
+<h3 id="s34">Conclusion</h3>
 <ul>
 <li>The lesson highlights the importance of seeking knowledge and community support in practicing Islam.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

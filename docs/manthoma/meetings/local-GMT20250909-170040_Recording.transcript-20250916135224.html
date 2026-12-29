@@ -4,215 +4,77 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sale of Inherited Shares - September 09, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Sale of Inherited Shares - September 09, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Sale of Inherited Shares - September 09, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Case: sale and post‑sale vows (nadhar) in a joint inheritance</a></li>
+          
+          <li class="sub"><a href="#s2">Facts</a></li>
+          
+          <li class="sub"><a href="#s3">Key rulings (concise)</a></li>
+          
+          <li class="sub"><a href="#s4">Definitions and jurisprudential points used</a></li>
+          
+          <li class="sub"><a href="#s5">Evidences and authorities</a></li>
+          
+          <li class="sub"><a href="#s6">Differences of opinion / technical distinctions</a></li>
+          
+          <li class="sub"><a href="#s7">Practical action items (sale &amp; vow disputes)</a></li>
+          
+          <li><a href="#s8">Purification (najāsa): stains, odors, and required procedures</a></li>
+          
+          <li class="sub"><a href="#s9">Classifications and definitions</a></li>
+          
+          <li class="sub"><a href="#s10">Key rulings and procedures</a></li>
+          
+          <li class="sub"><a href="#s11">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s12">Practical action items (cleaning and ritual practice)</a></li>
+          
+          <li><a href="#s13">Partnership withdrawals: rabb al‑māl and mudārib</a></li>
+          
+          <li class="sub"><a href="#s14">Scenario</a></li>
+          
+          <li class="sub"><a href="#s15">Rulings applied</a></li>
+          
+          <li class="sub"><a href="#s16">Practical action items (for partnerships)</a></li>
+          
+          <li><a href="#s17">Islamic finance references &amp; methodological recommendations</a></li>
+          
+          <li class="sub"><a href="#s18">Authorities and standards mentioned</a></li>
+          
+          <li class="sub"><a href="#s19">Practical action items (research &amp; institutional practice)</a></li>
+          
+          <li><a href="#s20">Final summary — bottom line and recommended steps</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Sale of Inherited Shares - September 09, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-09-09</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Case: sale and post‑sale vows (nadhar) in a joint inheritance</h2>
-<h3>Facts</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Sale of Inherited Shares</h1>
+          <time datetime="2025-09-09T17:00:40">Tuesday, September 9, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Case: sale and post‑sale vows (nadhar) in a joint inheritance</h2>
+<h3 id="s2">Facts</h3>
 <ul>
 <li>Three brothers inherit mixed estate (gold, silver, land, livestock, furniture, cash) held jointly.</li>
 <li>One brother (seller) sold his inherited share to a co‑heir (buyer) and received payment.</li>
@@ -220,7 +82,7 @@
 <li>The seller later died; his heirs claim the sold property as part of the estate. The buyer relies on the sale and the vows.</li>
 <li>Additional questions: effect of a pre‑death confession by the seller; effect and reward for a reconciler appointed by the parties.</li>
 </ul>
-<h3>Key rulings (concise)</h3>
+<h3 id="s3">Key rulings (concise)</h3>
 <ul>
 <li>The sale, as described, is likely defective (void/baatil or fasid) in many typical joint‑share cases; such defective sales do not transfer ownership in the usual way.</li>
 <li>A vow (nadhar) made after a sale that is void is nevertheless a valid, independent religious obligation; the vow remains binding even if the antecedent sale is null.</li>
@@ -228,14 +90,14 @@
 <li>If instead the sale was in fact valid and became binding, or if the vow was made during a khiyār (option) period, different rulings apply: a vow during khiyār may annul the sale in some transmissions; a vow after a firm sale is an independent obligation. Outcomes depend on timing and proof.</li>
 <li>A reconciler (accepted by disputants) who effects reconciliation is rewarded spiritually; an accepted settlement reached with clear terms and witnesses is legally effective.</li>
 </ul>
-<h3>Definitions and jurisprudential points used</h3>
+<h3 id="s4">Definitions and jurisprudential points used</h3>
 <ul>
 <li>Void/defective sale (baatil/fasid): a sale affected by legal defects (e.g., prohibited riba‑type barter of like metals without equality/hand‑to‑hand, ambiguity of subject or price, selling undivided joint shares without specification).</li>
 <li>Nadhar (vow): a unilateral religious declaration creating a binding obligation; valid whether it concerns existent or nonexistent, known or unknown items (classical position cited).</li>
 <li>Khiyār (option): period in which a contracting party may rescind the sale; whether a vow made in khiyār annuls the sale is a disputed technical matter.</li>
 <li>Transfer (taslim / qabḍ): physical/constructive delivery and receipt; decisive for whether ownership passed.</li>
 </ul>
-<h3>Evidences and authorities</h3>
+<h3 id="s5">Evidences and authorities</h3>
 <ul>
 <li>No Qurʾān or Prophetic ḥadīth were quoted in the transcript; the ruling relies on madhhab literature and fatāwā.</li>
 <li>Classical/Shāfiʿī authorities cited/transmitted:</li>
@@ -244,7 +106,7 @@
 <li>Abu Bakr al‑Khaṭīb — nuanced reading limiting generic vows to what actually belonged at the time of the vow (post‑inheritance increases excluded unless specified).</li>
 <li>General reliance on Shāfiʿī texts (al‑Baghiyah, al‑Tuhfa, Nawawī transmissions).</li>
 </ul>
-<h3>Differences of opinion / technical distinctions</h3>
+<h3 id="s6">Differences of opinion / technical distinctions</h3>
 <ul>
 <li>Timing is decisive:</li>
 <li>Sale valid and final → vow functions as a separate obligation; buyer’s ownership generally protected.</li>
@@ -254,7 +116,7 @@
 <li>Some jurists interpret it to include only what the vower actually had at the moment of the vow; increases after inheritance are not included unless expressly stated.</li>
 <li>Others read broader coverage but commentators advise precise wording to avoid dispossessing heirs.</li>
 </ul>
-<h3>Practical action items (sale & vow disputes)</h3>
+<h3 id="s7">Practical action items (sale & vow disputes)</h3>
 <ul>
 <li>Immediately collect and preserve evidence:</li>
 <li>Written sale contract, receipts, date/time stamps, witnesses, proof of payment, proof of delivery/possession.</li>
@@ -266,8 +128,8 @@
 <li>Reconciliation: encourage mediation; an accepted settlement with clear terms and witnesses is effective and meritorious.</li>
 </ul>
 <hr>
-<h2>Purification (najāsa): stains, odors, and required procedures</h2>
-<h3>Classifications and definitions</h3>
+<h2 id="s8">Purification (najāsa): stains, odors, and required procedures</h2>
+<h3 id="s9">Classifications and definitions</h3>
 <ul>
 <li>By intensity: mughaladha (severe, e.g., dog/pig), mutawassiṭa (intermediate), mukhafafa (light, e.g., infant pre‑weaning urine).</li>
 <li>By detectability:</li>
@@ -276,7 +138,7 @@
 <li>Technical steps:</li>
 <li>al‑hath (scraping/rubbing) and al‑qars (pinching/rubbing with fingers) — methods to bring out embedded residue.</li>
 </ul>
-<h3>Key rulings and procedures</h3>
+<h3 id="s10">Key rulings and procedures</h3>
 <ul>
 <li>Dog/pig contamination: seven washes required; one wash should use pure earth mixed into water to murk it (classical majority).</li>
 <li>Infant urine (pre‑weaning): rinsing with water until clean is sufficient; scrubbing not required.</li>
@@ -287,12 +149,12 @@
 <li>Obligation of al‑hath and al‑qars: the lesson adopts the position that these are required steps (a condition) before declaring purity, not mere recommendation.</li>
 <li>Threshold practical rule: if impurity persists after three washings with al‑hath/al‑qars each time, and further removal is impracticable, one may — according to an authoritative strand — consider the item pure; but consult local authority because there is a dissenting opinion.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s11">Differences of opinion</h3>
 <ul>
 <li>Whether al‑hath/al‑qars are obligatory or merely recommended.</li>
 <li>Whether persistence of smell/color after washing excuses the person (majority allow excusal in hardship; some insist on complete removal using forceful means if feasible).</li>
 </ul>
-<h3>Practical action items (cleaning and ritual practice)</h3>
+<h3 id="s12">Practical action items (cleaning and ritual practice)</h3>
 <ul>
 <li>For sensory impurities: perform al‑hath and al‑qars and wash up to three times; use appropriate cleaning agents and attempt to remove smell/color.</li>
 <li>For dog/pig: perform seven washes; include one wash with earth.</li>
@@ -302,12 +164,12 @@
 <li>Document cleaning attempts where institutional rulings are required (e.g., bank/organization guidance).</li>
 </ul>
 <hr>
-<h2>Partnership withdrawals: rabb al‑māl and mudārib</h2>
-<h3>Scenario</h3>
+<h2 id="s13">Partnership withdrawals: rabb al‑māl and mudārib</h2>
+<h3 id="s14">Scenario</h3>
 <ul>
 <li>Capital owner (rabb al‑māl) and working partner (mudārib) run a joint business; both had permission to “take what they need” or withdrawals occurred at separation.</li>
 </ul>
-<h3>Rulings applied</h3>
+<h3 id="s15">Rulings applied</h3>
 <ul>
 <li>Mudārib withdrawals:</li>
 <li>With permission: treated as an advance/loan (debt) to be settled in final accounting; mudārib must return equivalent or settle at partition.</li>
@@ -316,7 +178,7 @@
 <li>Capital owner’s withdrawals are treated as withdrawals from his capital/entitlement, not as theft from the mudārib (assuming they fall within agreed rights); they reduce his capital/share accordingly.</li>
 <li>General principle: mudārib does not own profit or entitlement until accounting and division; unauthorized consumption by mudārib creates obligation to repay.</li>
 </ul>
-<h3>Practical action items (for partnerships)</h3>
+<h3 id="s16">Practical action items (for partnerships)</h3>
 <ul>
 <li>Document any agreement on withdrawals and permitted uses (written clause preferable).</li>
 <li>At separation prepare inventory and record all authorized/unauthorized withdrawals; treat unauthorized mudārib withdrawals as debt/liability.</li>
@@ -324,22 +186,22 @@
 <li>Use clear accounting in partition: apply withdrawals against capital or record as advances per agreement.</li>
 </ul>
 <hr>
-<h2>Islamic finance references & methodological recommendations</h2>
-<h3>Authorities and standards mentioned</h3>
+<h2 id="s17">Islamic finance references & methodological recommendations</h2>
+<h3 id="s18">Authorities and standards mentioned</h3>
 <ul>
 <li>AAOIFI (Accounting and Auditing Organization for Islamic Financial Institutions): recommended primary standard‑set for contemporary Islamic finance; use its standards as working reference.</li>
 <li>Islamic Economic Forum (Forum al‑Iqtisad al‑Islami): recommended for collective, researched fatāwā and jurisprudential craft.</li>
 <li>Majmaʿ al‑Fiqh al‑Islami and major bank Shariʿah boards (e.g., Al‑Rajhi): useful complementary references.</li>
 <li>Key reading recommended: Shaykh Muḥammad Taqi al‑Uthmānī, Fiqh al‑Buyūʿ (two volumes) for contemporary sales jurisprudence.</li>
 </ul>
-<h3>Practical action items (research & institutional practice)</h3>
+<h3 id="s19">Practical action items (research & institutional practice)</h3>
 <ul>
 <li>Use AAOIFI and Islamic Economic Forum outputs as primary practical references for institutional rulings; cite Majmaʿ and bank boards as corroboration.</li>
 <li>Maintain communication lines with forum/board scholars for case‑specific clarifications.</li>
 <li>Adopt a studied group opinion process for institutional fatāwā; keep model contract forms and clear drafting clauses (e.g., conditioning vows on sale becoming binding).</li>
 </ul>
 <hr>
-<h2>Final summary — bottom line and recommended steps</h2>
+<h2 id="s20">Final summary — bottom line and recommended steps</h2>
 <ul>
 <li>Verify facts first: sequence (sale → vows), proof of payment, delivery/possession, precise wording of vows, and whether sale fell within khiyār or was null from the start.</li>
 <li>Legal conclusion based on the lesson:</li>
@@ -349,12 +211,10 @@
 <li>For purification and ritual practice: follow the stepwise cleaning procedure (al‑hath/al‑qars, repeated washings), apply seven washes with earth for dog/pig, and consult a jurist in borderline cases where removal is impracticable.</li>
 <li>For partnerships and institutional practice: document withdrawal permissions, account at partition, and treat unauthorized mudārib withdrawals as liabilities.</li>
 <li>Encourage reconciliation: a reconciler accepted by the parties who settles the matter is both legally effective (if properly witnessed/recorded) and spiritually meritorious.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

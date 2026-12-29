@@ -4,222 +4,90 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Usufruct Bequest Rules - September 30, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Usufruct Bequest Rules - September 30, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-majma-al-fatawa-bilhind">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Majma Al-Fatawa Bilhind</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Usufruct Bequest Rules - September 30, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Summary of Lessons — combined translation and fiqh rulings</a></li>
+          
+          <li><a href="#s2">Case 1 — Jointly owned house with a bequeathed usufruct (manfaʿa)</a></li>
+          
+          <li class="sub"><a href="#s3">Facts</a></li>
+          
+          <li class="sub"><a href="#s4">Key rulings and principles</a></li>
+          
+          <li class="sub"><a href="#s5">Differences of opinion / authorities</a></li>
+          
+          <li class="sub"><a href="#s6">Evidences / citations</a></li>
+          
+          <li class="sub"><a href="#s7">Practical action items</a></li>
+          
+          <li><a href="#s8">Case 2 — Sale of land contracted by a measured sowing/produce (shortfall in agreed measure)</a></li>
+          
+          <li class="sub"><a href="#s9">Facts</a></li>
+          
+          <li class="sub"><a href="#s10">Key rulings and principles</a></li>
+          
+          <li class="sub"><a href="#s11">Differences of opinion / authorities</a></li>
+          
+          <li class="sub"><a href="#s12">Evidences / citations</a></li>
+          
+          <li class="sub"><a href="#s13">Practical action items</a></li>
+          
+          <li><a href="#s14">Key definitions and technical terms</a></li>
+          
+          <li><a href="#s15">Fiqh councils, methodology, and conference procedures (lessons from Majma‘ and Indian practice)</a></li>
+          
+          <li class="sub"><a href="#s16">Decisions vs. recommendations</a></li>
+          
+          <li class="sub"><a href="#s17">Institutional notes and differences between councils</a></li>
+          
+          <li class="sub"><a href="#s18">Standard procedure of a fiqh research conference (stepwise)</a></li>
+          
+          <li class="sub"><a href="#s19">Treatment of differences and minority opinions</a></li>
+          
+          <li class="sub"><a href="#s20">Practical action items for councils, scholars, and organizers</a></li>
+          
+          <li><a href="#s21">Evidences and textual attributions</a></li>
+          
+          <li><a href="#s22">Consolidated practical checklist (what to do in practice)</a></li>
+          
+          <li><a href="#s23">Final notes / caveats</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Usufruct Bequest Rules - September 30, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-09-30</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Summary of Lessons — combined translation and fiqh rulings</h2>
-<h2>Case 1 — Jointly owned house with a bequeathed usufruct (manfaʿa)</h2>
-<h3>Facts</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">مجمع الفتاوى بالهند</span>
+          <h1>Usufruct Bequest Rules</h1>
+          <time datetime="2025-09-30T17:00:31">Tuesday, September 30, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Summary of Lessons — combined translation and fiqh rulings</h2>
+<h2 id="s2">Case 1 — Jointly owned house with a bequeathed usufruct (manfaʿa)</h2>
+<h3 id="s3">Facts</h3>
 <ul>
 <li>A deceased bequeathed the usufruct/benefit of a house for a specified (limited) period.</li>
 <li>The house itself is co‑owned by several heirs.</li>
 <li>Question: Can one co‑owner sell his share (immediately and absolutely) to another co‑owner or a third party while the usufruct is due to a legatee? Is that sale valid/enforceable?</li>
 </ul>
-<h3>Key rulings and principles</h3>
+<h3 id="s4">Key rulings and principles</h3>
 <ul>
 <li>Prohibition to defeat the legatee’s right:</li>
 <li>A co‑owner may not validly sell his share in a way that defeats a clearly bequeathed usufruct granted to someone else. Such a sale is ineffective insofar as it harms the legatee’s right.</li>
@@ -231,16 +99,16 @@
 <li>Relation to ordinary rented/sold property:</li>
 <li>The lesson contrasts ordinary sale/lease rules (where sale does not necessarily nullify a tenancy) with the special protective rule for bequests: a testamentary usufruct is a sharʿī right that cannot be defeated by unilateral sale of a co‑owner.</li>
 </ul>
-<h3>Differences of opinion / authorities</h3>
+<h3 id="s5">Differences of opinion / authorities</h3>
 <ul>
 <li>Adopted position (lesson): protect the legatee; sale that defeats the bequest is invalid except to the legatee or with the legatee’s consent.</li>
 <li>Minority/former view (attributed to al‑Ramli): sale by a partner to another partner or third party may be valid even if usufruct is due — the lesson rejects this as less sound here.</li>
 </ul>
-<h3>Evidences / citations</h3>
+<h3 id="s6">Evidences / citations</h3>
 <ul>
 <li>No Qurʾan or hadith excerpts were quoted in the lesson excerpt. Authorities referenced: al‑Ramli (minority view) and the adopted protecting view; general reliance on classical fiqh principles about protecting testamentary rights.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s7">Practical action items</h3>
 <ul>
 <li>Do not effect or register a sale of a co‑owner’s share that would defeat a clearly specified testamentary usufruct unless the legatee gives explicit written consent.</li>
 <li>When drafting a will/bequest of usufruct: make the duration and scope explicit and unambiguous.</li>
@@ -248,14 +116,14 @@
 <li>If unclear or disputed, consult a qualified jurist in your madhhab and examine the will’s exact wording.</li>
 </ul>
 <hr>
-<h2>Case 2 — Sale of land contracted by a measured sowing/produce (shortfall in agreed measure)</h2>
-<h3>Facts</h3>
+<h2 id="s8">Case 2 — Sale of land contracted by a measured sowing/produce (shortfall in agreed measure)</h2>
+<h3 id="s9">Facts</h3>
 <ul>
 <li>Sale agreed on condition that the land/produce measures a specified quantity (e.g., “20 dhirāʿ”).</li>
 <li>After cultivation/measurement the actual measure fell short by one unit.</li>
 <li>Questions: Is the sale valid? Does the buyer get a price reduction or the option to rescind?</li>
 </ul>
-<h3>Key rulings and principles</h3>
+<h3 id="s10">Key rulings and principles</h3>
 <ul>
 <li>Buyer’s option (khiyār) for deficiency:</li>
 <li>If the sold quantity/measure falls short of the agreed amount, the buyer acquires the option to rescind the contract (khiyār).</li>
@@ -270,16 +138,16 @@
 <li>If the object sold is specific and visible (maʿīyun), buyer’s khiyār applies for discovered shortfall.</li>
 <li>If the sale was of an obligation/indeterminate amount (fi al‑dhimmah) and the measurement unit is disputed with no prevailing custom, the sale may be invalid due to indeterminacy.</li>
 </ul>
-<h3>Differences of opinion / authorities</h3>
+<h3 id="s11">Differences of opinion / authorities</h3>
 <ul>
 <li>Classical texts (e.g., al‑Tuhfa) and commentators differ on resolving measurement words: some require specification or reliance on local custom; others treat sale of a specific visible plot as valid with khiyār even if parties held different understandings earlier.</li>
 <li>Al‑Mawardi and others noted: if the intended standard is the iron rod but a party insists on the hand cubit without local predominance, the contract may be defective.</li>
 </ul>
-<h3>Evidences / citations</h3>
+<h3 id="s12">Evidences / citations</h3>
 <ul>
 <li>References to classical fiqh discussions (al‑Tuhfa, al‑Mawardi, al‑Barqīnī/Balghīnī). No Qurʾan or hadith quotations were provided in the excerpt.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s13">Practical action items</h3>
 <ul>
 <li>Always specify measurement units precisely in land/produce sale contracts (state whether dhirāʿ means iron‑rod or hand cubit and, if possible, give the measure in meters/centimeters as well).</li>
 <li>Specify boundaries (hadd) in addition to measured counts to avoid conflict between number of units vs physical limits.</li>
@@ -288,7 +156,7 @@
 <li>Where local custom varies, state clearly which custom/standard the parties adopt.</li>
 </ul>
 <hr>
-<h2>Key definitions and technical terms</h2>
+<h2 id="s14">Key definitions and technical terms</h2>
 <ul>
 <li>Dhirāʿ (ذراع): cubit/rod length; two types:</li>
 <li>dhirāʿ al‑ḥadīd — iron‑rod (fixed standard)</li>
@@ -299,13 +167,13 @@
 <li>Jahālat al‑mustathnā’ (جهالة المستثنى): uncertainty about what was excluded or about the bequest’s scope/duration.</li>
 </ul>
 <hr>
-<h2>Fiqh councils, methodology, and conference procedures (lessons from Majma‘ and Indian practice)</h2>
-<h3>Decisions vs. recommendations</h3>
+<h2 id="s15">Fiqh councils, methodology, and conference procedures (lessons from Majma‘ and Indian practice)</h2>
+<h3 id="s16">Decisions vs. recommendations</h3>
 <ul>
 <li>Decision (qarar): a juristic ruling produced by the council; treated as authoritative in the council’s reading of Sharīʿa.</li>
 <li>Recommendation (tawsiyah): advisory, non‑binding guidance.</li>
 </ul>
-<h3>Institutional notes and differences between councils</h3>
+<h3 id="s17">Institutional notes and differences between councils</h3>
 <ul>
 <li>Indian Majma‘ al‑Fiqh al‑Islami:</li>
 <li>Established to produce collective, multidisciplinary juristic responses in India; active for decades and addressed many contemporary issues.</li>
@@ -317,7 +185,7 @@
 <li>Observed differences:</li>
 <li>Councils differ in methodology, representativeness, and openness to multiple madhāhib. Users should check the issuing body and its composition before relying on a ruling.</li>
 </ul>
-<h3>Standard procedure of a fiqh research conference (stepwise)</h3>
+<h3 id="s18">Standard procedure of a fiqh research conference (stepwise)</h3>
 <ul>
 <li>Topic selection by administrative/scientific council based on relevance and national conditions.</li>
 <li>Draft question sheet prepared and clarified by secretary/general secretary.</li>
@@ -330,12 +198,12 @@
 <li>Final recommendations printed as approved; minority opinions recorded and published alongside majority recommendations.</li>
 <li>The council avoids imposing recommendations lacking broad agreement.</li>
 </ul>
-<h3>Treatment of differences and minority opinions</h3>
+<h3 id="s19">Treatment of differences and minority opinions</h3>
 <ul>
 <li>Disagreements are preserved, represented in drafting committees, and printed alongside majority views with names of dissenting scholars.</li>
 <li>The council refrains from imposing recommendations where consensus is absent.</li>
 </ul>
-<h3>Practical action items for councils, scholars, and organizers</h3>
+<h3 id="s20">Practical action items for councils, scholars, and organizers</h3>
 <ul>
 <li>For councils/organizers:</li>
 <li>Include multidisciplinary experts early; maintain transparent review cycles and named reviewers.</li>
@@ -352,13 +220,13 @@
 <li>Request official copies (PDFs) for study and citation.</li>
 </ul>
 <hr>
-<h2>Evidences and textual attributions</h2>
+<h2 id="s21">Evidences and textual attributions</h2>
 <ul>
 <li>The lesson excerpts relied on classical fiqh manuals and commentaries (cited works include al‑Tuhfa, al‑Mawardi, references to al‑Ramli, al‑Barqīnī/Balghīnī).</li>
 <li>No explicit Qurʾan verses or Prophetic hadiths were quoted in the provided excerpts; rulings are presented as juristic reasoning based on classical authorities and procedural norms.</li>
 </ul>
 <hr>
-<h2>Consolidated practical checklist (what to do in practice)</h2>
+<h2 id="s22">Consolidated practical checklist (what to do in practice)</h2>
 <ul>
 <li>Estates / bequests:</li>
 <li>Draft usufruct bequests with precise scope and duration.</li>
@@ -375,16 +243,14 @@
 <li>When organizing juristic study: include multidisciplinary experts, distribute summaries in advance, and publish minority opinions alongside majority rulings.</li>
 </ul>
 <hr>
-<h2>Final notes / caveats</h2>
+<h2 id="s23">Final notes / caveats</h2>
 <ul>
 <li>Some transcript details (dates, numbers, transliterations) were unclear and should be verified from original printed reports or official records before citation.</li>
 <li>Where local practice or madhhabic precedent matters, follow the local qualified scholar’s ruling.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Majma Al-Fatawa Bilhind lessons</a></footer>
   </body>
 </html>

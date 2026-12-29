@@ -4,216 +4,68 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Iddah Rules for Twins - May 27, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Iddah Rules for Twins - May 27, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Iddah Rules for Twins - May 27, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Topic</a></li>
+          
+          <li><a href="#s2">Key definitions &amp; thresholds</a></li>
+          
+          <li><a href="#s3">Core legal problem (twins / staggered deliveries)</a></li>
+          
+          <li class="sub"><a href="#s4">Classical positions (three)</a></li>
+          
+          <li class="sub"><a href="#s5">Scholarly attributions (concise)</a></li>
+          
+          <li class="sub"><a href="#s6">Practical consequences (examples)</a></li>
+          
+          <li><a href="#s7">Intermittent bleeding after childbirth (rules)</a></li>
+          
+          <li><a href="#s8">Long or complicated cases</a></li>
+          
+          <li><a href="#s9">Practical rules for istihādhah / use of stuffing (tampons, pads) and bandaging</a></li>
+          
+          <li><a href="#s10">Intention in wudu for a mustahadhah, timing, and prayer validity</a></li>
+          
+          <li><a href="#s11">Other related rulings (concise)</a></li>
+          
+          <li><a href="#s12">Evidences &amp; attributions</a></li>
+          
+          <li><a href="#s13">Major points of disagreement (summary)</a></li>
+          
+          <li><a href="#s14">Practical checklist for action (concise)</a></li>
+          
+          <li><a href="#s15">Administrative / ancillary rulings noted</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Iddah Rules for Twins - May 27, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-05-27</span>
-          <span class="meta-chip">&#128336; 17:02</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Topic</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Iddah Rules for Twins</h1>
+          <time datetime="2025-05-27T17:02:18">Tuesday, May 27, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Topic</h2>
 <p>Postpartum bleeding (nifâs), intermittent bleeding after childbirth, continuous/irregular bleeding (istihādhah), related procedural rulings, and a few ancillary fiqh points (sujūd al‑sahw, sitting in prayer, prepaid ticket fees).</p>
-<h2>Key definitions & thresholds</h2>
+<h2 id="s2">Key definitions & thresholds</h2>
 <ul>
 <li>Twins (al‑tawāmin): births counted as “twins” juristically if interval < 6 months. If ≥ 6 months → treated as two separate pregnancies (no dispute).</li>
 <li>Nifâs: postpartum bleeding; Hanafi texts commonly work with a conventional upper limit of 60 days.</li>
@@ -222,25 +74,25 @@
 <li>Dam faṣād: “corrupt” or pathological blood (technical category for bleeding neither clearly haydh nor clear nifâs).</li>
 <li>Practical time markers used in the lesson: 1 day+night (min. for haydh), 15 days (threshold for treating an intervening purity as separating episodes), 60 days (conventional upper bound for nifâs).</li>
 </ul>
-<h2>Core legal problem (twins / staggered deliveries)</h2>
+<h2 id="s3">Core legal problem (twins / staggered deliveries)</h2>
 <p>When births (twins) occur at different times and bleeding appears before and after the second delivery, how is nifâs attributed?</p>
-<h3>Classical positions (three)</h3>
+<h3 id="s4">Classical positions (three)</h3>
 <p>1. Nifâs attributed to the first child — postpartum period begins at first birth.</p>
 <p>2. Nifâs attributed to the last part delivered — count nifâs from the final expulsion (the lesson’s preferred Hanafi position; supported in chains attributed to Muḥammad and Zafar; narrations also from Aḥmad and Dāwud).</p>
 <p>3. Each birth produces its own nifâs — each delivery may trigger an independent nifâs period.</p>
-<h3>Scholarly attributions (concise)</h3>
+<h3 id="s5">Scholarly attributions (concise)</h3>
 <ul>
 <li>Hanafi preference taught in lesson: start nifâs at exit of last part (position linked to Muḥammad and Zafar).</li>
 <li>Some jurists (Ibn al‑Qāsi, Imam al‑Haramayn, al‑Ghazali) held nifâs is from the first child.</li>
 <li>Other jurists classify blood between births as either haydh or dam faṣād depending on circumstances.</li>
 </ul>
-<h3>Practical consequences (examples)</h3>
+<h3 id="s6">Practical consequences (examples)</h3>
 <ul>
 <li>If each birth gives its own nifâs → potentially two full nifâs periods (e.g., up to 60 days after each).</li>
 <li>If nifâs is only from the first child → later bleeding may be aggregated; if total > school’s nifâs‑limit (e.g., 60 days) it becomes mustahadhah or dam faṣād.</li>
 <li>If nifâs counted from the last part (Hanafi preference) → official nifâs begins when the final fetal part is expelled; earlier bleeding is not the final nifâs.</li>
 </ul>
-<h2>Intermittent bleeding after childbirth (rules)</h2>
+<h2 id="s7">Intermittent bleeding after childbirth (rules)</h2>
 <ul>
 <li>Two main treatments:</li>
 <li>Treat the first postpartum blood as nifâs and later bleeding as haydh if intervening purity qualifies.</li>
@@ -250,7 +102,7 @@
 <li>If purity < 15 days, majority/juristic practice tends to treat the later bleed as still part of nifâs (or as dam faṣād).</li>
 <li>Minimum for haydh: an episode must last at least a day-and-night to be counted as menstruation.</li>
 </ul>
-<h2>Long or complicated cases</h2>
+<h2 id="s8">Long or complicated cases</h2>
 <ul>
 <li>If bleeding extends beyond the school’s nifâs limit (commonly 60 days):</li>
 <li>Majority/author’s choice in class: treat post‑60 bleeding as haydh (apply menstrual rules thereafter).</li>
@@ -258,7 +110,7 @@
 <li>Partial expulsion of fetal tissue: jurists differ whether bleeding after a fragment is nifâs or not — consult madhhab and medical evidence.</li>
 <li>General rule: if bleeding persists or totals exceed conventional limits, treat as mustahadhah and apply istihādah rules; seek medical and juristic counsel.</li>
 </ul>
-<h2>Practical rules for istihādhah / use of stuffing (tampons, pads) and bandaging</h2>
+<h2 id="s9">Practical rules for istihādhah / use of stuffing (tampons, pads) and bandaging</h2>
 <ul>
 <li>Internal stuffing (classical ḥashw) or modern tampon/pad that prevents outward flow is acceptable and can substitute for bandaging (taʿṣīb / talajjum).</li>
 <li>Procedure recommended in lesson:</li>
@@ -269,7 +121,7 @@
 <li>For fasting: leaving internal stuffing in during the daytime is permitted in classical reports; avoid harm.</li>
 <li>If bleeding continues despite proper packing and precautions, treat as istihādhah for ritual acts (renew wudu for each obligatory prayer in many positions; see madhhab practice).</li>
 </ul>
-<h2>Intention in wudu for a mustahadhah, timing, and prayer validity</h2>
+<h2 id="s10">Intention in wudu for a mustahadhah, timing, and prayer validity</h2>
 <ul>
 <li>Intention (niyyah): the soundest view taught — intend istibāhah (to make oneself permissible to pray). It is not required to phrase the niyyah as “lifting a past hadath.”</li>
 <li>Wudu before prayer time: avoid performing wudu for a fard significantly before its time except for necessity; if made at start of time, pray promptly.</li>
@@ -278,7 +130,7 @@
 <li>If bleeding stops genuinely and you purified before entering prayer, prayer is valid unless bleeding resumes and you had time to renew wudu beforehand (then stronger view may require qāḍā).</li>
 <li>If bleeding resumes during prayer: prevailing/stronger view — prayer invalid, repeat after purification.</li>
 </ul>
-<h2>Other related rulings (concise)</h2>
+<h2 id="s11">Other related rulings (concise)</h2>
 <ul>
 <li>Touching the Muṣḥaf / reciting Qur’an:</li>
 <li>Istihādhah woman: majority allow recitation and handling the Muṣḥaf; treat her permissibly for worship acts.</li>
@@ -289,12 +141,12 @@
 <li>Permitted only for genuine/permitting hardship; do not change normal sitting except when severe inability or to preserve khushūʿ. Keep forehead not projecting beyond knees.</li>
 <li>Sujud al‑sahw: consists of two prostrations. Omitting the second through clear error normally invalidates the prayer (must be repeated); if followers reasonably believed the imam intended to stop, they are excused.</li>
 </ul>
-<h2>Evidences & attributions</h2>
+<h2 id="s12">Evidences & attributions</h2>
 <ul>
 <li>The recorded excerpt contained no explicit Qur’an or hadith citations; the lesson relied on classical juristic reasoning and author attributions.</li>
 <li>Classical hadiths commonly used in this topic (not quoted in recording but present in literature): e.g., “When the menses begin, leave prayer; when it ends, wash and pray” (reported in Bukhari & Muslim); narrations on guidance for continuous bleeding in Abu Dawud/Tirmidhi. Jurists weigh chains and reconcile reports when forming practice.</li>
 </ul>
-<h2>Major points of disagreement (summary)</h2>
+<h2 id="s13">Major points of disagreement (summary)</h2>
 <ul>
 <li>Whether nifâs begins from first birth, last part, or each birth (three classical positions).</li>
 <li>Whether a brief post‑birth bleed under a day‑and‑night is nifâs, dam faṣād, or other — Hanafis (Abu Hanifa/Abu Yusuf) treat it as nifâs in many reports; others treat as dam faṣād.</li>
@@ -302,7 +154,7 @@
 <li>Frequency required to renew wudu for mustahadhah / continuous discharges and whether one purification covers multiple prayers.</li>
 <li>Permissible sitting posture in prayer when mobility/comfort conflicts with correct form.</li>
 </ul>
-<h2>Practical checklist for action (concise)</h2>
+<h2 id="s14">Practical checklist for action (concise)</h2>
 <ul>
 <li>1) Determine whether births are “twins” (<6 months). If ≥6 months → treat as separate pregnancies.</li>
 <li>2) Decide which juridical approach you follow (your madhhab or local scholar): nifâs from first birth / last part / each birth — apply consistently.</li>
@@ -313,18 +165,16 @@
 <li>5) For istihādhah: clean area, insert stuffing/tampon, bind (taʿṣīb), then make wudu before prayer; renew as required by your madhhab.</li>
 <li>6) If in doubt in complex cases (fetal fragment, long bleeding, legal consequences for ʿiddah / talaq) — obtain a case‑specific fatwa from a qualified jurist of your madhhab and seek medical assessment.</li>
 </ul>
-<h2>Administrative / ancillary rulings noted</h2>
+<h2 id="s15">Administrative / ancillary rulings noted</h2>
 <ul>
 <li>Sujud as‑sahw: two prostrations — train imams and followers to avoid communal invalidation; repeat prayer if omission is clear.</li>
 <li>Sitting between prostrations: allowed only for real hardship; otherwise maintain correct sitting posture.</li>
 <li>Prepaid booking/change fees (non‑refundable small fee): treated as part of the ticket price / lawful commercial surcharge in ordinary cases — no inherent fiqh objection; check carrier terms if contractually contentious.</li>
 </ul>
-<p>If you want, I can convert the checklist into a one‑page flowchart (decision steps) tailored to the Hanafi positions taught in this lesson or produce a printable quick‑reference sheet for imams and clinicians.</p></div>
+<p>If you want, I can convert the checklist into a one‑page flowchart (decision steps) tailored to the Hanafi positions taught in this lesson or produce a printable quick‑reference sheet for imams and clinicians.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

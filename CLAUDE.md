@@ -54,6 +54,8 @@ No test suite (test file is empty).
 - `docs/manifest.json` — tracks processed file IDs to skip reprocessing
 - `templates/` — Jinja2 `.html.j2` templates for main index, per-type index, individual meeting pages
 
+**Styling:** all pages share `docs/assets/site.css` and `site.js`; each meeting type's colors are the `.c-<type>` rules there. After changing a template, run `python -m src.restyle` to re-render existing pages (no LLM calls, lesson content is kept).
+
 **Meeting types** are defined in config and map to subdirectories in both `recordings/` and `docs/`. Adding a new meeting type requires updating config and creating the directory pair.
 
 **Day-of-week rule for assigning meeting type** (derive the day from the date in the filename, e.g. `GMT20260512` → 2026-05-12):

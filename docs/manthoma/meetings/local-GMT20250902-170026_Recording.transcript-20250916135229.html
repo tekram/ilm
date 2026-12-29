@@ -4,242 +4,138 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Land Sale and Water Rights - September 02, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Land Sale and Water Rights - September 02, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Land Sale and Water Rights - September 02, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Sale of land that included trees, rocks, and a spring — exception: “except the small palm saplings”</a></li>
+          
+          <li class="sub"><a href="#s2">Facts</a></li>
+          
+          <li class="sub"><a href="#s3">Key legal rulings</a></li>
+          
+          <li class="sub"><a href="#s4">Definitions and legal reasoning</a></li>
+          
+          <li class="sub"><a href="#s5">Alternative (Hadrami) view and scope</a></li>
+          
+          <li class="sub"><a href="#s6">Evidence/procedure in disputes</a></li>
+          
+          <li class="sub"><a href="#s7">Practical action items</a></li>
+          
+          <li><a href="#s8">Sale of plots completely surrounded (muḥtaf) — access and right‑of‑way (mamar)</a></li>
+          
+          <li class="sub"><a href="#s9">Definitions</a></li>
+          
+          <li class="sub"><a href="#s10">Main legal principle</a></li>
+          
+          <li class="sub"><a href="#s11">Five contract formulations &amp; rulings (concise)</a></li>
+          
+          <li class="sub"><a href="#s12">Cases with obstacles / third‑party land</a></li>
+          
+          <li class="sub"><a href="#s13">Special: seller reserves part (istidāma)</a></li>
+          
+          <li class="sub"><a href="#s14">Practical action items</a></li>
+          
+          <li class="sub"><a href="#s15">Authorities / evidence</a></li>
+          
+          <li><a href="#s16">Purity and impurity of produce and animals (watered with urine, animals fed on filth)</a></li>
+          
+          <li class="sub"><a href="#s17">Definitions</a></li>
+          
+          <li class="sub"><a href="#s18">Fruits/produce irrigated with urine (e.g., watermelon)</a></li>
+          
+          <li class="sub"><a href="#s19">Animals that fed on filth or suckled from dog/pig</a></li>
+          
+          <li class="sub"><a href="#s20">Use of manure/excrement in agriculture or building (including mosques)</a></li>
+          
+          <li class="sub"><a href="#s21">Purification principles</a></li>
+          
+          <li class="sub"><a href="#s22">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s23">Practical action items</a></li>
+          
+          <li><a href="#s24">Use of impure materials in mosques and building — liability and remedies</a></li>
+          
+          <li class="sub"><a href="#s25">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s26">Purification method for mixed materials</a></li>
+          
+          <li class="sub"><a href="#s27">Practical action items</a></li>
+          
+          <li><a href="#s28">Liability when someone eats or uses another’s property</a></li>
+          
+          <li class="sub"><a href="#s29">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s30">Practical action items</a></li>
+          
+          <li><a href="#s31">Tawassul and Istighātha (seeking intercession) — permissibility, limits, and precautions</a></li>
+          
+          <li class="sub"><a href="#s32">Definitions</a></li>
+          
+          <li class="sub"><a href="#s33">Main rulings taught</a></li>
+          
+          <li class="sub"><a href="#s34">Evidences and practice</a></li>
+          
+          <li class="sub"><a href="#s35">Differences of opinion and audience considerations</a></li>
+          
+          <li class="sub"><a href="#s36">Practical action items</a></li>
+          
+          <li><a href="#s37">Short decision/checklist for practitioners and contract drafters</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Land Sale and Water Rights - September 02, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-09-02</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Sale of land that included trees, rocks, and a spring — exception: “except the small palm saplings”</h2>
-<h3>Facts</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Land Sale and Water Rights</h1>
+          <time datetime="2025-09-02T17:00:26">Tuesday, September 2, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Sale of land that included trees, rocks, and a spring — exception: “except the small palm saplings”</h2>
+<h3 id="s2">Facts</h3>
 <ul>
 <li>Contract described sold parcel as including “trees, stones, a spring (ayn), and palms” but added: “except the small palms (nakhil saghīr)” which were not divided/included.</li>
 <li>Seller retained small planted palm saplings and attempted to draw water from the spring on the sold land; buyer prevented him.</li>
 </ul>
-<h3>Key legal rulings</h3>
+<h3 id="s3">Key legal rulings</h3>
 <ul>
 <li>If the sale is valid and the contract includes the spring and the water present at contract time, then the water (existing at time of contract) belongs to the buyer; the seller has no right to take it without the buyer’s permission.</li>
 <li>Drawing water without buyer’s permission is wrongful (usurpation) and may be prevented by the buyer.</li>
 </ul>
-<h3>Definitions and legal reasoning</h3>
+<h3 id="s4">Definitions and legal reasoning</h3>
 <ul>
 <li>When an ayn (spring) is sold “with what it contains of water at the time,” water present at contract time becomes the buyer’s property to avoid later confusion between old and newly occurring water.</li>
 <li>“Small palm (nakhil saghīr)” distinction:</li>
 <li>Separately planted saplings explicitly excluded are not part of the sale.</li>
 <li>Offshoots still attached to the mother tree count as part of the main tree and are included.</li>
 </ul>
-<h3>Alternative (Hadrami) view and scope</h3>
+<h3 id="s5">Alternative (Hadrami) view and scope</h3>
 <ul>
 <li>If the seller sold only the well but retained palms that necessarily depend on that well for irrigation, the Hadrami text (Ifādah al‑Hadramiyya) allows the seller a right of passage through the buyer’s land to water the excluded palms — but only if no alternative route exists. This is a specific exception, analogized to reserving a room in a sold house.</li>
 <li>The primary ruling presented remains: valid sale including the water allows the buyer to bar the seller; the Hadrami allowance is a limited exception.</li>
 </ul>
-<h3>Evidence/procedure in disputes</h3>
+<h3 id="s6">Evidence/procedure in disputes</h3>
 <ul>
 <li>If quantity taken is unknown, the claimant should specify an estimated quantity to make the claim concrete.</li>
 <li>Usual evidentiary rules apply: claimant provides proof; defendant may deny and be required to swear; if defendant swears, claimant’s case fails.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s7">Practical action items</h3>
 <ul>
 <li>Sellers: if retaining saplings reliant on a sold water source, secure an express written irrigation/right‑of‑access in the sale contract.</li>
 <li>Buyers: explicitly state in contract whether water present at time of sale is included.</li>
@@ -247,54 +143,54 @@
 <li>Disputes: collect measurements and witnesses; be prepared to state concrete quantities.</li>
 </ul>
 <hr>
-<h2>Sale of plots completely surrounded (muḥtaf) — access and right‑of‑way (mamar)</h2>
-<h3>Definitions</h3>
+<h2 id="s8">Sale of plots completely surrounded (muḥtaf) — access and right‑of‑way (mamar)</h2>
+<h3 id="s9">Definitions</h3>
 <ul>
 <li>Muḥtaf: property surrounded on all sides by others’ or seller’s land with no immediate access.</li>
 <li>Mamar: right of passage / easement.</li>
 <li>Istidāma (continuity): seller sells part and retains part (e.g., sells house but reserves a room).</li>
 </ul>
-<h3>Main legal principle</h3>
+<h3 id="s10">Main legal principle</h3>
 <ul>
 <li>A sale of land/house that is inaccessible at the time of contract (no outlet) generally invalidates the sale because buyer is deprived of immediate benefit/possession.</li>
 <li>If access can reasonably be created later, the sale may be upheld in some cases (continuity/possibility of later access treated more leniently than initial lack).</li>
 </ul>
-<h3>Five contract formulations & rulings (concise)</h3>
+<h3 id="s11">Five contract formulations & rulings (concise)</h3>
 <p>1. Seller grants passage “from all sides”: sale valid; buyer has those passages.</p>
 <p>2. Seller grants passage “from one side” but does not designate which: condition void for ambiguity → sale invalid.</p>
 <p>3. Seller says “I sold it with its rights (bi‑huquqihā)”: sale valid; buyer taken to have customary access rights unless property adjoins buyer’s land or a public way.</p>
 <p>4. Seller simply sells without mentioning way: generally valid; buyer assumed to have access from all sides except when the property abuts buyer’s land or a public road (in which case no additional right over seller’s land is assumed).</p>
 <p>5. Seller denies any right of passage: sale invalid (buyer cannot benefit).</p>
-<h3>Cases with obstacles / third‑party land</h3>
+<h3 id="s12">Cases with obstacles / third‑party land</h3>
 <ul>
 <li>If property is blocked at time of contract (no present way), sale is invalid even if passage could be made later.</li>
 <li>If surrounded by third‑party land with no present access, generally sale is invalid.</li>
 </ul>
-<h3>Special: seller reserves part (istidāma)</h3>
+<h3 id="s13">Special: seller reserves part (istidāma)</h3>
 <ul>
 <li>Reservations treated more leniently: if seller reserves a room, seller may have right to pass through sold portion to reach reserved part if no other access exists.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s14">Practical action items</h3>
 <ul>
 <li>Confirm and document legal access or secure easement before buying.</li>
 <li>If selling enclosed land, grant in contract a specific right‑of‑way or disclose and resolve access.</li>
 <li>Specify which side/path is granted when multiple routes exist.</li>
 <li>If property abuts buyer’s land or public road, clarify whether buyer may also pass over seller’s land.</li>
 </ul>
-<h3>Authorities / evidence</h3>
+<h3 id="s15">Authorities / evidence</h3>
 <ul>
 <li>Jurisprudential reasoning cited; no explicit Qur’an/ḥadith quoted in the recorded segment. Dominant scholarly position: lack of present access at contract time undermines validity.</li>
 </ul>
 <hr>
-<h2>Purity and impurity of produce and animals (watered with urine, animals fed on filth)</h2>
-<h3>Definitions</h3>
+<h2 id="s16">Purity and impurity of produce and animals (watered with urine, animals fed on filth)</h2>
+<h3 id="s17">Definitions</h3>
 <ul>
 <li>Najāsa: ritual impurity (e.g., urine, dung).</li>
 <li>Karāhah tanẓīhiyya: disliked but permissible (mild disapproval).</li>
 <li>Ayn al‑najāsa: identifiable core/essence of impurity.</li>
 <li>“Filtering” property: some plants/fruits do not transmit taste/smell of soil impurity to edible part.</li>
 </ul>
-<h3>Fruits/produce irrigated with urine (e.g., watermelon)</h3>
+<h3 id="s18">Fruits/produce irrigated with urine (e.g., watermelon)</h3>
 <ul>
 <li>Ruling presented: generally permitted (rukhsah), especially when the fruit shows no bad taste, odor, or visible change. Many fruits are “filtered” and do not take on impurity.</li>
 <li>If fruit bears taste or smell of impurity:</li>
@@ -302,13 +198,13 @@
 <li>Minority (e.g., Imam al‑Rāfiʿī in some readings): treats as impure/prohibited.</li>
 <li>Practical test: check taste, smell, and appearance.</li>
 </ul>
-<h3>Animals that fed on filth or suckled from dog/pig</h3>
+<h3 id="s19">Animals that fed on filth or suckled from dog/pig</h3>
 <ul>
 <li>Majority position taught: such animals are ritually pure (tāhir) but their consumption is disliked (karāhah tanẓīhiyya); avoid their milk/meat if taste/odor persists.</li>
 <li>Minority stricter view: consider such animals impure and prohibit consumption.</li>
 <li>Purification method for animals: feed them pure fodder for an established period (periods vary by species) until the impurity’s taste/odor is gone; washing/cooking alone insufficient.</li>
 </ul>
-<h3>Use of manure/excrement in agriculture or building (including mosques)</h3>
+<h3 id="s20">Use of manure/excrement in agriculture or building (including mosques)</h3>
 <ul>
 <li>Jurists differ:</li>
 <li>Some forbid building a mosque with bricks/clay kneaded with impurity (impermissible; remove if used).</li>
@@ -316,18 +212,18 @@
 <li>If the impurity transmits taste/odor to produce or remains identifiable in building material, stricter rulings apply.</li>
 <li>Historical practice: many communities used manure; jurists varied between permissibility with dislike and prohibition if taint was apparent.</li>
 </ul>
-<h3>Purification principles</h3>
+<h3 id="s21">Purification principles</h3>
 <ul>
 <li>If impurity remains as an identifiable ayn, it remains impure; cooking or superficial washing may not suffice.</li>
 <li>For mixtures where water can reach all parts (e.g., dough), thorough washing/immersion that reaches interior may purify.</li>
 <li>For heavy impurities (dog/pig) stricter washing and remedial measures are required.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s22">Differences of opinion</h3>
 <ul>
 <li>Majority: permissive with karāhah for many produce-cases; stricter minority forbids consumption when impurity involved.</li>
 <li>Authorities referenced: Imam al‑Nawawī (permissible with dislike), Imam al‑Rāfiʿī (stricter), Ibn al‑ʿAbd al‑Salām and al‑Ghazālī (lenient regarding animals fed on forbidden food).</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s23">Practical action items</h3>
 <ul>
 <li>For suspect produce: inspect for taste/odor — if none, permissible per majority; if present, avoid or follow stricter local madhhab.</li>
 <li>For suspect animals: prefer to rehabilitate (feed pure fodder) until taint gone; avoid products if doubt persists.</li>
@@ -335,47 +231,47 @@
 <li>When in doubt, follow local madhhab or ask a qualified scholar.</li>
 </ul>
 <hr>
-<h2>Use of impure materials in mosques and building — liability and remedies</h2>
-<h3>Key rulings</h3>
+<h2 id="s24">Use of impure materials in mosques and building — liability and remedies</h2>
+<h3 id="s25">Key rulings</h3>
 <ul>
 <li>Spreading impure material (dung, contaminated clay) inside a mosque is impermissible; prevent and remove.</li>
 <li>Building mosque walls/floors with bricks/clay mixed with identifiable impurity is generally not allowed; removal (dismantling) is recommended by stronger opinions.</li>
 <li>Where impurity is truly mixed/altered and not present as an ayn, some jurists allow leniency, especially under necessity.</li>
 </ul>
-<h3>Purification method for mixed materials</h3>
+<h3 id="s26">Purification method for mixed materials</h3>
 <ul>
 <li>Purification requires water to reach all parts; for dough/clay, kneading/immersion/washing until pervasion is necessary.</li>
 <li>Solid lumps of filth in bricks remain impure; superficial cooking/washing does not purify them.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s27">Practical action items</h3>
 <ul>
 <li>Do not build or finish mosques with knowingly impure clay/bricks.</li>
 <li>Prevent and remove impure mats or coverings in prayer spaces.</li>
 <li>Replace or dismantle impure building material in sacred spaces where feasible.</li>
 </ul>
 <hr>
-<h2>Liability when someone eats or uses another’s property</h2>
-<h3>Key rulings</h3>
+<h2 id="s28">Liability when someone eats or uses another’s property</h2>
+<h3 id="s29">Key rulings</h3>
 <ul>
 <li>If someone consumes another’s food/animal, they owe compensation equal to its value (ḍamān debt).</li>
 <li>The debt is enforceable against the eater; no automatic lien attaches to the eater’s property while he is alive, but the judge may prevent sale or require security.</li>
 <li>If the eater dies, the debt is satisfied from the estate before distribution to heirs.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s30">Practical action items</h3>
 <ul>
 <li>Repay market value if you consumed someone else’s property.</li>
 <li>Owners: seek judicial redress and provide evidence.</li>
 <li>Executors/heirs: settle such debts from estate funds prior to inheritance distribution.</li>
 </ul>
 <hr>
-<h2>Tawassul and Istighātha (seeking intercession) — permissibility, limits, and precautions</h2>
-<h3>Definitions</h3>
+<h2 id="s31">Tawassul and Istighātha (seeking intercession) — permissibility, limits, and precautions</h2>
+<h3 id="s32">Definitions</h3>
 <ul>
 <li>Tawassul: seeking to approach Allah by a means (e.g., invoking the Prophet’s intercession).</li>
 <li>Istighātha: calling for help; may mean asking an intermediary to intercede.</li>
 <li>Al‑īhām: ambiguous phrasing that may imply impermissible meaning.</li>
 </ul>
-<h3>Main rulings taught</h3>
+<h3 id="s33">Main rulings taught</h3>
 <ul>
 <li>Tawassul and asking the Prophet or righteous persons to intercede with Allah are permissible provided:</li>
 <li>The petitioner affirms Allah is the sole granter of benefit/harm.</li>
@@ -383,18 +279,18 @@
 <li>Addressing the Prophet at his grave or verbally asking him for help is permissible when understood as a request for his intercession before Allah.</li>
 <li>It becomes kufr only if one attributes independent divine agency or worships the intermediary.</li>
 </ul>
-<h3>Evidences and practice</h3>
+<h3 id="s34">Evidences and practice</h3>
 <ul>
 <li>Historical practice and juristic precedent cited: companions and later jurists used intercessory language; classical authors and devotional poets employed direct address.</li>
 <li>No direct Qurʾanic or hadith texts were quoted in the recorded segments, but scholars invoked the doctrinal concept of shafāʿah (intercession) and historical practice.</li>
 </ul>
-<h3>Differences of opinion and audience considerations</h3>
+<h3 id="s35">Differences of opinion and audience considerations</h3>
 <ul>
 <li>Learned speakers: may use devotional direct address with acceptable theological intent.</li>
 <li>Laypeople: scholars advise avoiding ambiguous formulations that mimic pagan idioms or could be misread as shirk.</li>
 <li>Some scholars accept figurative interpretation to avoid takfīr, others permit explicit practice with caution; many counsel restraint in public language.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s36">Practical action items</h3>
 <ul>
 <li>Prefer clear formulations: e.g., “O Allah, by the intercession of Your Prophet, grant me…,” or “O Prophet, pray to Allah for me.”</li>
 <li>Educate laypeople about the correct intention and avoid ambiguous public phrases that may mislead.</li>
@@ -402,7 +298,7 @@
 <li>Avoid attributing creative power to intermediaries; speak of them as means ordained by Allah.</li>
 </ul>
 <hr>
-<h2>Short decision/checklist for practitioners and contract drafters</h2>
+<h2 id="s37">Short decision/checklist for practitioners and contract drafters</h2>
 <ul>
 <li>Sale contracts:</li>
 <li>Explicitly state inclusion/exclusion of water present at contract time and specify which trees/offspring are excluded.</li>
@@ -429,12 +325,10 @@
 <li>Gather witnesses and measurements; make concrete claims when quantities are uncertain; be prepared for oath/evidentiary procedures.</li>
 </ul>
 <hr>
-<p>Notes on evidence: the recorded lessons relied on classical fiqh texts and juristic reasoning; explicit Qur’an and ḥadīth quotations were not given in the recorded excerpts, though hadiths were alluded to in some purity discussions. When a textual proof is required for a legal decision, consult the relevant madhhab manuals and local scholarly authority.</p></div>
+<p>Notes on evidence: the recorded lessons relied on classical fiqh texts and juristic reasoning; explicit Qur’an and ḥadīth quotations were not given in the recorded excerpts, though hadiths were alluded to in some purity discussions. When a textual proof is required for a legal decision, consult the relevant madhhab manuals and local scholarly authority.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

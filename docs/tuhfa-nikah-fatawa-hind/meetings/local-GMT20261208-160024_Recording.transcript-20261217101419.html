@@ -4,237 +4,58 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Marriage Without a Guardian, Taqlid & Admissions of Marriage (Tuhfa) + Real Estate Sales Resolution (Fatawa al-Hindi) - December 8, 2026</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p {
-        margin: 1em 0;
-      }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li {
-        margin: 0.45em 0;
-      }
-      .summary-content strong {
-        font-weight: 600;
-        color: #1a1a1a;
-      }
-      .summary-content em {
-        color: #5d5b54;
-      }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code {
-        background: none;
-        padding: 0;
-      }
-      /* first h1/h2 shouldn't have a huge top margin */
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child {
-        margin-top: 0;
-      }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Marriage Without a Guardian, Taqlid &amp; Admissions of Marriage (Tuhfa) + Real Estate Sales Resolution (Fatawa al-Hindi) - December 8, 2026</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-nikah-fatawa-hind">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa: Kitab al-Nikah + Fatawa al-Hind</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Marriage Without a Guardian, Taqlid & Admissions of Marriage (Tuhfa) + Real Estate Sales Resolution (Fatawa al-Hindi) - December 8, 2026</span>
-    </header>
-
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Marriage Without a Guardian, Taqlid & Admissions of Marriage (Tuhfa) + Real Estate Sales Resolution (Fatawa al-Hindi) - December 8, 2026</h1>
-        <div class="session-meta">
-          <span class="meta-chip">📅 2026-12-08</span>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
           
-          <span class="meta-chip">🕐 16:00</span>
+          <li><a href="#s1">Overview</a></li>
           
-        </div>
-      </div>
-    </div>
+          <li><a href="#s2">Book 1: Tuhfat al-Muhtaj, Kitab al-Nikah</a></li>
+          
+          <li class="sub"><a href="#s3">1. A Woman Does Not Contract Marriage for Anyone</a></li>
+          
+          <li class="sub"><a href="#s4">2. Intercourse in a Marriage Without a Guardian</a></li>
+          
+          <li class="sub"><a href="#s5">3. A Triple Divorce in Such a Marriage</a></li>
+          
+          <li class="sub"><a href="#s6">4. Admissions (Iqrar) of Marriage</a></li>
+          
+          <li><a href="#s7">Book 2: Fatawa al-Hindi (Islamic Fiqh Academy of India)</a></li>
+          
+          <li class="sub"><a href="#s8">The 26th Seminar: Real Estate Sales (Resolution 114 (4/26), items 1 to 7)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">كتاب النكاح</span>
+          <h1>Marriage Without a Guardian, Taqlid &amp; Admissions of Marriage (Tuhfa)<span class="second">Real Estate Sales Resolution (Fatawa al-Hindi)</span></h1>
+          <time datetime="2026-12-08T16:00:24">Tuesday, December 8, 2026</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p><strong>Book 1 (Tuhfat al-Muhtaj, Kitab al-Nikah, who contracts the marriage):</strong> the class finishes the rule that a woman may not contract marriage (for herself or for anyone) and works through what follows when someone marries without a guardian anyway: intercourse in such a marriage (dowry, hadd and the effect of a judge's ruling), following another school (taqlid) in a disputed marriage, whether a layperson has a school, mixing schools (talfiq), and a triple divorce in such a marriage. It then covers admissions (iqrar) of marriage: by the guardian, by the woman, and conflicting claims. <strong>Book 2 (Fatawa al-Hindi):</strong> the class begins the 26th seminar's resolution on buying and selling real estate (items 1 to 7): seizure of civic-use property, waqf and orphans' property, dividing estates and shared property, a missing heir, property bought with unlawful money, deviating from government plans, road fees, and a mosque on land earmarked for public interest. The resolution number (114 (4/26)) is inferred from the seminar's numbering.</p>
 <hr>
-<h2>Book 1: Tuhfat al-Muhtaj, Kitab al-Nikah</h2>
-<h3>1. A Woman Does Not Contract Marriage for Anyone</h3>
+<h2 id="s2">Book 1: Tuhfat al-Muhtaj, Kitab al-Nikah</h2>
+<h3 id="s3">1. A Woman Does Not Contract Marriage for Anyone</h3>
 <p><strong>Ruling:</strong> a woman does not accept (qabul) a marriage for anyone, whether by guardianship or by agency, since the beauty of the Shari'a calls for weaning her from it entirely, from modesty and not mentioning it. A khuntha is the same unless it becomes clear (even after the contract) that he is male.</p>
-<h3>2. Intercourse in a Marriage Without a Guardian</h3>
+<h3 id="s4">2. Intercourse in a Marriage Without a Guardian</h3>
 <p><strong>Case:</strong> a woman married herself in the presence of two witnesses, with no guardian.</p>
 <ul>
 <li><strong>Dowry:</strong> intercourse (even anal) makes the dowry of the like (mahr al-mithl) due from a husband of sound judgment (not a foolish one), not the named dowry, since the marriage is invalid. If a judge later rules it valid, the named dowry is due.</li>
@@ -244,7 +65,7 @@
 <li><strong>The effect of a judge's ruling:</strong> "the judge's ruling removes disagreement" means only that it prevents annulment of the ruling, by convention, nothing more. Ibn al-Salah went further: a Shafi'i may still sell a waqf-on-oneself even though a Hanafi judge ruled it valid (since the ruling applies outwardly only). The objection: this rests on the weak view that a ruling applies outwardly only; on the sounder view, where the inner matter matches the outer appearance it takes effect inwardly too, as al-Rawda says, so a Shafi'i may act on it. The exceptions are rulings based on weak proofs (like permitting drinking nabidh) or on false witnesses, which do not take effect inwardly.</li>
 <li><strong>Taqlid:</strong> someone who believed it lawful, either by himself or by following Abu Hanifa, is not blamed; the hadd for drinking nabidh differs because its proofs are very weak. A ruling declaring the marriage valid is not annulled, and whoever says one may not follow Abu Hanifa here, on the basis that it is annullable, errs; what cannot be annulled can be followed. The teacher tied it to al-Subki's statement that a layman may follow others than the four imams in his own conduct, never in issuing fatwas or judging, by consensus (Ibn al-Salah).</li>
 </ul>
-<h3>3. A Triple Divorce in Such a Marriage</h3>
+<h3 id="s5">3. A Triple Divorce in Such a Marriage</h3>
 <ul>
 <li>If either spouse divorces three times before a judge has ruled it valid, the divorce does not take effect and no intervening marriage (tahlil) is needed (Ibn Qasim's reading); Abu Ishaq says the one who considers the marriage invalid still needs one, per his belief, and al-Istakhri criticized him. The text reconciles this: it applies to someone who retracted taqlid of the one who held it valid (and the retraction is accepted); otherwise the divorce takes effect and a muhallil is needed.</li>
 <li>Al-'Imrani, on a marriage through an immoral guardian: if he then divorced thrice, "it is better" to marry her again only after a muhallil, which implies it is valid without one.</li>
@@ -254,7 +75,7 @@
 <li><strong>A Shafi'i attending such a contract:</strong> he may witness only that the contract occurred, not that they are married, unless he validly follows the school that holds it valid; nor may he attend or help bring it about before that. The spouses may not act independently on a disputed contract unless they are mujtahids; otherwise it requires a fatwa or a ruling, or sound taqlid.</li>
 <li><strong>In class:</strong> a student asked whether "the layman has no school" applies to non-mujtahid scholars such as al-Nawawi and al-Rafi'i. The teacher said "layman" here means any non-mujtahid.</li>
 </ul>
-<h3>4. Admissions (Iqrar) of Marriage</h3>
+<h3 id="s6">4. Admissions (Iqrar) of Marriage</h3>
 <ul>
 <li><strong>The guardian's admission:</strong> accepted if he could contract it himself at the time of the admission: i.e. the compelling guardian (father, grandfather, master, judge, or of an insane woman), even if an adult virgin denies it. Not accepted if he could not then compel (e.g. she is now an adult thayyib, or the groom was not equal in status), since he has been removed from contracting without her permission.</li>
 <li><strong>The woman's admission:</strong> the admission of a free, adult, sane woman (even foolish, immoral or intoxicated by her own fault) that she is married is accepted, even to an unequal groom, on the new view, if the husband confirms it, even if the guardian and witnesses deny (they may have forgotten, and it is the couple's right). It must be detailed: who married her, the two upright witnesses, and her consent, unless it is in response to a claim whose details make it unnecessary. Her bare admission does not suffice; if she says "my father married me" and he denies, her statement is relied on if she specifies.</li>
@@ -265,8 +86,8 @@
 <li><strong>A fatwa case:</strong> a widow whose husband admitted before dying (seven months earlier) that he had divorced her three times: her claim and proof are only heard if she states a detailed marriage after tahlil (conditions met), and the time elapsed for 'idda and tahlil; the commentator notes if her claim is in response to a claim, no detail is required.</li>
 </ul>
 <hr>
-<h2>Book 2: Fatawa al-Hindi (Islamic Fiqh Academy of India)</h2>
-<h3>The 26th Seminar: Real Estate Sales (Resolution 114 (4/26), items 1 to 7)</h3>
+<h2 id="s7">Book 2: Fatawa al-Hindi (Islamic Fiqh Academy of India)</h2>
+<h3 id="s8">The 26th Seminar: Real Estate Sales (Resolution 114 (4/26), items 1 to 7)</h3>
 <p>1. <strong>Property earmarked for civic use</strong> (open spaces between houses left for the village to breathe, refuse dumps, paths, protected land, charity or tribute land, and properties the government sets aside) is seized by usurpation (ghasb); dealing with the usurpers (buying from or selling to them) is invalid. Other surplus real estate may be dealt in after completing the legal procedures. The teacher said the legal procedures requirement is Hanafi, not Shafi'i (the Shafi'is do not require state permission to revive barren land); he related it to the earlier discussion of open spaces between houses, which cannot be revived.</p>
 <p>2. <strong>Selling waqf properties by unlawful means</strong> is a sin, and buying from such people is not allowed. The teacher said waqf and orphans' property are only sold for necessity, need (such as maintenance) or great benefit: for example, selling at a very high price when an equivalent property can be bought at half the price.</p>
 <p>3. <strong>Estate division:</strong> the estate must be divided among heirs immediately on the deceased's death. The teacher qualified: division is not strictly obligatory, they may stay as they are, but division is better while hearts are in agreement, before the children grow up; he said a Hadramawt shaykh used to urge division, and the claim that the deceased is punished in the grave if the estate is not divided is false. If an heir sells shared property, the sale does not exceed his own share without the others' permission.</p>
@@ -279,12 +100,10 @@
 <li><strong>A mosque on land set aside for public interest:</strong> if the complex's founder turns a public-interest plot (such as an open space) into a mosque with the conditions of a mosque, it is valid and the place is a legal mosque; but the plot belongs to all the complex's residents, so a mosque is only built with their agreement. The teacher said that on the school's view, planning alone does not make land public-interest land unless it was revived.</li>
 <li><strong>Complexes that cannot be legally set up:</strong> it is permitted to proceed, while working to have it legally recognized.</li>
 </ul>
-<p>The class stopped at item 8 of this resolution. Before leaving, a student raised Thursday's class time (moving it to 6 pm), awaiting confirmation from another student.</p></div>
+<p>The class stopped at item 8 of this resolution. Before leaving, a student raised Thursday's class time (moving it to 6 pm), awaiting confirmation from another student.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa: Kitab al-Nikah + Fatawa al-Hind lessons</a></footer>
   </body>
 </html>

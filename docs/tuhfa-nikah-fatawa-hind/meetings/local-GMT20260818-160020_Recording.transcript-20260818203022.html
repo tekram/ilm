@@ -4,237 +4,80 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Desirable Qualities in a Bride, Fiqh Academy Symposium on Elections & Bay' al-Wafa - August 18, 2026</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p {
-        margin: 1em 0;
-      }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li {
-        margin: 0.45em 0;
-      }
-      .summary-content strong {
-        font-weight: 600;
-        color: #1a1a1a;
-      }
-      .summary-content em {
-        color: #5d5b54;
-      }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code {
-        background: none;
-        padding: 0;
-      }
-      /* first h1/h2 shouldn't have a huge top margin */
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child {
-        margin-top: 0;
-      }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Desirable Qualities in a Bride, Fiqh Academy Symposium on Elections &amp; Bay&#39; al-Wafa - August 18, 2026</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-nikah-fatawa-hind">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa: Kitab al-Nikah + Fatawa al-Hind</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Desirable Qualities in a Bride, Fiqh Academy Symposium on Elections & Bay' al-Wafa - August 18, 2026</span>
-    </header>
-
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Desirable Qualities in a Bride, Fiqh Academy Symposium on Elections & Bay' al-Wafa - August 18, 2026</h1>
-        <div class="session-meta">
-          <span class="meta-chip">📅 2026-08-18</span>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
           
-          <span class="meta-chip">🕐 16:00</span>
+          <li><a href="#s1">Overview</a></li>
           
-        </div>
-      </div>
-    </div>
+          <li><a href="#s2">1. Recommended Qualities in a Prospective Bride: Religiousness (Din)</a></li>
+          
+          <li class="sub"><a href="#s3">Background / Question</a></li>
+          
+          <li class="sub"><a href="#s4">Ruling</a></li>
+          
+          <li><a href="#s5">2. Second Quality: Virginity (Bikr)</a></li>
+          
+          <li class="sub"><a href="#s6">Ruling</a></li>
+          
+          <li><a href="#s7">3. Third Quality: Good Lineage (Nasab) and Avoiding Disreputable Origins</a></li>
+          
+          <li class="sub"><a href="#s8">Ruling</a></li>
+          
+          <li><a href="#s9">4. Further Recommended Qualities</a></li>
+          
+          <li class="sub"><a href="#s10">Ruling</a></li>
+          
+          <li><a href="#s11">4b. Undesirable Types (Based on a Hadith Cited by al-Daylami/al-Khattabi)</a></li>
+          
+          <li class="sub"><a href="#s12">Ruling</a></li>
+          
+          <li><a href="#s13">5. Second Topic: Resolutions of the 22nd Fiqh Symposium (Nadwa Fiqhiyya) — India</a></li>
+          
+          <li class="sub"><a href="#s14">Background</a></li>
+          
+          <li class="sub"><a href="#s15">Resolution No. 92/1/22 — On Election Participation</a></li>
+          
+          <li class="sub"><a href="#s16">Discussion: The Local (Hadramawt/Tarim) Tradition of Non-Participation in Elections</a></li>
+          
+          <li><a href="#s17">6. Brief Return to Bay&#39; al-Wafa&#39; (Conditional Sale with Right of Redemption)</a></li>
+          
+          <li class="sub"><a href="#s18">Ruling (Quick Recap, requested by a student)</a></li>
+          
+          <li><a href="#s19">Next Session</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">كتاب النكاح</span>
+          <h1>Desirable Qualities in a Bride, Fiqh Academy Symposium on Elections &amp; Bay&#39; al-Wafa</h1>
+          <time datetime="2026-08-18T16:00:20">Tuesday, August 18, 2026</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p>This session covers the Shafi'i fiqh of Kitab al-Nikah regarding the qualities recommended in choosing a prospective bride, followed by the resolutions of the 22nd Fiqh Symposium (Nadwa Fiqhiyya) of the Islamic Fiqh Academy — covering political participation/elections, sukuk, and women's protection — and closes with a brief return to the topic of bay' al-wafa (conditional sale with right of redemption).</p>
 <hr>
-<h2>1. Recommended Qualities in a Prospective Bride: Religiousness (Din)</h2>
-<h3>Background / Question</h3>
+<h2 id="s2">1. Recommended Qualities in a Prospective Bride: Religiousness (Din)</h2>
+<h3 id="s3">Background / Question</h3>
 <p>What is the first and most important quality recommended when choosing a wife, and what exactly does "diyana" (religiousness) mean in this context?</p>
-<h3>Ruling</h3>
+<h3 id="s4">Ruling</h3>
 <ul>
 <li>It is recommended that a prospective bride possess <em>diyana</em> — not merely being Muslim, and not merely chastity from fornication, but full uprightness ('adala): not committing major sins and not persisting in minor ones, such that her good deeds outweigh her transgressions.</li>
 <li>Basis: the hadith "choose the one with religion, may your hands be in dust" (<em>taribat yadak</em>) — a phrase either meaning "you will be enriched if you comply" or "you will become impoverished if you don't," explained as either a literal or a figurative (antithetical) usage, similar to calling a desert "mafaza" (place of triumph) or a very fair-skinned man "al-Zanji" (the black one).</li>
@@ -243,8 +86,8 @@
 <li>Ibn Hajar (al-Haytami) suggested nuance: if the man himself has strong faith and knowledge, the scriptuary may be preferable for him (safer from her being a source of temptation, and there's hope she may embrace Islam), while for others the reverse holds — though the shaykh noted the fatwa relied upon (per Shibra Malisi/others) treats the sinning Muslim woman as preferable absolutely, regardless of the husband's own strength of faith.</li>
 </ul>
 <hr>
-<h2>2. Second Quality: Virginity (Bikr)</h2>
-<h3>Ruling</h3>
+<h2 id="s5">2. Second Quality: Virginity (Bikr)</h2>
+<h3 id="s6">Ruling</h3>
 <ul>
 <li>It is recommended that the bride be a virgin, based on the Prophet's ﷺ instruction along with the reasoning that virgins have "sweeter mouths" (understood either literally — youth generally correlating with fresher breath — or figuratively as "softer speech"), "bear more children" or are "more eagerly receptive" (or both), and "are content with less" (i.e., less demanding, whether regarding intimacy or otherwise), and possess "ghirra" (guilelessness/innocence — meaning less attuned to worldly mischief, unlike a previously-married woman who has more experience of men and is therefore more wary).</li>
 <li>A previously-married woman (thayyib) is preferable for a man who is not up to managing a virgin, or one who has children needing someone experienced to raise them, as the Prophet ﷺ advised Jabir.</li>
@@ -252,8 +95,8 @@
 <li>A side discussion clarified that a difference in complexion/beauty related to loss of virginity, while not always perceptible, is sometimes a real, observable effect — partly attributable to virgins generally taking more care with personal grooming and cleanliness than married women.</li>
 </ul>
 <hr>
-<h2>3. Third Quality: Good Lineage (Nasab) and Avoiding Disreputable Origins</h2>
-<h3>Ruling</h3>
+<h2 id="s7">3. Third Quality: Good Lineage (Nasab) and Avoiding Disreputable Origins</h2>
+<h3 id="s8">Ruling</h3>
 <ul>
 <li>It is recommended she be of known, reputable lineage (traceable to scholars and righteous people).</li>
 <li>It is disliked (makruh) to marry the daughter of fornication, the daughter of an open sinner (fasiq), a foundling of unknown parentage, or one whose father is unknown — based on a hadith (graded sound by al-Hakim, though its underlying rationale — that the child will be born frail — was disputed by some, since the Prophet ﷺ himself married 'Ali to Fatima despite a degree of close relation, and the actual concern is only about very close consanguinity, i.e., first-degree maternal/paternal cousins; more distant relations, like Fatima's relation to 'Ali, are not discouraged).</li>
@@ -261,8 +104,8 @@
 <li>Discussion of the maxim "beware the greenery of the dunghill" (<em>khadra' al-diman</em>) — a weakly-attested but instructive saying warning against marrying a beautiful woman from a corrupt/disreputable family background.</li>
 </ul>
 <hr>
-<h2>4. Further Recommended Qualities</h2>
-<h3>Ruling</h3>
+<h2 id="s9">4. Further Recommended Qualities</h2>
+<h3 id="s10">Ruling</h3>
 <ul>
 <li><strong>Affectionate (wadud)</strong> and <strong>fertile (walud)</strong> — fertility in a virgin is inferred from her female relatives' childbearing history; a saying is cited that "a fertile dark-skinned woman is better than a barren fair one."</li>
 <li><strong>Abundant in intellect ('aqlaha wafira)</strong> — meaning intelligence exceeding the ordinary threshold required for legal responsibility, though scholars cautioned against a wife whose intelligence significantly exceeds her husband's, since this can lead to her dominating him rather than the reverse (though her greater intelligence can still benefit worldly affairs).</li>
@@ -277,14 +120,14 @@
 <li><strong>No dispute over her lawfulness to the groom</strong> — e.g., no history of fornication or intimacy involving her mother, ascendants, descendants, or uncertainty regarding breastfeeding-based kinship (rida').</li>
 </ul>
 <hr>
-<h2>4b. Undesirable Types (Based on a Hadith Cited by al-Daylami/al-Khattabi)</h2>
-<h3>Ruling</h3>
+<h2 id="s11">4b. Undesirable Types (Based on a Hadith Cited by al-Daylami/al-Khattabi)</h2>
+<h3 id="s12">Ruling</h3>
 <p>Four disliked archetypes are named with wordplay on rhyming Arabic terms: <strong>al-shahbara</strong> (the vulgar/quarrelsome one, described via the association of "blue" with rudeness), <strong>al-lahbara</strong> (tall but emaciated — height itself is not a defect, but excessive emaciation is), <strong>al-nahbara</strong> (short and unattractive, or alternatively an elderly woman in decline, or one excessively talkative/wasteful in speech), and <strong>al-handara</strong> (an elderly woman in decline, or one who talks excessively). If these traits conflict, the order of priority when choosing is: religion (absolutely first), then intellect and good character, then fertility/childbearing capacity, then nobility of lineage, then virginity, then beauty, then whatever seems most beneficial by one's own judgment — though Sayyid 'Umar al-Basri argued beauty should be prioritized higher (even above virginity) since it better serves the underlying purpose of chastity (a husband attracted to his own wife is less likely to look at other women). An anecdote was shared of a family in Egypt where suitors, choosing between a divorced stepmother mistaken for the bride and the actual (virgin) candidate, ended up preferring beauty even knowing one candidate had been previously married — illustrating that in practice, people often weigh beauty even above virginity.</p>
 <hr>
-<h2>5. Second Topic: Resolutions of the 22nd Fiqh Symposium (Nadwa Fiqhiyya) — India</h2>
-<h3>Background</h3>
+<h2 id="s13">5. Second Topic: Resolutions of the 22nd Fiqh Symposium (Nadwa Fiqhiyya) — India</h2>
+<h3 id="s14">Background</h3>
 <p>The 22nd Fiqh Symposium (of an India-based fiqh academy) was held 25–27 Rabi' al-Thani 1434 AH (corresponding to March 9–11, 2013 CE) at the Jamia Islamia Arabia congregational mosque in Amroha. It brought together scholars, muftis, and specialists from across the country as well as some resident scholars from Algeria, South Africa, and Turkey. Three main topics were discussed: election participation, short-term conditional sale contracts (bay' al-wafa'), and sukuk (Islamic bonds) — their sale, purchase, and use for investment — alongside issues submitted by the UN Commission on the Status of Women regarding women's protection.</p>
-<h3>Resolution No. 92/1/22 — On Election Participation</h3>
+<h3 id="s15">Resolution No. 92/1/22 — On Election Participation</h3>
 <h4>Ruling (as issued by the symposium)</h4>
 <p>1. Given the importance of elections in a democratic system, Muslims must exercise this right with care and precision.</p>
 <p>2. It is permissible, and commendable, for qualified and competent individuals to nominate themselves for elections.</p>
@@ -293,7 +136,7 @@
 <p>5. There is no harm in elected members taking an oath of allegiance to the constitution.</p>
 <p>6. Muslim participation in elections is a necessity in India and other democratic countries; joining political parties is permissible as long as the party's charter is not built on sectarianism.</p>
 <p>7. Muslim women may vote, while observing the relevant Shari'ah rulings (e.g., appropriate conduct/dress).</p>
-<h3>Discussion: The Local (Hadramawt/Tarim) Tradition of Non-Participation in Elections</h3>
+<h3 id="s16">Discussion: The Local (Hadramawt/Tarim) Tradition of Non-Participation in Elections</h3>
 <ul>
 <li>The shaykh explained that the historic and still-prevailing local practice among the scholarly community (the Sadat/'Alawi tradition) is to abstain entirely from voting and elections, based on a foundational principle of avoiding entanglement in politics (as opposed to religious knowledge and da'wa), traced back to al-Imam al-Faqih al-Muqaddam, who "sheathed the sword" and redirected the community toward Sufism/spiritual pursuit rather than political/military power, reportedly saying he would not even wish political involvement upon his own servants, let alone his descendants.</li>
 <li>The shaykh personally recounted once voting under a colleague's insistence, seeing his candidate lose, and concluding there was no real benefit — voting participation risks shifting communal focus and energy away from knowledge and da'wa toward electoral mobilization, a pattern the shaykh associated with Wahhabi-oriented groups locally, who reportedly usually win local Hadramawt electoral seats specifically because the traditionalist community abstains (were the traditionalists to participate, they would likely outnumber them).</li>
@@ -303,8 +146,8 @@
 <li>A related anecdote concerning the recent funeral of a local shaykh (Ali Salim Bakir Baghaithani) — led in prayer by Sufi-oriented scholars despite the deceased personally leaning Wahhabi in life — was discussed as exposing an inconsistency in strict takfiri positions (if Sufis were truly considered non-Muslim "grave-worshippers," attending their-led funeral prayers would itself be inconsistent), which the shaykh suggested is gradually becoming apparent to wider audiences, tempering perceptions of Wahhabi positions as excessive.</li>
 </ul>
 <hr>
-<h2>6. Brief Return to Bay' al-Wafa' (Conditional Sale with Right of Redemption)</h2>
-<h3>Ruling (Quick Recap, requested by a student)</h3>
+<h2 id="s17">6. Brief Return to Bay' al-Wafa' (Conditional Sale with Right of Redemption)</h2>
+<h3 id="s18">Ruling (Quick Recap, requested by a student)</h3>
 <ul>
 <li>The Hadrami customary practice of <em>bay' al-wafa'</em> is described as a <em>talfiq</em> (patchwork) between the Shafi'i and Maliki schools: structurally, per the Shafi'i school, it is executed as an unconditional, valid sale (since an explicit stipulated condition — e.g., "I sell to you on condition that you return it to me once I repay the price" — would render the sale invalid/corrupt under pure Shafi'i doctrine).</li>
 <li>However, per accepted local custom, once the seller offers repayment of the equivalent price, the buyer becomes obligated to return the sold item — this obligation is derived not from stipulating a condition within the sale contract itself (which would void it under the Shafi'i view), but by treating it as a promise binding on the buyer, drawing on the Maliki position that a promise (wa'd) is obligatory to fulfill.</li>
@@ -312,13 +155,11 @@
 <li>Because of the underlying tension/ambiguity in combining doctrines this way, many past scholars, even while permitting the practice out of necessity/dire need (darura/haja), privately still harbored some discomfort with it.</li>
 </ul>
 <hr>
-<h2>Next Session</h2>
-<p>The class will continue next week with further discussion of bay' al-wafa'.</p></div>
+<h2 id="s19">Next Session</h2>
+<p>The class will continue next week with further discussion of bay' al-wafa'.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa: Kitab al-Nikah + Fatawa al-Hind lessons</a></footer>
   </body>
 </html>

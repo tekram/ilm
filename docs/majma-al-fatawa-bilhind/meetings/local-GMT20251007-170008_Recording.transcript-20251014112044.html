@@ -4,228 +4,114 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Sale of Inherited Property - October 07, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Sale of Inherited Property - October 07, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-majma-al-fatawa-bilhind">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Majma Al-Fatawa Bilhind</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Sale of Inherited Property - October 07, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Bayʿ al‑ʿahdah (sale with a covenant / bayʿ al‑wafāʾ / bayʿ al‑nās)</a></li>
+          
+          <li class="sub"><a href="#s2">Definition and typical form</a></li>
+          
+          <li class="sub"><a href="#s3">Practical motivations</a></li>
+          
+          <li class="sub"><a href="#s4">Key rulings and principles</a></li>
+          
+          <li class="sub"><a href="#s5">Differences of opinion / transmitted positions</a></li>
+          
+          <li class="sub"><a href="#s6">Evidences</a></li>
+          
+          <li class="sub"><a href="#s7">Practical action items</a></li>
+          
+          <li><a href="#s8">Rescission (faskh) and representation of absent heirs</a></li>
+          
+          <li class="sub"><a href="#s9">Scenario and core legal issues</a></li>
+          
+          <li class="sub"><a href="#s10">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s11">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s12">Practical action items</a></li>
+          
+          <li><a href="#s13">Trusts/undertakings (ʿahd / muʿhad) and subsequent transfers</a></li>
+          
+          <li class="sub"><a href="#s14">Definitions and core rules</a></li>
+          
+          <li class="sub"><a href="#s15">Rulings from the case studies</a></li>
+          
+          <li class="sub"><a href="#s16">Practical action items</a></li>
+          
+          <li><a href="#s17">Family planning, contraceptives, and sterilization — rulings from the Fiqh seminar</a></li>
+          
+          <li class="sub"><a href="#s18">Core rulings (unanimous positions summarized)</a></li>
+          
+          <li class="sub"><a href="#s19">Methodological and evidential notes</a></li>
+          
+          <li class="sub"><a href="#s20">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s21">Practical action items</a></li>
+          
+          <li><a href="#s22">Badal al‑khulū (compensation for vacating) and landlord‑tenant rulings</a></li>
+          
+          <li class="sub"><a href="#s23">Definitions</a></li>
+          
+          <li class="sub"><a href="#s24">Seminar rulings (practical summary)</a></li>
+          
+          <li class="sub"><a href="#s25">Shāfiʿī difference and procedural notes</a></li>
+          
+          <li class="sub"><a href="#s26">Practical action items (rental contracts)</a></li>
+          
+          <li><a href="#s27">Additional practical rulings (funeral prayer; dress in prayer)</a></li>
+          
+          <li class="sub"><a href="#s28">Funeral prayer over public sinners</a></li>
+          
+          <li class="sub"><a href="#s29">Dress in prayer — isbal vs. tashmir</a></li>
+          
+          <li class="sub"><a href="#s30">Practical action items</a></li>
+          
+          <li><a href="#s31">Overarching evidential note and methodological guidance</a></li>
+          
+          <li><a href="#s32">Consolidated practical checklist (for students, lawyers, parties)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Sale of Inherited Property - October 07, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-10-07</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Bayʿ al‑ʿahdah (sale with a covenant / bayʿ al‑wafāʾ / bayʿ al‑nās)</h2>
-<h3>Definition and typical form</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">مجمع الفتاوى بالهند</span>
+          <h1>Sale of Inherited Property</h1>
+          <time datetime="2025-10-07T17:00:08">Tuesday, October 7, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Bayʿ al‑ʿahdah (sale with a covenant / bayʿ al‑wafāʾ / bayʿ al‑nās)</h2>
+<h3 id="s2">Definition and typical form</h3>
 <ul>
 <li>A sale in which the seller transfers title of an asset (commonly a house) to a buyer for a cash amount usually below market, while the seller remains in possession and use — effectively securing liquidity like a loan without an explicit loan contract.</li>
 <li>Also called bayʿ al‑wafāʾ or bayʿ al‑nās (local name used in Mecca).</li>
 <li>Legally essential: the right of the seller to redeem/return the asset must be embedded in the sale’s legal characterization (treated as a recognized sale type). Framing the transaction as an ordinary sale plus an external condition (“I sell on condition I may return it later”) is not the valid form.</li>
 </ul>
-<h3>Practical motivations</h3>
+<h3 id="s3">Practical motivations</h3>
 <ul>
 <li>Provide liquidity for the owner without creating a recorded loan or interest.</li>
 <li>Avoid practical difficulties of debt recovery (delay, insolvency, litigation).</li>
 <li>Tax/zakat and regulatory avoidance in some contexts.</li>
 <li>Often conducted privately to avoid scrutiny.</li>
 </ul>
-<h3>Key rulings and principles</h3>
+<h3 id="s4">Key rulings and principles</h3>
 <ul>
 <li>Origin and schools: associated historically with Shāfiʿī usage; some elements resemble Mālikī treatment of «wafāʾ».</li>
 <li>Redemption must be intrinsic to the sale type (bayʿ al‑ʿahdah/bayʿ al‑wafāʾ), not a separable contractual condition.</li>
@@ -233,17 +119,17 @@
 <li>If the seller’s heirs or partners later seek annulment (faskh) or redemption, rescission generally affects only the share of the person who acts/consents—not the whole estate automatically.</li>
 <li>A judge (qāḍī/hakim) does not stand in as a proxy for absent heirs to consent to rescission or accept redemption, except in narrow custodial/necessitous cases aimed at preserving the asset (e.g., to prevent loss or discharge debts). This distinguishes the hakim’s custodial role from a guardian’s (walī) discretionary role for an orphan’s interest.</li>
 </ul>
-<h3>Differences of opinion / transmitted positions</h3>
+<h3 id="s5">Differences of opinion / transmitted positions</h3>
 <ul>
 <li>Some transmitted reports allow one present heir to redeem the whole property on behalf of all; other authoritative positions restrict rescission to the acting heir’s share.</li>
 <li>Transmitters/scholars cited include Sharīf Muḥammad ibn al‑Ḥasan, Sheikh ʿAbdallāh Bā Faḍl, Abu Khamīs (transmission unclear), Abdullah ibn al‑Hajj (Muqaddimah al‑Hadramiyyah), and Shāfiʿī and Mālikī references — reflecting divergence in transmission and opinion.</li>
 <li>Ibn Ḥajar criticized overly lax juristic endorsements of the practice; overall the lesson favored the restrictive view limiting faskh to individual shares.</li>
 </ul>
-<h3>Evidences</h3>
+<h3 id="s6">Evidences</h3>
 <ul>
 <li>Rulings in the lessons are derived from classical juristic reasoning and precedent; no explicit Qurʾān or ḥadīth passages were cited in the provided segments.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s7">Practical action items</h3>
 <ul>
 <li>Draft bayʿ al‑ʿahdah explicitly as that sale type; avoid framing it as a conditional sale.</li>
 <li>If heirs/partners may be absent later, secure written consents or powers of attorney beforehand; do not rely on a judge to act as their proxy except to preserve property under necessity.</li>
@@ -252,13 +138,13 @@
 <li>For litigators: cite mainstream positions that limit faskh to the individual’s share and the non‑proxy role of the hakim (sources named above).</li>
 </ul>
 <hr>
-<h2>Rescission (faskh) and representation of absent heirs</h2>
-<h3>Scenario and core legal issues</h3>
+<h2 id="s8">Rescission (faskh) and representation of absent heirs</h2>
+<h3 id="s9">Scenario and core legal issues</h3>
 <ul>
 <li>Common fact pattern: property sold on covenant by or for a deceased (murith); some heirs present, some absent; the asset is ruined and present heirs seek rescission/repurchase (fakk / faskh).</li>
 <li>Questions: Can a judge represent an absent heir in consenting to rescission? Can one present heir validly rescind the sale for all heirs?</li>
 </ul>
-<h3>Key rulings</h3>
+<h3 id="s10">Key rulings</h3>
 <ul>
 <li>The hakim/qāḍī does not normally represent absent heirs to consent to rescission; his duty is custodial (preservation), not developmental. He may act (sell/lease) only in necessity to prevent loss or secure debts.</li>
 <li>A wali (guardian) of an orphan may exercise broader discretion for the orphan’s interest; this does not extend to a judge acting for absent adult heirs.</li>
@@ -267,12 +153,12 @@
 <li>The buyer may accept rescission only as to the paying heir’s share and keep the sale as to remaining shares; or</li>
 <li>The buyer may require the rescinding party to gather/all heirs to effect full rescission, or negotiate purchase of the whole.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s11">Differences of opinion</h3>
 <ul>
 <li>Some early reports permit one heir to rescind on behalf of all; many jurists restrict rescission to the acting heir’s share.</li>
 <li>Practical jurisprudence in the lessons favors restricting unilateral rescission to the acting heir.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s12">Practical action items</h3>
 <ul>
 <li>Attempt to resolve rescission collectively among all heirs.</li>
 <li>Do not assume a judge will validly act for absent heirs unless preservation/necessity is clearly involved.</li>
@@ -280,21 +166,21 @@
 <li>Courts should decide with focus on equitable treatment and preservation of absent heirs’ rights.</li>
 </ul>
 <hr>
-<h2>Trusts/undertakings (ʿahd / muʿhad) and subsequent transfers</h2>
-<h3>Definitions and core rules</h3>
+<h2 id="s13">Trusts/undertakings (ʿahd / muʿhad) and subsequent transfers</h2>
+<h3 id="s14">Definitions and core rules</h3>
 <ul>
 <li>ʿAhd / muʿhad: custody/undertaking of property by a trustee/manager on behalf of others.</li>
 <li>Valid transfer to third parties requires demonstration of a prior valid annulment, sale, or explicit authority from the rightful owners.</li>
 <li>Payment of price to a single heir (even if righteous) does not, without further proof, transfer other heirs’ shares.</li>
 <li>A deed naming other persons does not, by itself, establish their transfer/ownership absent authorization, payment, or recognized mode of transfer.</li>
 </ul>
-<h3>Rulings from the case studies</h3>
+<h3 id="s15">Rulings from the case studies</h3>
 <ul>
 <li>If valid annulment/transfer of heirs’ shares occurred prior to subsequent sales, later purchasers may have valid title.</li>
 <li>If no such annulment/transfer is proven, later sales are valid only regarding the sellers’ actual shares; claimant heirs retain their shares.</li>
 <li>Separation of one party’s share (fakk al‑naseeb) is permissible if it causes no harm to that party.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s16">Practical action items</h3>
 <ul>
 <li>Buyers: verify chain of title, demand proof of authority to sell (annulment documents, receipts, powers of attorney).</li>
 <li>Claimants/heirs: preserve documentary/witness evidence to contest unauthorized sales.</li>
@@ -302,38 +188,38 @@
 <li>Courts: require clear proof before validating transfers involving absent heirs or trustees.</li>
 </ul>
 <hr>
-<h2>Family planning, contraceptives, and sterilization — rulings from the Fiqh seminar</h2>
-<h3>Core rulings (unanimous positions summarized)</h3>
+<h2 id="s17">Family planning, contraceptives, and sterilization — rulings from the Fiqh seminar</h2>
+<h3 id="s18">Core rulings (unanimous positions summarized)</h3>
 <ul>
 <li>Deliberate, large‑scale limitation of the human species is impermissible; parents must not shirk parental responsibilities to limit family size for material motives.</li>
 <li>Temporary spacing of pregnancies is permissible when necessary to protect the breastfeeding, upbringing, or care of an existing child.</li>
 <li>Permanent sterilization is generally impermissible for men and women, except when competent medical opinion indicates a high probability (ghalabat al‑ẓann) that pregnancy would cause the woman’s death or loss of an essential organ/function; such irreversible interventions require trustworthy medical evidence.</li>
 <li>Temporary contraceptive methods that do not permanently remove fertility and cause no harm are generally permitted (with some madhhab differences).</li>
 </ul>
-<h3>Methodological and evidential notes</h3>
+<h3 id="s19">Methodological and evidential notes</h3>
 <ul>
 <li>Seminar decisions relied on juristic principles and medical consultation; no explicit Qurʾān or ḥadīth were cited in the segments provided.</li>
 <li>Differences arose over the evidential threshold (mere suspicion ẓann vs. predominance ghālabah al‑ẓann) required to permit sterilization.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s20">Differences of opinion</h3>
 <ul>
 <li>Threshold for permitting permanent sterilization: some require strong probability of grave harm; others may accept lower thresholds with competent medical testimony.</li>
 <li>Some madhhabs (notably Shāfiʿī in the lesson) are stricter regarding contraceptive permissibility without medical necessity.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s21">Practical action items</h3>
 <ul>
 <li>Prefer reversible, temporary contraceptive methods for spacing.</li>
 <li>For permanent sterilization, obtain a detailed written medical report from competent physicians showing high probability of grave risk; consult a qualified jurist before proceeding.</li>
 <li>Avoid contraception motivated solely by material convenience or deliberate population‑limiting intent.</li>
 </ul>
 <hr>
-<h2>Badal al‑khulū (compensation for vacating) and landlord‑tenant rulings</h2>
-<h3>Definitions</h3>
+<h2 id="s22">Badal al‑khulū (compensation for vacating) and landlord‑tenant rulings</h2>
+<h3 id="s23">Definitions</h3>
 <ul>
 <li>Badal al‑khulū: a lump‑sum payment in addition to rent paid to the landlord (or tenant) as compensation for waiving the right to recover the property or for securing vacating.</li>
 <li>Deposit/security (ʿaṣimah): amount held by landlord to secure obligations.</li>
 </ul>
-<h3>Seminar rulings (practical summary)</h3>
+<h3 id="s24">Seminar rulings (practical summary)</h3>
 <ul>
 <li>Landlord may retain a security deposit intact; if used lawfully (e.g., to cover arrears), any balance must be returned at tenancy end.</li>
 <li>A lump sum (badal al‑khulū) paid as compensation for waiving recovery is permissible; a landlord may keep and benefit from it.</li>
@@ -341,12 +227,12 @@
 <li>If tenancy was granted without badal, the tenant may not claim badal from the landlord upon eviction.</li>
 <li>The outgoing tenant may receive payment from a new tenant in return for vacating (practical custom), but this practice raises madhhab issues (see below).</li>
 </ul>
-<h3>Shāfiʿī difference and procedural notes</h3>
+<h3 id="s25">Shāfiʿī difference and procedural notes</h3>
 <ul>
 <li>Shāfiʿī position: a tenant cannot unilaterally assign his tenancy creating a new landlord–tenant relation with a third party without the landlord’s explicit consent; proper methods are subletting (tenant remains bound) or mutual termination followed by a new lease.</li>
 <li>The seminar allowed compensation arrangements more liberally; the lecturer warned this may conflict with Shāfiʿī procedure and cited Sheikh Muhammad al‑Khatib supporting the need for a new contract.</li>
 </ul>
-<h3>Practical action items (rental contracts)</h3>
+<h3 id="s26">Practical action items (rental contracts)</h3>
 <ul>
 <li>Specify lease duration, deposit terms, any badal al‑khulū, and assignment/subletting rules in writing.</li>
 <li>If landlord wishes to reclaim the property early, negotiate and record any compensation.</li>
@@ -354,15 +240,15 @@
 <li>For waqf leases, follow local waqf authority regulations and administrative law.</li>
 </ul>
 <hr>
-<h2>Additional practical rulings (funeral prayer; dress in prayer)</h2>
-<h3>Funeral prayer over public sinners</h3>
+<h2 id="s27">Additional practical rulings (funeral prayer; dress in prayer)</h2>
+<h3 id="s28">Funeral prayer over public sinners</h3>
 <ul>
 <li>An imam may refrain from leading the communal funeral prayer for a deceased who committed a public major sin as a form of admonition/deterrence; but:</li>
 <li>It is preferable for the imam to perform a discreet/private prayer (e.g., at the grave) so the deceased is not deprived of prayer entirely.</li>
 <li>If communal obligation (fard kifāya) is otherwise fulfilled, withholding the imam’s public leadership as admonition is permissible but should be used sparingly.</li>
 <li>If the sinner repented or the sin was not public, caution is urged before refusing prayer.</li>
 </ul>
-<h3>Dress in prayer — isbal vs. tashmir</h3>
+<h3 id="s29">Dress in prayer — isbal vs. tashmir</h3>
 <ul>
 <li>Isbal (garment below the ankles) and tashmir (rolling up garments above the ankles) are both concerns; scholars differ on priority.</li>
 <li>Practical guidance from the lesson:</li>
@@ -370,18 +256,18 @@
 <li>Exceptions for necessity, cleanliness, or hardship are permitted.</li>
 <li>Avoid ostentation and arrogance; maintain proper covering and modesty.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s30">Practical action items</h3>
 <ul>
 <li>Imams: use omission of the public funeral prayer only with clear pedagogical purpose; if possible, offer a discreet prayer later.</li>
 <li>Worshippers: avoid rolling up garments in prayer; if required by necessity, do so humbly and only as needed.</li>
 </ul>
 <hr>
-<h2>Overarching evidential note and methodological guidance</h2>
+<h2 id="s31">Overarching evidential note and methodological guidance</h2>
 <ul>
 <li>The lessons rely mainly on classical fiqh reasoning, transmitted juristic opinions, and contemporary medical/legal consultation; the provided segments did not quote Qurʾān or ḥadīth texts directly.</li>
 <li>Where schools differ (Shāfiʿī, Mālikī, etc.), follow the applicable madhhab guidance and local legal practice; when in doubt, seek a qualified jurist and documentary proof (medical reports, powers of attorney, deeds).</li>
 </ul>
-<h2>Consolidated practical checklist (for students, lawyers, parties)</h2>
+<h2 id="s32">Consolidated practical checklist (for students, lawyers, parties)</h2>
 <ul>
 <li>Bayʿ al‑ʿahdah: characterize clearly as such in contracts; record redemption terms and risk allocation; obtain consents from all co‑owners or powers of attorney where relevant.</li>
 <li>Rescission/Heirs: do not assume a judge will act for absent heirs except to preserve assets; each heir controls his share unless explicit joint authority exists.</li>
@@ -390,12 +276,10 @@
 <li>Tenancy: specify duration, deposits, badal, and transfer/subletting rules in writing; follow madhhab rules on assignment vs. subletting.</li>
 <li>Funeral and prayer matters: use discretion; balance community admonition with the duty to preserve rights of the deceased; avoid tashmir in prayer when possible.</li>
 </ul>
-<p>Allah knows best.</p></div>
+<p>Allah knows best.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Majma Al-Fatawa Bilhind lessons</a></footer>
   </body>
 </html>

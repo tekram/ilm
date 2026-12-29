@@ -4,215 +4,109 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Makeup Fasts for Menstruation - April 08, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Makeup Fasts for Menstruation - April 08, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Makeup Fasts for Menstruation - April 08, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Fiqh of Missed Ramadan Fasts (Hayd) — Making Up Missed Days (Qadaʾ)</a></li>
+          
+          <li class="sub"><a href="#s2">Core ruling (majority)</a></li>
+          
+          <li class="sub"><a href="#s3">Definitions / juristic principles</a></li>
+          
+          <li class="sub"><a href="#s4">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s5">Practical action items</a></li>
+          
+          <li class="sub"><a href="#s6">Evidence</a></li>
+          
+          <li><a href="#s7">Prayer When Property/Person Is Threatened (Pursuing a Thief) — Salat al‑Khawf and Related Rules</a></li>
+          
+          <li class="sub"><a href="#s8">Issue</a></li>
+          
+          <li class="sub"><a href="#s9">Main rulings taught</a></li>
+          
+          <li class="sub"><a href="#s10">Evidence/reasoning</a></li>
+          
+          <li class="sub"><a href="#s11">Practical action items</a></li>
+          
+          <li class="sub"><a href="#s12">Authorities mentioned</a></li>
+          
+          <li><a href="#s13">Running Because of Rain / Fleeing vs. Seeking — Which Prayer Forms Apply</a></li>
+          
+          <li class="sub"><a href="#s14">Key distinction</a></li>
+          
+          <li class="sub"><a href="#s15">Practical action items</a></li>
+          
+          <li><a href="#s16">Severed Body Parts: Reattachment, Cutting, and Impurity</a></li>
+          
+          <li class="sub"><a href="#s17">Definitions</a></li>
+          
+          <li class="sub"><a href="#s18">Main juristic positions</a></li>
+          
+          <li class="sub"><a href="#s19">Rationale</a></li>
+          
+          <li class="sub"><a href="#s20">Practical action items</a></li>
+          
+          <li class="sub"><a href="#s21">Authorities referenced</a></li>
+          
+          <li><a href="#s22">Separated Blood, Transfusion, and Use of Grafts</a></li>
+          
+          <li class="sub"><a href="#s23">Rulings summarized</a></li>
+          
+          <li class="sub"><a href="#s24">Practical action items</a></li>
+          
+          <li><a href="#s25">Hiring a Third Party Service to Perform Aqiqah/Sacrifice</a></li>
+          
+          <li class="sub"><a href="#s26">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s27">Practical action items</a></li>
+          
+          <li><a href="#s28">Cosmetic Surgery, Removal of an Extra Finger, and Related Procedures</a></li>
+          
+          <li class="sub"><a href="#s29">Core rulings</a></li>
+          
+          <li class="sub"><a href="#s30">Nuances &amp; differences</a></li>
+          
+          <li class="sub"><a href="#s31">Practical action items</a></li>
+          
+          <li><a href="#s32">Cosmetic Procedures, Self‑harm, Cupping, Hair Removal — Brief Rulings</a></li>
+          
+          <li><a href="#s33">Fajr (Dawn) Angle: 15° vs 18° — Following Local Timetables</a></li>
+          
+          <li class="sub"><a href="#s34">Key points</a></li>
+          
+          <li><a href="#s35">Evidences and Authorities (overview)</a></li>
+          
+          <li><a href="#s36">Consolidated Practical Checklist (Actionable Steps)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Makeup Fasts for Menstruation - April 08, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-04-08</span>
-          <span class="meta-chip">&#128336; 16:57</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Fiqh of Missed Ramadan Fasts (Hayd) — Making Up Missed Days (Qadaʾ)</h2>
-<h3>Core ruling (majority)</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Makeup Fasts for Menstruation</h1>
+          <time datetime="2025-04-08T16:57:58">Tuesday, April 8, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Fiqh of Missed Ramadan Fasts (Hayd) — Making Up Missed Days (Qadaʾ)</h2>
+<h3 id="s2">Core ruling (majority)</h3>
 <ul>
 <li>When a woman must make up (qadaʾ) two or more fasts missed due to menstruation and her cycle/timing is uncertain, the classical majority prescribe a precautionary scheduling method:</li>
 <li>Double the number of missed days and add two extra days (double + 2).</li>
@@ -221,37 +115,37 @@
 <li>Distribute/stagger the chosen fast and non‑fast days across the 30‑day lunar month (first and second halves) so that, regardless of when bleeding begins on a given day, the woman will have achieved the required number of valid completed fasts.</li>
 <li>The method secures legal certainty (yaqīn) despite uncertainty of onset of bleeding.</li>
 </ul>
-<h3>Definitions / juristic principles</h3>
+<h3 id="s3">Definitions / juristic principles</h3>
 <ul>
 <li>"ضعفت" (they were doubled): juristic device of multiplying days to create a buffer against uncertainty.</li>
 <li>"ضمّت إليه يومين" (add two): an extra two days beyond the doubled amount as additional precaution.</li>
 <li>Month treated as 30 days; schedules use the two halves (first 15, second 15) to produce overlapping partitions that guarantee completion.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s4">Differences of opinion</h3>
 <ul>
 <li>Majority: double + add two, then stagger across month (widely taught; examples provided above).</li>
 <li>Sahib al‑Hawi (reported early view): simpler scheme—fast the number due at the start of each half (e.g., 2 days at start of each half for two owed). Lesson assessment: generally unreliable unless bleeding always begins at night; thus usually incorrect.</li>
 <li>al‑Darimi’s method: praised as refined; gives detailed schedules and sometimes requires longer continuous fasting (e.g., to guarantee two consecutive qadaʾ days, might need up to 18 consecutive days in some formulations; for large totals, up to 30 consecutive days may be recommended).</li>
 <li>Minor differences among commentators (al‑Mutawalli, al‑Baghawi, al‑Rafiʿi, author of al‑Hawi) on relaxations if schedule completes before day 15, and on exact partitions.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s5">Practical action items</h3>
 <ul>
 <li>Adopt the conservative majority method (double the owed days + 2, stagger across the month) to ensure certainty.</li>
 <li>If you want a precise daily fast/not‑fast pattern suited to your owed number, consult al‑Darimi schedules or a qualified jurist who can map the pattern.</li>
 <li>Keep a written record: days owed, planned schedule, actual bleeding days to verify you achieved the required valid fasts.</li>
 <li>When in doubt, follow the more precautionary schedule or ask a local scholar.</li>
 </ul>
-<h3>Evidence</h3>
+<h3 id="s6">Evidence</h3>
 <ul>
 <li>Lesson discussion is juristic/technical; no explicit Qur'an or hadith citations were presented in the transcript.</li>
 </ul>
 <hr>
-<h2>Prayer When Property/Person Is Threatened (Pursuing a Thief) — Salat al‑Khawf and Related Rules</h2>
-<h3>Issue</h3>
+<h2 id="s7">Prayer When Property/Person Is Threatened (Pursuing a Thief) — Salat al‑Khawf and Related Rules</h2>
+<h3 id="s8">Issue</h3>
 <ul>
 <li>Can a person continue and complete the prayer if, during prayer, someone steals property (e.g., sandals, phone) or an animal/slave runs off? May one pursue while praying? What if others shout “thief!”?</li>
 </ul>
-<h3>Main rulings taught</h3>
+<h3 id="s9">Main rulings taught</h3>
 <ul>
 <li>Permissive view (followed by instructor; majority in lesson):</li>
 <li>You may pursue a thief while remaining within the prayer framework (do salat al‑khawf / prayer-of-fear): permitted to turn from the qibla if necessary, to make abbreviated movements, and to step on impurity if required by necessity.</li>
@@ -262,11 +156,11 @@
 <li>Shouting from behind (صيَاح):</li>
 <li>The lesson’s ruling: loud shouting (e.g., “Hold the thief!”) invalidates the prayer and it must be broken. Shouting removes the special clandestine circumstance that justified continuing the prayer.</li>
 </ul>
-<h3>Evidence/reasoning</h3>
+<h3 id="s10">Evidence/reasoning</h3>
 <ul>
 <li>Analogical application of rules of salat al‑khawf and the permissive allowances under necessity; rationale for invalidation by shouting is that shouting negates the emergency character that allowed continuation.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s11">Practical action items</h3>
 <ul>
 <li>If your property is stolen while praying:</li>
 <li>According to the permissive view: you may pursue and complete the prayer in the mode of salat al‑khawf; then, when safe, pray at the safe spot if required.</li>
@@ -274,33 +168,33 @@
 <li>If someone shouts “thief!” nearby, conclude that the prayer is invalid and stop praying.</li>
 <li>If an animal/slave runs away: pursue while using the rules of fear; when safety is secured, pray at that place of safety.</li>
 </ul>
-<h3>Authorities mentioned</h3>
+<h3 id="s12">Authorities mentioned</h3>
 <ul>
 <li>Permissive: al‑Ramli (and followers), al‑Khatib al‑Sharbini.</li>
 <li>Dissenting: Ibn Hajar.</li>
 </ul>
 <hr>
-<h2>Running Because of Rain / Fleeing vs. Seeking — Which Prayer Forms Apply</h2>
-<h3>Key distinction</h3>
+<h2 id="s13">Running Because of Rain / Fleeing vs. Seeking — Which Prayer Forms Apply</h2>
+<h3 id="s14">Key distinction</h3>
 <ul>
 <li>Fleeing from harm (e.g., running to escape rain to save belongings) → treated like a fugitive (khāʾif) → prayer of intense fear (salat al‑shiddah) rules may apply.</li>
 <li>Pursuing to recover property/animal (ṭālib) → treated as seeker → different ruling; after attaining safety, perform salat al‑amn.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s15">Practical action items</h3>
 <ul>
 <li>If escaping rain to protect valuables and praying while in flight, use the rules for the prayer under fear.</li>
 <li>If chasing to recover property, treat yourself as a seeker and follow the appropriate rules; when safe, pray at the safe location.</li>
 </ul>
 <hr>
-<h2>Severed Body Parts: Reattachment, Cutting, and Impurity</h2>
-<h3>Definitions</h3>
+<h2 id="s16">Severed Body Parts: Reattachment, Cutting, and Impurity</h2>
+<h3 id="s17">Definitions</h3>
 <ul>
 <li>Severed part: any limb or member wholly separated from the living body (ear, finger, tooth).</li>
 <li>Part still attached: partially detached but connected by tissue.</li>
 <li>Lisq/laṣq: reattaching or “sticking back” the severed piece.</li>
 <li>Dam munfaṣil: separated (external) blood.</li>
 </ul>
-<h3>Main juristic positions</h3>
+<h3 id="s18">Main juristic positions</h3>
 <ul>
 <li>Partial detachment with minimal bleeding:</li>
 <li>Many jurists permit reattaching (surgical repair) when bleeding is little and reattachment prevents harm.</li>
@@ -311,40 +205,40 @@
 <li>If removal would cause greater harm (e.g., destroy function of remaining limb), leaving the reattached part is permitted.</li>
 <li>Modern microsurgery that restores blood flow and function can change the legal assessment; saving life/function is a valid necessity.</li>
 </ul>
-<h3>Rationale</h3>
+<h3 id="s19">Rationale</h3>
 <ul>
 <li>Those requiring removal base the ruling on the status of a part that left the body: its blood and tissue were “separated,” creating legal complications (najāsa or foreignness).</li>
 <li>Opponents argue the living body and its parts are generally pure and medical repair may be allowed; differences stem from textual readings and juristic inference.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s20">Practical action items</h3>
 <ul>
 <li>Immediately consult both a medical professional and a qualified scholar when a part is severed or surgical reattachment is proposed.</li>
 <li>If reattachment is necessary to save life or prevent loss of function, it is permitted by necessity.</li>
 <li>If reattachment is only cosmetic and not necessary, the safer juristic stance is to avoid non‑necessary reattachment.</li>
 <li>If a part has been reattached surgically, consult a scholar about ritual‑purity consequences; removal may be advised only if it can be done without significant additional harm.</li>
 </ul>
-<h3>Authorities referenced</h3>
+<h3 id="s21">Authorities referenced</h3>
 <ul>
 <li>Al‑Rāfiʿī, commentaries (al‑Rawdah), Kitab al‑Umm (Imam al‑Shāfiʿī), later commentators such as Ibn Hajar, al‑Khatib al‑Sharbini.</li>
 </ul>
 <hr>
-<h2>Separated Blood, Transfusion, and Use of Grafts</h2>
-<h3>Rulings summarized</h3>
+<h2 id="s22">Separated Blood, Transfusion, and Use of Grafts</h2>
+<h3 id="s23">Rulings summarized</h3>
 <ul>
 <li>Separated external blood is considered external impurity (najāsa) and must be removed for prayer.</li>
 <li>Blood once transfused into the body becomes internal (baṭin); the external impurity of its original container does not persist in the recipient’s interior in the same way.</li>
 <li>Using impure bone/tissue (dead bone) for grafting (jabr) is permitted only under necessity when no pure alternative exists and it is required to save the limb or prevent major harm.</li>
 <li>Replanting/reattaching detached parts is permitted when necessary to preserve function; cosmetic-only purposes do not ordinarily justify use of impure materials.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s24">Practical action items</h3>
 <ul>
 <li>Wash/remove visible/separated blood before prayer.</li>
 <li>Transfusions: do not assume ritual impurity persists in the recipient; consult a scholar if concerned.</li>
 <li>Grafts or use of impure material: permitted only when medically necessary — obtain medical confirmation and a juristic ruling.</li>
 </ul>
 <hr>
-<h2>Hiring a Third Party Service to Perform Aqiqah/Sacrifice</h2>
-<h3>Key rulings</h3>
+<h2 id="s25">Hiring a Third Party Service to Perform Aqiqah/Sacrifice</h2>
+<h3 id="s26">Key rulings</h3>
 <ul>
 <li>Validity and permissibility:</li>
 <li>Paying a service to perform aqīqah or to distribute sacrificial meat is generally valid if your intention is clear (aqīqah vs sadaqah).</li>
@@ -352,35 +246,35 @@
 <li>Caveat:</li>
 <li>Do not hand over offerings to people who would reject them if they knew they were merely charity but accept them only as an aqīqah under false pretense.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s27">Practical action items</h3>
 <ul>
 <li>Clarify your intention with the service (aqīqah vs charity) and confirm distribution channels reach legitimate beneficiaries.</li>
 <li>Keep records/receipts. If the service would refuse charity, choose another channel or inform them truthfully.</li>
 </ul>
 <hr>
-<h2>Cosmetic Surgery, Removal of an Extra Finger, and Related Procedures</h2>
-<h3>Core rulings</h3>
+<h2 id="s28">Cosmetic Surgery, Removal of an Extra Finger, and Related Procedures</h2>
+<h3 id="s29">Core rulings</h3>
 <ul>
 <li>Unnecessary cosmetic alteration that permanently changes creation is generally prohibited.</li>
 <li>Removal of an extra finger (polydactyly) is permissible when necessity exists:</li>
 <li>Functional harm (pain, impaired use), risk to the rest of the hand, or severe psychological harm may justify removal.</li>
 <li>Cosmetic procedures solely for beautification are not permitted; temporary/reversible procedures and genuine medical treatments are more lenient.</li>
 </ul>
-<h3>Nuances & differences</h3>
+<h3 id="s30">Nuances & differences</h3>
 <ul>
 <li>Some madhhabs and jurists (Hanafi and later Shāfiʿī treatments) allow removal in necessity. Contemporary jurists differ on marginal cases (psychological harm, social distress).</li>
 <li>Botox vs fillers:</li>
 <li>Fillers that permanently “change creation” were taught as impermissible.</li>
 <li>Botox, when used medically (to treat wrinkles) was presented more leniently, but the teacher noted a prior written restrictive fatwā requiring a married woman to obtain her husband’s permission in that particular ruling—indicating scholarly variation.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s31">Practical action items</h3>
 <ul>
 <li>Seek a medical opinion and a scholarly ruling before elective cosmetic surgery.</li>
 <li>Proceed only if there is a clear medical/psychological necessity; do not undergo surgery purely for beautification.</li>
 <li>Keep written fatwas or medical reports when relying on them.</li>
 </ul>
 <hr>
-<h2>Cosmetic Procedures, Self‑harm, Cupping, Hair Removal — Brief Rulings</h2>
+<h2 id="s32">Cosmetic Procedures, Self‑harm, Cupping, Hair Removal — Brief Rulings</h2>
 <ul>
 <li>Self‑inflicted wounding without medical purpose is blameworthy and often prohibited.</li>
 <li>Cupping (hijama) and medically prescribed treatments are permitted.</li>
@@ -393,8 +287,8 @@
 <li>Consider the purpose (treatment vs beautification) and permanence before proceeding.</li>
 </ul>
 <hr>
-<h2>Fajr (Dawn) Angle: 15° vs 18° — Following Local Timetables</h2>
-<h3>Key points</h3>
+<h2 id="s33">Fajr (Dawn) Angle: 15° vs 18° — Following Local Timetables</h2>
+<h3 id="s34">Key points</h3>
 <ul>
 <li>Local mosques use different twilight angles (15° or 18°) to set fajr; laypeople following a mosque timetable are generally excused if the timetable was prepared by qualified authorities.</li>
 <li>Blindly following an unreliable timetable when one could reasonably verify/consult is blameworthy.</li>
@@ -404,7 +298,7 @@
 <li>Prefer timetables from recognized, qualified institutions; when in doubt consult a local scholar or established astronomical/prayer‑time authority.</li>
 </ul>
 <hr>
-<h2>Evidences and Authorities (overview)</h2>
+<h2 id="s35">Evidences and Authorities (overview)</h2>
 <ul>
 <li>The lesson’s material is mainly juristic reasoning and classical commentary; explicit Qurʾan/hadith texts were not cited in the transcript for most topics.</li>
 <li>Authorities and commentators cited across lessons:</li>
@@ -412,7 +306,7 @@
 <li>Many rulings rest on fiqh principles: necessity (ḍarūra), preservation of function, removal of harm (maslaḥah), and analogical application (qiyās).</li>
 </ul>
 <hr>
-<h2>Consolidated Practical Checklist (Actionable Steps)</h2>
+<h2 id="s36">Consolidated Practical Checklist (Actionable Steps)</h2>
 <ul>
 <li>Missed Ramadan fasts (hayd, irregular cycle): use the majority double+2 staggered schedule; document owed days, planned schedule, and bleeding dates; consult a jurist for precise daily patterns if needed.</li>
 <li>Thief during prayer:</li>
@@ -432,12 +326,10 @@
 <li>For medical‑fiqh intersections: always consult both a competent doctor and a qualified jurist in your madhhab or locale.</li>
 </ul>
 <hr>
-<p>If you need: a one‑page checklist for carrying with you (e.g., qadaʾ scheduling table for 2–8 missed days), or a short Arabic‑English glossary of technical terms used in the lesson (salat al‑khawf, salat al‑amn, lisq, dam munfaṣil, ḍarūra), I can prepare that.</p></div>
+<p>If you need: a one‑page checklist for carrying with you (e.g., qadaʾ scheduling table for 2–8 missed days), or a short Arabic‑English glossary of technical terms used in the lesson (salat al‑khawf, salat al‑amn, lisq, dam munfaṣil, ḍarūra), I can prepare that.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

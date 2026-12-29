@@ -4,221 +4,107 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Friday Prayer for Travelers - June 24, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Friday Prayer for Travelers - June 24, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Friday Prayer for Travelers - June 24, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Meeting information</a></li>
+          
+          <li><a href="#s2">Topic 1 — Traveling on Friday (Jumuʿah)</a></li>
+          
+          <li class="sub"><a href="#s3">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s4">Evidences / authorities</a></li>
+          
+          <li class="sub"><a href="#s5">Differences of opinion / notes</a></li>
+          
+          <li class="sub"><a href="#s6">Practical action items</a></li>
+          
+          <li><a href="#s7">Topic 2 — Funeral practice: orienting the deceased (facing the qibla)</a></li>
+          
+          <li class="sub"><a href="#s8">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s9">Evidences / authorities</a></li>
+          
+          <li class="sub"><a href="#s10">Differences of opinion / usul note</a></li>
+          
+          <li class="sub"><a href="#s11">Practical action items</a></li>
+          
+          <li><a href="#s12">Related funeral/mosque conduct: tahiyyat al‑masjid and standing for the janāzah</a></li>
+          
+          <li class="sub"><a href="#s13">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s14">Evidences / authorities</a></li>
+          
+          <li class="sub"><a href="#s15">Practical action items</a></li>
+          
+          <li><a href="#s16">Mixing sunnah acts with obligatory rukun (brief rule)</a></li>
+          
+          <li><a href="#s17">Dog bite and dog saliva (purification)</a></li>
+          
+          <li class="sub"><a href="#s18">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s19">Evidence</a></li>
+          
+          <li class="sub"><a href="#s20">Practical action items</a></li>
+          
+          <li><a href="#s21">Vaginal and penile discharges: definitions, rulings, differences</a></li>
+          
+          <li class="sub"><a href="#s22">Definitions</a></li>
+          
+          <li class="sub"><a href="#s23">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s24">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s25">Practical action items</a></li>
+          
+          <li><a href="#s26">Spousal duties, tamkīn, nunūz (disobedience), and nafqa (maintenance)</a></li>
+          
+          <li class="sub"><a href="#s27">Key definitions</a></li>
+          
+          <li class="sub"><a href="#s28">Key rulings and differences</a></li>
+          
+          <li class="sub"><a href="#s29">Practical action items</a></li>
+          
+          <li><a href="#s30">Short consolidated checklist (practical steps)</a></li>
+          
+          <li><a href="#s31">Authorities cited (selected)</a></li>
+          
+          <li><a href="#s32">Closing note</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Friday Prayer for Travelers - June 24, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-06-24</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Meeting information</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Friday Prayer for Travelers</h1>
+          <time datetime="2025-06-24T17:00:25">Tuesday, June 24, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Meeting information</h2>
 <ul>
 <li>Lecturer: Nizar Mashal (summarized by Salem)</li>
 <li>Language: Arabic (translated summary)</li>
 <li>Main topics: rulings on traveling on Friday (Jumuʿah); recommended/obligatory positioning of the deceased; related fiqh matters (mosque conduct at funerals, dog saliva/bite, sexual and vaginal discharges, spousal duties).</li>
 </ul>
-<h2>Topic 1 — Traveling on Friday (Jumuʿah)</h2>
-<h3>Key rulings</h3>
+<h2 id="s2">Topic 1 — Traveling on Friday (Jumuʿah)</h2>
+<h3 id="s3">Key rulings</h3>
 <ul>
 <li>Two basic scenarios when one leaves his town:</li>
 <li>If the destination is within the same locality such that the call to Jumuʿah from either place is heard in the other (treated as one locality): travel does not excuse one from attending Jumuʿah in his origin town; one must return and attend unless a valid excuse exists.</li>
@@ -241,16 +127,16 @@
 <li>Do not perform Dhuhr where Jumuʿah is obligatory while still hoping to catch Jumuʿah.</li>
 <li>One may perform Dhuhr only after one despaired of catching any Jumuʿah — practically: when one will arrive only after the imam has already said the salām.</li>
 </ul>
-<h3>Evidences / authorities</h3>
+<h3 id="s4">Evidences / authorities</h3>
 <ul>
 <li>No explicit Qurʾan/hadith quoted in this segment. Rulings drawn from classical juristic works and commentaries: Al-Ramli, Shibrani, Al-Bujairimi, Ibn Hajar, and marginalia/commentaries.</li>
 </ul>
-<h3>Differences of opinion / notes</h3>
+<h3 id="s5">Differences of opinion / notes</h3>
 <ul>
 <li>Jurists differ on exact duties when travel begins after dawn and whether returning is required in all cases; some allow travel if one reasonably expected Jumuʿah en route, others insist on returning unless excused.</li>
 <li>Ibn Hajar’s view allows waiting when ease is the dominant expectation.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s6">Practical action items</h3>
 <ul>
 <li>Before traveling on Friday, check departure time relative to Fajr.</li>
 <li>If leaving after Fajr, plan to attend Jumuʿah (en route or by return) unless you have a valid excuse.</li>
@@ -258,67 +144,67 @@
 <li>Do not perform Dhuhr in place of Jumuʿah until you are sure you cannot reach any Jumuʿah (i.e., after the imam’s salām).</li>
 </ul>
 <hr>
-<h2>Topic 2 — Funeral practice: orienting the deceased (facing the qibla)</h2>
-<h3>Key rulings</h3>
+<h2 id="s7">Topic 2 — Funeral practice: orienting the deceased (facing the qibla)</h2>
+<h3 id="s8">Key rulings</h3>
 <ul>
 <li>It is recommended (sunnah) to place the deceased facing the qibla both before and after ghusl (washing) and kafān (shrouding) whenever possible.</li>
 <li>According to the lecturer and his transmitted practice, positioning the body to face the qibla inside the grave is treated as obligatory (wajib) in their locality/madhhab practice.</li>
 </ul>
-<h3>Evidences / authorities</h3>
+<h3 id="s9">Evidences / authorities</h3>
 <ul>
 <li>No explicit Qurʾan/hadith quoted in this segment; rulings presented as transmitted juristic positions and practice of the lecturer’s teachers.</li>
 </ul>
-<h3>Differences of opinion / usul note</h3>
+<h3 id="s10">Differences of opinion / usul note</h3>
 <ul>
 <li>When texts say simply “face the qibla,” the lecturer read that as a general (itlaq) command rather than a statement limited by later specifications (takhsis); treat unqualified commands as generally applicable unless a clear limitation appears.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s11">Practical action items</h3>
 <ul>
 <li>When preparing a deceased person: if possible, orient the body toward the qibla both before and after washing and shrouding.</li>
 <li>In the grave: take care to place the body so it faces the qibla (considered obligatory in the lecturer’s practice).</li>
 </ul>
 <hr>
-<h2>Related funeral/mosque conduct: tahiyyat al‑masjid and standing for the janāzah</h2>
-<h3>Key rulings</h3>
+<h2 id="s12">Related funeral/mosque conduct: tahiyyat al‑masjid and standing for the janāzah</h2>
+<h3 id="s13">Key rulings</h3>
 <ul>
 <li>On entering the mosque with a funeral present: perform tahiyyat al‑masjid (the two‑rakʿah greeting) upon entry.</li>
 <li>If one begins the tahiyyah and then the coffin is placed before one sits, remaining standing until the coffin is set does not negate the sunnah of standing for the janāzah; performing tahiyyah and staying standing is acceptable.</li>
 <li>If intending to join the janāzah prayer, some authorities (preferred by the lecturer citing al‑Nawawī) advise not to sit before the coffin is placed.</li>
 </ul>
-<h3>Evidences / authorities</h3>
+<h3 id="s14">Evidences / authorities</h3>
 <ul>
 <li>Classical madhhab discussions cited; a hadith about the Prophet and funerals was alluded to but not fully quoted.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s15">Practical action items</h3>
 <ul>
 <li>Enter mosque → perform tahiyyat al‑masjid; if a funeral is taking place, remain standing until the coffin is placed if you intend to join janāzah.</li>
 </ul>
 <hr>
-<h2>Mixing sunnah acts with obligatory rukun (brief rule)</h2>
+<h2 id="s16">Mixing sunnah acts with obligatory rukun (brief rule)</h2>
 <ul>
 <li>Performing additional recitation or dhikr (e.g., Mu'awwidhat) in a sunnah prayer adjacent to an obligatory prayer does not invalidate the obligatory prayer nor materially mix intentions to its detriment; keep intentions clear but small overlaps are permitted.</li>
 </ul>
 <hr>
-<h2>Dog bite and dog saliva (purification)</h2>
-<h3>Key rulings</h3>
+<h2 id="s17">Dog bite and dog saliva (purification)</h2>
+<h3 id="s18">Key rulings</h3>
 <ul>
 <li>Dog bite: follow the prophetic prescription — wash the bitten place seven times, one of which should include earth (tatrīb). Many scholars require excising the actual bitten portion of meat as a precaution; others accept washing alone.</li>
 <li>Dog saliva without a bite (licking): consensus that the vessel/area must be washed.</li>
 <li>Dog scratch by claws: does not equate to the bite‑scenario that requires excision.</li>
 </ul>
-<h3>Evidence</h3>
+<h3 id="s19">Evidence</h3>
 <ul>
 <li>Hadith: “If a dog licks your vessel, wash it seven times, one of them with earth” — reported in the hadith collections (e.g., Bukhari/Muslim). This is the basis for the seven‑wash rule.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s20">Practical action items</h3>
 <ul>
 <li>If a dog bites meat or a person: wash the affected place seven times with one wash involving earth; consider excising the bitten portion for meat if following the stricter precaution.</li>
 <li>If a dog licks meat or a vessel: wash thoroughly (seven times with one using earth per the prophetic instruction is the adopted practice).</li>
 <li>When in doubt, follow the majority/traditional hadith‑based practice (seven washes, one with earth).</li>
 </ul>
 <hr>
-<h2>Vaginal and penile discharges: definitions, rulings, differences</h2>
-<h3>Definitions</h3>
+<h2 id="s21">Vaginal and penile discharges: definitions, rulings, differences</h2>
+<h3 id="s22">Definitions</h3>
 <ul>
 <li>Madhy: pre‑ejaculatory fluid — considered impure (najis).</li>
 <li>Mani: semen — impure (with details depending on sequence and contamination).</li>
@@ -326,18 +212,18 @@
 <li>Rutooba al‑farj: vaginal moisture/secretions (white-ish or clear) — debated status.</li>
 <li>Al‑qissa al‑bayḍā’ (post‑menstrual white discharge): whitish discharge that may follow menstruation and indicate return to purity.</li>
 </ul>
-<h3>Key rulings</h3>
+<h3 id="s23">Key rulings</h3>
 <ul>
 <li>Stronger/primary view presented: vaginal moisture that resembles sweat and the post‑menstrual white discharge are to be treated as pure (analogous to sweat); the white discharge after menses is a sign of tahārah (Imam al‑Shāfiʿī reported to Aḥmad).</li>
 <li>Sexual fluids (madhy and mani) are impure and require purification; if impure fluids preceded later fluids, rulings may change (stricter).</li>
 <li>If impurity is not firmly established, presume purity (default: tahārah).</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s24">Differences of opinion</h3>
 <ul>
 <li>Inner‑sourced vaginal moisture: Ibn Hajar — pure; Ibn al‑Raml — impure. Practically, both agree newborns or eggs need not be washed after contact even if the discharge is considered impure.</li>
 <li>Post‑menstrual white discharge: al‑Shāfiʿī treats it as a tail of the menses (marker of purity); other jurists vary.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s25">Practical action items</h3>
 <ul>
 <li>Distinguish discharges by color, timing, consistency, smell, and relation to intercourse or menses.</li>
 <li>Treat clear/white, sweat‑like moisture and the typical post‑menses white discharge as pure by the stronger view; act stricter if signs indicate sexual fluids (madhy/mani) or internal origin of impurity.</li>
@@ -345,14 +231,14 @@
 <li>When uncertain, give priority to the default of purity but consult a local scholar if the situation affects ritual obligations.</li>
 </ul>
 <hr>
-<h2>Spousal duties, tamkīn, nunūz (disobedience), and nafqa (maintenance)</h2>
-<h3>Key definitions</h3>
+<h2 id="s26">Spousal duties, tamkīn, nunūz (disobedience), and nafqa (maintenance)</h2>
+<h3 id="s27">Key definitions</h3>
 <ul>
 <li>Tamkīn: enabling/being available to the husband for conjugal relations.</li>
 <li>Nunūz: disobedience — serious refusal of marital duties (e.g., persistent denial of tamkīn without valid excuse).</li>
 <li>Nafqa: financial maintenance.</li>
 </ul>
-<h3>Key rulings and differences</h3>
+<h3 id="s28">Key rulings and differences</h3>
 <ul>
 <li>Tamkīn and remaining in the home are distinct duties; absence or refusal may be assessed independently.</li>
 <li>Exceptions where a wife may leave without husband’s permission: fleeing danger, seeking medical treatment, attending court to seek rights, obtaining essential religious counsel, and routine customary public activities.</li>
@@ -361,7 +247,7 @@
 <li>Al‑Raml: if the husband gave permission, nafqa continues.</li>
 <li>The wife’s domestic service is considered a religious obligation in the Hanafi presentation cited, but not enforceable by court (sinful if refused, yet not judicially compelled).</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s29">Practical action items</h3>
 <ul>
 <li>A wife may leave for safety, medical treatment, court, or to seek a religious ruling without husband’s permission.</li>
 <li>If permission to leave was given, keep clear communication/documentation to avoid later disputes over nafqa.</li>
@@ -369,7 +255,7 @@
 <li>Husbands may prohibit actions that create legitimate suspicion damaging the marriage; mediation is recommended for conflicts.</li>
 </ul>
 <hr>
-<h2>Short consolidated checklist (practical steps)</h2>
+<h2 id="s30">Short consolidated checklist (practical steps)</h2>
 <ul>
 <li>Traveling on Friday:</li>
 <li>Left before Fajr → generally exempt from returning.</li>
@@ -387,19 +273,17 @@
 <li>For contested extended absence and nafqa → consult local scholar/judge.</li>
 </ul>
 <hr>
-<h2>Authorities cited (selected)</h2>
+<h2 id="s31">Authorities cited (selected)</h2>
 <ul>
 <li>Al‑Ramli, Shibrani, Al‑Bujairimi (al‑Bajrami), Ibn Hajar, al‑Nawawi, Sharbini, Ibn al‑Mulaqqin; hadith basis for dog‑wash rule cited from canonical collections (Bukhari/Muslim).</li>
 </ul>
-<h2>Closing note</h2>
+<h2 id="s32">Closing note</h2>
 <ul>
 <li>The lesson drew on classical fiqh authorities and usul distinctions; where textual evidence was not quoted, rely on the cited juristic positions and local madhhab practice. For case‑specific legal decisions (nafqa disputes, ambiguous discharges, contested Jumuʿah situations), consult a qualified local mufti or judge with full details.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

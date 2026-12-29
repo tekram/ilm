@@ -4,225 +4,93 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Postpartum Bleeding Rules - May 13, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Postpartum Bleeding Rules - May 13, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Postpartum Bleeding Rules - May 13, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Postpartum bleeding (nifas) — definition and key terms</a></li>
+          
+          <li><a href="#s2">Principal ruling (summary)</a></li>
+          
+          <li><a href="#s3">Differences between nifas and menstruation (principal exceptions)</a></li>
+          
+          <li><a href="#s4">Disputed scenarios: bleeding before, with, or after birth</a></li>
+          
+          <li><a href="#s5">Induced fetal death / abortion — juristic notes</a></li>
+          
+          <li><a href="#s6">Practical checklist for nifas (majority guidance)</a></li>
+          
+          <li><a href="#s7">Case example: bleeding shortly before delivery</a></li>
+          
+          <li><a href="#s8">Medical devices, catheters, and ritual purity</a></li>
+          
+          <li class="sub"><a href="#s9">General principles</a></li>
+          
+          <li class="sub"><a href="#s10">Catheter and continuous urine discharge</a></li>
+          
+          <li class="sub"><a href="#s11">Obligation to wash physical impurity (Maliki notes)</a></li>
+          
+          <li><a href="#s12">Purity with animals, infants, and vapours</a></li>
+          
+          <li class="sub"><a href="#s13">Foundational rules</a></li>
+          
+          <li class="sub"><a href="#s14">Cats, poultry, and contamination</a></li>
+          
+          <li class="sub"><a href="#s15">Infant’s mouth, regurgitation (kashṭ/ghurra), breastfeeding</a></li>
+          
+          <li class="sub"><a href="#s16">Vapour/steam from excrement (bukhār al-rīth)</a></li>
+          
+          <li class="sub"><a href="#s17">Practical action items (animals/infants/vapour)</a></li>
+          
+          <li><a href="#s18">Flatulence (passing wind) — ruling and practice</a></li>
+          
+          <li><a href="#s19">Zakat and state levies (maks/taxes) — when does state collection discharge zakat?</a></li>
+          
+          <li class="sub"><a href="#s20">Definitions</a></li>
+          
+          <li class="sub"><a href="#s21">Key juridical points and differences</a></li>
+          
+          <li class="sub"><a href="#s22">Practical action items</a></li>
+          
+          <li><a href="#s23">Practical guidance for patients, caregivers, and families (summary)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Postpartum Bleeding Rules - May 13, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-05-13</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Postpartum bleeding (nifas) — definition and key terms</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Postpartum Bleeding Rules</h1>
+          <time datetime="2025-05-13T17:00:24">Tuesday, May 13, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Postpartum bleeding (nifas) — definition and key terms</h2>
 <ul>
 <li>Definition (fiqh): Nifas (النِّفَاس) is the bleeding that occurs after childbirth; classical jurists generally fix its start at the child’s separation (complete delivery).</li>
 <li>Linguistic note: Arabic lexicons show variant forms (nifās, nafās) and plurals, but the legal sense is the postpartum blood issuing after delivery.</li>
 </ul>
-<h2>Principal ruling (summary)</h2>
+<h2 id="s2">Principal ruling (summary)</h2>
 <ul>
 <li>General parity with menstruation (hayd):</li>
 <li>A woman in nifas is exempt from prayer and fasting, forbidden sexual intercourse, excused from tawāf and iʿtikāf; she performs ghusl when nifas ends and must make up missed prayers and fasts (qadā).</li>
 <li>Classical authorities report broad consensus (ijmāʿ) on treating nifas like hayd in most legal respects.</li>
 </ul>
-<h2>Differences between nifas and menstruation (principal exceptions)</h2>
+<h2 id="s3">Differences between nifas and menstruation (principal exceptions)</h2>
 <ul>
 <li>Scholars recognize four key distinctions (technical, affecting some legal counts and proofs):</li>
 </ul>
@@ -233,7 +101,7 @@
 <ul>
 <li>Practical note: these are technical exceptions; for everyday practice follow the concrete rulings below or consult a scholar.</li>
 </ul>
-<h2>Disputed scenarios: bleeding before, with, or after birth</h2>
+<h2 id="s4">Disputed scenarios: bleeding before, with, or after birth</h2>
 <ul>
 <li>Scenario A — Bleeding before complete delivery (during pregnancy or early labor):</li>
 <li>Majority: not nifas; nifas begins only after the child is fully separated.</li>
@@ -249,12 +117,12 @@
 <li>Twin deliveries or bleeding between twins are treated by analogy with minor variant rulings.</li>
 <li>If birth completes after sunset while bleeding occurred earlier, most jurists count nifas from separation, affecting whether the prayer of that time was obligatory.</li>
 </ul>
-<h2>Induced fetal death / abortion — juristic notes</h2>
+<h2 id="s5">Induced fetal death / abortion — juristic notes</h2>
 <ul>
 <li>Some jurists held that if a woman intentionally caused fetal death and expelled the dead fetus she must make up the prayers/fasts of nifas days because of the sin; others (more commonly adopted) said no automatic qada arises solely from that act.</li>
 <li>Practical: consult a qualified scholar; the instructor deferred fuller treatment to the prayer chapter.</li>
 </ul>
-<h2>Practical checklist for nifas (majority guidance)</h2>
+<h2 id="s6">Practical checklist for nifas (majority guidance)</h2>
 <ul>
 <li>If bleeding begins after full delivery/separation:</li>
 <li>Treat as nifas: stop prayers and fasting; sexual intercourse forbidden.</li>
@@ -264,15 +132,15 @@
 <li>For intermittent/ambiguous bleeding during expected nifas: consult a scholar due to differing rules on interruption and counting.</li>
 <li>In cases of induced abortion: seek specific scholarly guidance.</li>
 </ul>
-<h2>Case example: bleeding shortly before delivery</h2>
+<h2 id="s7">Case example: bleeding shortly before delivery</h2>
 <ul>
 <li>Two positions:</li>
 <li>Treat the pre-delivery bleeding as hayd (menstrual).</li>
 <li>Treat it as abnormal bleeding (dam fasād / istihādah).</li>
 <li>Instructor’s practical note: in the discussed scenarios the legal consequences are similar; focus on the correct classification per established rules and ask a scholar if needed.</li>
 </ul>
-<h2>Medical devices, catheters, and ritual purity</h2>
-<h3>General principles</h3>
+<h2 id="s8">Medical devices, catheters, and ritual purity</h2>
+<h3 id="s9">General principles</h3>
 <ul>
 <li>Necessity and removal-of-harm rule: if removing a medical device (IV, feeding line, catheter) would cause real medical harm, severe pain, or excessive cost, the patient may rely on concessions (rukhsah).</li>
 <li>Tayammum in necessity:</li>
@@ -280,25 +148,25 @@
 <li>Tayammum may cover both sound and wounded parts in certain positions.</li>
 <li>If removal is safe and not harmful, the device should be removed so proper wudu/ghusl and cleansing can be performed.</li>
 </ul>
-<h3>Catheter and continuous urine discharge</h3>
+<h3 id="s10">Catheter and continuous urine discharge</h3>
 <ul>
 <li>Emission of urine from natural outlet (even via a tube) nullifies wudu; if continuous and removal causes harm, rely on tayammum and make up prayers later.</li>
 <li>If the outlet was surgically altered (e.g., suprapubic), juristic treatment varies; tayammum may be permitted if washing is impossible without harm.</li>
 <li>If catheter removal is safe, remove it and perform wudu; wash any confirmed impurity.</li>
 </ul>
-<h3>Obligation to wash physical impurity (Maliki notes)</h3>
+<h3 id="s11">Obligation to wash physical impurity (Maliki notes)</h3>
 <ul>
 <li>Some Maliki authorities treat washing off najāsa as obligatory; others allow leniency in hardship, treating washing as recommended when removal causes damage.</li>
 <li>Practical: where possible wash and perform obligations; where genuine hardship exists, a permissive position (tayammum and deferred qada) is allowed.</li>
 </ul>
-<h2>Purity with animals, infants, and vapours</h2>
-<h3>Foundational rules</h3>
+<h2 id="s12">Purity with animals, infants, and vapours</h2>
+<h3 id="s13">Foundational rules</h3>
 <ul>
 <li>Default: original presumption is purity (al-asl fi’l-ashyā’ huwa al-ṭahāra).</li>
 <li>Afw (excuse/leniency) applies where certainty of contamination is absent; rukhsah given in hardship.</li>
 <li>Principle from Imām al-Shāfiʿī: in probable/uncertain cases apply the general rule; do not derive exceptional rulings from mere possibility.</li>
 </ul>
-<h3>Cats, poultry, and contamination</h3>
+<h3 id="s14">Cats, poultry, and contamination</h3>
 <ul>
 <li>Cats:</li>
 <li>If a cat ate impurity then later touched/eat from food or water, many jurists excuse the food/water — do not declare it impure without firm proof.</li>
@@ -306,7 +174,7 @@
 <li>Disagreement exists: some treat fowl more strictly (ghalib that they feed on filth); others (and the instructor’s adopted practical view) apply default purity and leniency to avoid hardship and waste.</li>
 <li>Practical teaching: do not routinely declare food/water impure because poultry grazed nearby; require certainty of contamination before washing or discarding.</li>
 </ul>
-<h3>Infant’s mouth, regurgitation (kashṭ/ghurra), breastfeeding</h3>
+<h3 id="s15">Infant’s mouth, regurgitation (kashṭ/ghurra), breastfeeding</h3>
 <ul>
 <li>General concessions:</li>
 <li>Infant regurgitation and the infant’s mouth are excused in many rulings — they do not automatically render the breast or shared water/food impure.</li>
@@ -315,21 +183,21 @@
 <li>If a garment is clearly soiled/contaminated by the infant, it must be washed; afw does not excuse confirmed contamination.</li>
 <li>Nursing mothers are often granted rukhsah to pray in a nursing garment when washing repeatedly would be excessively burdensome; Shāfiʿī jurists are stricter and require washing when impurity is certain.</li>
 </ul>
-<h3>Vapour/steam from excrement (bukhār al-rīth)</h3>
+<h3 id="s16">Vapour/steam from excrement (bukhār al-rīth)</h3>
 <ul>
 <li>Rule:</li>
 <li>If vapour contacts a cloth while moist/wet, the cloth becomes impure and must be washed.</li>
 <li>If the vapour is dry (no moisture), it does not render the cloth impure.</li>
 <li>Practical: clean and wash when there is wet contact; otherwise rely on the default purity.</li>
 </ul>
-<h3>Practical action items (animals/infants/vapour)</h3>
+<h3 id="s17">Practical action items (animals/infants/vapour)</h3>
 <ul>
 <li>Presume purity unless you have direct evidence of contamination.</li>
 <li>Do not waste food or declare it impure merely because an animal passed over it.</li>
 <li>Nursing mothers: prefer a dedicated prayer garment if possible; if washing is impractical, follow the admissible rukhsah (according to your madhhab).</li>
 <li>If a cloth shows wetness from vapour or obvious contamination, perform istiǧāʼ/ washing.</li>
 </ul>
-<h2>Flatulence (passing wind) — ruling and practice</h2>
+<h2 id="s18">Flatulence (passing wind) — ruling and practice</h2>
 <ul>
 <li>Preferred/stronger view presented:</li>
 <li>Wind from the anus is treated as pure; dry flatulence does not invalidate wudu nor render clothing/vessels impure.</li>
@@ -342,15 +210,15 @@
 <li>If only dry wind passed and no wet impurity is visible, no washing or istinjāʼ required; prayer remains valid.</li>
 <li>If there is visible moisture/soiling, wash the affected area.</li>
 </ul>
-<h2>Zakat and state levies (maks/taxes) — when does state collection discharge zakat?</h2>
-<h3>Definitions</h3>
+<h2 id="s19">Zakat and state levies (maks/taxes) — when does state collection discharge zakat?</h2>
+<h3 id="s20">Definitions</h3>
 <ul>
 <li>Maks: state levies, taxes, customs (non-zakat takings).</li>
 <li>Ghasb: forcible/unlawful seizure.</li>
 <li>Qabd: actual taking/possession.</li>
 <li>Niyyah: intention of the payer (or taker).</li>
 </ul>
-<h3>Key juridical points and differences</h3>
+<h3 id="s21">Key juridical points and differences</h3>
 <ul>
 <li>Divergent positions:</li>
 <li>Some jurists (e.g., al-Ramli’s articulation) treat the ruler’s collection as sufficient to discharge zakat when the ruler takes the money.</li>
@@ -364,13 +232,13 @@
 <li>Modern application:</li>
 <li>Contemporary general taxes not designated as zakat typically do not discharge zakat; forming the intention at payment may help in some views but consult a scholar for local contexts.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s22">Practical action items</h3>
 <ul>
 <li>Conservative (safest) practice: do not count ordinary state taxes as zakat unless you or the collector explicitly intend/announce them as zakat at the time of payment and the taking is lawful.</li>
 <li>If forced to pay an unlawful levy, consider (after scholarly consultation) whether a contemporaneous niyyah can be made to count it as zakat.</li>
 <li>Scholars should advise taxpayers to intend zakat when handing money to a ruler/collector if they wish it to count, and examine the legality of the levy.</li>
 </ul>
-<h2>Practical guidance for patients, caregivers, and families (summary)</h2>
+<h2 id="s23">Practical guidance for patients, caregivers, and families (summary)</h2>
 <ul>
 <li>Postpartum women:</li>
 <li>Follow the majority rule: nifas begins at separation of the child; stop prayer/fasting; resume after bleeding stops and ghusl is performed; make up missed acts.</li>
@@ -386,12 +254,10 @@
 <li>Zakat and taxes:</li>
 <li>When possible make clear niyyah; treat modern taxes as generally not substituting zakat unless legal/intention conditions are met.</li>
 </ul>
-<p>God knows best.</p></div>
+<p>God knows best.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

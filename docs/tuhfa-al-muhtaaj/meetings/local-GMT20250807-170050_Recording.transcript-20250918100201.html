@@ -4,218 +4,80 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Agency and Sale Rules - August 07, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Agency and Sale Rules - August 07, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Agency and Sale Rules - August 07, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Topic</a></li>
+          
+          <li class="sub"><a href="#s2">Purpose</a></li>
+          
+          <li><a href="#s3">Key definitions</a></li>
+          
+          <li><a href="#s4">Main rulings and legal points</a></li>
+          
+          <li class="sub"><a href="#s5">General rule on unspecified/absolute authorizations</a></li>
+          
+          <li class="sub"><a href="#s6">Currency and place rules</a></li>
+          
+          <li class="sub"><a href="#s7">Credit sales, deferment, and timing</a></li>
+          
+          <li class="sub"><a href="#s8">Ghubn (unfair price) and permissible variance</a></li>
+          
+          <li class="sub"><a href="#s9">Warranty, liability, and remedies</a></li>
+          
+          <li class="sub"><a href="#s10">Ambiguous authorizations and risky phrases</a></li>
+          
+          <li class="sub"><a href="#s11">Self‑dealing and representing both sides</a></li>
+          
+          <li class="sub"><a href="#s12">Sub‑agency (delegation) and wording effects</a></li>
+          
+          <li class="sub"><a href="#s13">Termination and removal</a></li>
+          
+          <li class="sub"><a href="#s14">Delivery, dependents (ʿayāl), and coercion</a></li>
+          
+          <li><a href="#s15">Differences of opinion (summarized)</a></li>
+          
+          <li><a href="#s16">Evidences and sources</a></li>
+          
+          <li><a href="#s17">Practical action items — checklist for principals and agents</a></li>
+          
+          <li><a href="#s18">Short practical summary</a></li>
+          
+          <li><a href="#s19">Follow‑up / recommended drafting language (brief)</a></li>
+          
+          <li><a href="#s20">Final note on evidences</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Agency and Sale Rules - August 07, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-08-07</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Topic</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Agency and Sale Rules</h1>
+          <time datetime="2025-08-07T17:00:50">Thursday, August 7, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Topic</h2>
 <p>Rules of agency (wakālah) in sales — rights and limits of an agent when the agency is absolute or not specifically restricted.</p>
-<h3>Purpose</h3>
+<h3 id="s2">Purpose</h3>
 <p>Translate and consolidate lesson segments into a single clear English fiqh summary emphasizing key rulings, definitions, evidences, differences of opinion, and practical action items.</p>
-<h2>Key definitions</h2>
+<h2 id="s3">Key definitions</h2>
 <ul>
 <li>Absolute agency (wakāla mutlaqah): authorization to “sell” (or act) without specification of place, currency, time, buyer, or other conditions. Default meaning is broad but subject to limits of custom and protection of the principal.</li>
 <li>Cash of the country (naqd al‑bilād): whatever the inhabitants commonly use as money in that place — coin, a particular currency, or commodities functioning as money by local custom.</li>
@@ -224,13 +86,13 @@
 <li>Fi al‑dhimmah: purchase recorded as a debt/obligation (credit purchase in the principal’s name).</li>
 <li>Amīn: a trustworthy, competent person required for appointment or sub‑agency.</li>
 </ul>
-<h2>Main rulings and legal points</h2>
-<h3>General rule on unspecified/absolute authorizations</h3>
+<h2 id="s4">Main rulings and legal points</h2>
+<h3 id="s5">General rule on unspecified/absolute authorizations</h3>
 <ul>
 <li>If an agent is authorized merely to “sell” without limits, the agency is generally taken as absolute and the sale is valid, but subject to protective limitations (custom, prohibition of gross loss, and the principal’s presumed interest).</li>
 <li>Default constraints arise from: local custom (ʿurf), avoidance of ghubn fāḥish, and basic duty not to act against the principal’s interest.</li>
 </ul>
-<h3>Currency and place rules</h3>
+<h3 id="s6">Currency and place rules</h3>
 <ul>
 <li>When selling in a particular country/market, the agent should transact in the currency or medium customary in that place (naqd al‑bilād).</li>
 <li>If multiple currencies/forms circulate:</li>
@@ -238,7 +100,7 @@
 <li>If equally used, prefer what is most beneficial to the principal; if still unclear, the principal decides or both may be accepted.</li>
 <li>If the agent takes goods to another country without authorization, he may not validly sell there in a foreign currency unless specifically authorized for that place.</li>
 </ul>
-<h3>Credit sales, deferment, and timing</h3>
+<h3 id="s7">Credit sales, deferment, and timing</h3>
 <ul>
 <li>An absolute/unspecified mandate does not normally authorize selling on credit (nasiya). Deferred sales are risky and usually disallowed unless:</li>
 <li>The principal expressly permitted credit sales; or</li>
@@ -246,13 +108,13 @@
 <li>If a sale on a specified deferred term was authorized, the appointed term binds parties; if unspecified, apply the customary term for that market or choose what benefits the principal.</li>
 <li>Agent should not deliver goods before receiving the price unless expressly allowed; premature delivery makes the agent liable.</li>
 </ul>
-<h3>Ghubn (unfair price) and permissible variance</h3>
+<h3 id="s8">Ghubn (unfair price) and permissible variance</h3>
 <ul>
 <li>Agent must avoid ghubn fāḥish (gross unfairness). If sale results in manifest, excessive loss, the agent is liable and the sale may be defective.</li>
 <li>There is no universally fixed percentage applicable to all goods. Some jurists mention approximate tolerances (e.g., ~10% in certain contexts), but the preferred approach is to apply local custom and the commodity’s nature (e.g., food/cash vs. valuables).</li>
 <li>Minor customary differences are permitted and judged by ʿurf.</li>
 </ul>
-<h3>Warranty, liability, and remedies</h3>
+<h3 id="s9">Warranty, liability, and remedies</h3>
 <ul>
 <li>If agent breaches limits (wrong currency, unauthorized credit, gross undervaluation, selling to himself without permission):</li>
 <li>The agent is liable to restore the principal’s rights: return proceeds, make good shortfall, or recover the sold item (or its fair equivalent/market value).</li>
@@ -260,14 +122,14 @@
 <li>For fungible goods, remedies follow principles of equivalence (mithliyya) and market valuation; the agent’s liability persists until the principal’s right is restored.</li>
 <li>If agent was ignorant of a defect (ʿayb) at time of contract, many scholars treat the sale as binding on the principal and excuse the agent; if the agent knew or was negligent, the agent is culpable and the sale may not bind the principal.</li>
 </ul>
-<h3>Ambiguous authorizations and risky phrases</h3>
+<h3 id="s10">Ambiguous authorizations and risky phrases</h3>
 <ul>
 <li>Phrases like “sell as you wish” (bi‑mā shiʾta) or “do whatever you want” are ambiguous and problematic due to gharar (uncertainty) and potential abuse.</li>
 <li>Cautious position: do not treat such wording as authority to undertake risky or loss‑causing transactions (no permission for long credit or manifest loss unless explicitly stated).</li>
 <li>Lenient position: allows broader discretion; however, the lesson favors the cautious reading to protect the principal’s interests.</li>
 <li>Ambiguous words should be interpreted by apparent intention and local custom.</li>
 </ul>
-<h3>Self‑dealing and representing both sides</h3>
+<h3 id="s11">Self‑dealing and representing both sides</h3>
 <ul>
 <li>General rule: an agent should not act for both buyer and seller (i.e., buy for himself from the principal or represent both parties) because it undermines the two‑party nature of sale and risks conflict of interest.</li>
 <li>Exceptions/nuances:</li>
@@ -275,7 +137,7 @@
 <li>Transactions with independent adult relatives may be less problematic (juristic opinions differ).</li>
 <li>Trustees, guardians, and waqf managers face stricter prohibitions against self‑dealing.</li>
 </ul>
-<h3>Sub‑agency (delegation) and wording effects</h3>
+<h3 id="s12">Sub‑agency (delegation) and wording effects</h3>
 <ul>
 <li>An agent may appoint a sub‑agent only if:</li>
 <li>The principal authorized delegation; or</li>
@@ -285,19 +147,19 @@
 <li>If the instruction was “appoint on your own behalf” (wakil ‘an nafsak), the sub‑agent is agent of the agent (true sub‑agent).</li>
 <li>The agent must appoint an amīn (trustworthy person); appointing a known fāsiq (corrupt) is invalid/binding on the agent, not on the principal.</li>
 </ul>
-<h3>Termination and removal</h3>
+<h3 id="s13">Termination and removal</h3>
 <ul>
 <li>Agency ends on dismissal by the principal, death, insanity, or other incapacitating events.</li>
 <li>If an agent appoints a person as the principal’s agent (via wording), the first agent cannot unilaterally dismiss a person the principal appointed directly.</li>
 </ul>
-<h3>Delivery, dependents (ʿayāl), and coercion</h3>
+<h3 id="s14">Delivery, dependents (ʿayāl), and coercion</h3>
 <ul>
 <li>Delivery/receipt by household dependents (ʿayāl — e.g., competent adult household members) is generally valid where customary trust exists; scholars differ on precise scope.</li>
 <li>Coercion (ikrah):</li>
 <li>If an agent is forced by an unlawful oppressor to deliver or collect, liability regimes vary: some scholars treat the agent as liable (deposit/guarantee) while others excuse him; compulsion by legitimate judicial authority more readily excuses the agent.</li>
 <li>Document and seek adjudication when coercion occurs.</li>
 </ul>
-<h2>Differences of opinion (summarized)</h2>
+<h2 id="s15">Differences of opinion (summarized)</h2>
 <ul>
 <li>Broad permissive phrases: whether they suffice to allow sales at a loss or long credit — majority cautious; minority more permissive.</li>
 <li>Measurement of acceptable price deviation (ghubn): some jurists propose fixed tolerances in certain contexts; others reject numerical limits and rely on ʿurf and commodity type.</li>
@@ -306,12 +168,12 @@
 <li>Liability under coercion: disagreement whether coercion by an unlawful oppressor renders the agent liable or excused.</li>
 <li>Use of household dependents (ʿayāl) for delivery: permissibility and scope vary among commentators.</li>
 </ul>
-<h2>Evidences and sources</h2>
+<h2 id="s16">Evidences and sources</h2>
 <ul>
 <li>No explicit Qurʾānic verses or hadiths were cited in the recorded segments; rulings rely on juristic principles, analogical reasoning, and reliance on ʿurf.</li>
 <li>Classical jurists/commentators referenced in the lessons: Ibn Abī Damm, al‑Ruyyān, Ibn al‑Rifaʿah, al‑Jūrī, Ibn Hajar, al‑Ramli, al‑Nawawī, al‑Sabkī, among others. The school orientation of the lesson is largely Shāfiʿī with comparative notes.</li>
 </ul>
-<h2>Practical action items — checklist for principals and agents</h2>
+<h2 id="s17">Practical action items — checklist for principals and agents</h2>
 <p>For principals (muwakkil)</p>
 <ul>
 <li>Draft clear written authorization specifying:</li>
@@ -344,26 +206,24 @@
 <li>Determine whether agent knew/was negligent; if ignorant, the buy generally binds the principal; if agent knew, agent is liable.</li>
 <li>Check whether purchase was in the principal’s name (fi al‑dhimmah) or made with specific money (muʿayyan) — remedies differ.</li>
 </ul>
-<h2>Short practical summary</h2>
+<h2 id="s18">Short practical summary</h2>
 <ul>
 <li>Clear, specific agency clauses prevent disputes: specify place, currency, credit permissions, delegation rights, quality warranties, and limits on discounts/self‑dealing.</li>
 <li>If the agency is silent, interpret by local custom (ʿurf): use the customary money, avoid grossly unfair prices, and act in the principal’s best interest.</li>
 <li>Ambiguous permissive wording should be read restrictively to avoid gharar and potential loss to the principal.</li>
 <li>Agents who exceed authority, act negligently, or knowingly conceal defects are liable to restore the principal’s rights; sub‑agency and self‑dealing require express permission and trustworthy appointees.</li>
 </ul>
-<h2>Follow‑up / recommended drafting language (brief)</h2>
+<h2 id="s19">Follow‑up / recommended drafting language (brief)</h2>
 <ul>
 <li>If desired, sample concise agency clauses can be drafted for common cases: (1) sale in local currency cash only; (2) sale allowing up to X days credit; (3) prohibition on self‑purchase; (4) permission to sub‑delegate only to named or qualified amīn. (Ask if you want such sample clauses.)</li>
 </ul>
-<h2>Final note on evidences</h2>
+<h2 id="s20">Final note on evidences</h2>
 <ul>
 <li>The lessons applied classical juristic reasoning and precedents rather than direct scriptural citations; where legal uncertainty exists, reliance on ʿurf and adjudication by competent authority is recommended.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

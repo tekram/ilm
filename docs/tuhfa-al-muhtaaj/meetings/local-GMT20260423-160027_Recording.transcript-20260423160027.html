@@ -4,228 +4,128 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Musaqat Rulings, Commercial Incentives, and Miscellaneous Fiqh Questions - April 23, 2026</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Musaqat Rulings, Commercial Incentives, and Miscellaneous Fiqh Questions - April 23, 2026</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Musaqat Rulings, Commercial Incentives, and Miscellaneous Fiqh Questions - April 23, 2026</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">1. Musaqat (المساقاة) — Owner&#39;s Obligations: Preserving the Orchard Infrastructure</a></li>
+          
+          <li class="sub"><a href="#s2">The Question</a></li>
+          
+          <li class="sub"><a href="#s3">Ruling</a></li>
+          
+          <li class="sub"><a href="#s4">Key Principles</a></li>
+          
+          <li><a href="#s5">2. Musaqat — Disputes, Worker&#39;s Failure to Perform, and Liability</a></li>
+          
+          <li class="sub"><a href="#s6">The Question</a></li>
+          
+          <li class="sub"><a href="#s7">Ruling (Based on Abu Zur&#39;ah&#39;s Discussion)</a></li>
+          
+          <li class="sub"><a href="#s8">Key Principles</a></li>
+          
+          <li><a href="#s9">3. Musaqat — Worker Who Flees, Falls Ill, or Is Imprisoned</a></li>
+          
+          <li class="sub"><a href="#s10">The Question</a></li>
+          
+          <li class="sub"><a href="#s11">Ruling</a></li>
+          
+          <li><a href="#s12">4. Musaqat — When No One Volunteers: Role of the Judge (Hakim)</a></li>
+          
+          <li class="sub"><a href="#s13">The Question</a></li>
+          
+          <li class="sub"><a href="#s14">Ruling — Hierarchy of Remedies</a></li>
+          
+          <li class="sub"><a href="#s15">Key Principles</a></li>
+          
+          <li><a href="#s16">5. Musaqat — Death of the Worker</a></li>
+          
+          <li class="sub"><a href="#s17">Ruling</a></li>
+          
+          <li><a href="#s18">6. Musaqat — Proven Treachery of the Worker</a></li>
+          
+          <li class="sub"><a href="#s19">Ruling</a></li>
+          
+          <li><a href="#s20">7. Musaqat — Fruit Turns Out to Belong to a Third Party</a></li>
+          
+          <li class="sub"><a href="#s21">Ruling</a></li>
+          
+          <li><a href="#s22">8. Commercial Incentive Prizes (الجوائز التشجيعية) — Shafi&#39;i Analysis</a></li>
+          
+          <li class="sub"><a href="#s23">The Question</a></li>
+          
+          <li class="sub"><a href="#s24">Discussion and Ruling</a></li>
+          
+          <li class="sub"><a href="#s25">Key Principles</a></li>
+          
+          <li class="sub"><a href="#s26">Differences of Opinion</a></li>
+          
+          <li><a href="#s27">9. Pre-Contract Conditions and the Riba Question (related digression)</a></li>
+          
+          <li class="sub"><a href="#s28">The Question</a></li>
+          
+          <li class="sub"><a href="#s29">Ruling</a></li>
+          
+          <li><a href="#s30">10. Sale of Insects and Animals with Newly Emerging Benefits</a></li>
+          
+          <li class="sub"><a href="#s31">The Question</a></li>
+          
+          <li class="sub"><a href="#s32">Ruling</a></li>
+          
+          <li class="sub"><a href="#s33">Differences of Opinion</a></li>
+          
+          <li><a href="#s34">11. Purchasing Human Breast Milk for Bodybuilding</a></li>
+          
+          <li class="sub"><a href="#s35">The Question</a></li>
+          
+          <li class="sub"><a href="#s36">Ruling</a></li>
+          
+          <li><a href="#s37">12. Music in Recordings — Pending Fatwa from Dar al-Mustafa</a></li>
+          
+          <li class="sub"><a href="#s38">The Question</a></li>
+          
+          <li class="sub"><a href="#s39">Discussion</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Musaqat Rulings, Commercial Incentives, and Miscellaneous Fiqh Questions - April 23, 2026</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2026-04-23</span>
-          <span class="meta-chip">&#128336; 16:00</span>
-        </div>
-      </div>
-    </div>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Musaqat Rulings, Commercial Incentives, and Miscellaneous Fiqh Questions</h1>
+          <time datetime="2026-04-23T16:00:27">Thursday, April 23, 2026</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">1. Musaqat (المساقاة) — Owner's Obligations: Preserving the Orchard Infrastructure</h2>
 
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>1. Musaqat (المساقاة) — Owner's Obligations: Preserving the Orchard Infrastructure</h2>
-
-        <h3>The Question</h3>
+        <h3 id="s2">The Question</h3>
         <ul>
           <li>What expenses in a musaqat (crop-sharing) contract fall on the owner (مالك) vs. the worker (عامل)?</li>
           <li>Specifically: building walls, installing gates, waterwheels (دولاب), axes (فأس), mattocks (معول), sickles (منجل), and oxen for plowing or turning the waterwheel.</li>
         </ul>
 
-        <h3>Ruling</h3>
+        <h3 id="s3">Ruling</h3>
         <ul>
           <li>All expenses aimed at <strong>preserving the original asset (حفظ الأصل)</strong> and that do <strong>not recur annually</strong> fall on the owner — e.g., constructing walls, installing a gate, waterwheel, axe, sickle, and oxen.</li>
           <li>The principle: non-recurring, asset-preserving expenditures are the owner's responsibility regardless of custom.</li>
         </ul>
 
-        <h3>Key Principles</h3>
+        <h3 id="s4">Key Principles</h3>
         <ul>
           <li><strong>Custom (عرف)</strong> governs some matters (e.g., the tailor's thread in ijarah) but not where the jurists have explicitly assigned responsibility.</li>
           <li>The text raises an <em>ishkal</em> (استشكال): if custom ordinarily determines who pays for the tailor's thread in hire contracts, why not here? The answer: what preserves the trade permanently (حالاً ودواماً) falls on the owner; what is transient (e.g., thread used once) follows custom.</li>
@@ -236,22 +136,22 @@
 
         <hr />
 
-        <h2>2. Musaqat — Disputes, Worker's Failure to Perform, and Liability</h2>
+        <h2 id="s5">2. Musaqat — Disputes, Worker's Failure to Perform, and Liability</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s6">The Question</h3>
         <ul>
           <li>If the worker abandons his duties and the trees deteriorate, does he bear liability?</li>
           <li>If the owner and worker dispute mid-term whether the worker performed his obligations, whose word is believed?</li>
         </ul>
 
-        <h3>Ruling (Based on Abu Zur'ah's Discussion)</h3>
+        <h3 id="s7">Ruling (Based on Abu Zur'ah's Discussion)</h3>
         <ul>
           <li>If work that was abandoned can still be remedied (تدارك), the <strong>owner's claim is believed</strong> (he alleges non-performance) and the worker is compelled to act — because the default is non-performance and the owner can still establish evidence.</li>
           <li>If the term has ended and remediation is no longer possible, the <strong>worker's word is believed</strong> — because the owner's claim would entail rescission of the contract, and the default is against rescission.</li>
           <li>A researcher (غير واحد) holds: if the worker abandoned his duties until the trees spoiled, he is <strong>liable (ضامن)</strong>.</li>
         </ul>
 
-        <h3>Key Principles</h3>
+        <h3 id="s8">Key Principles</h3>
         <ul>
           <li>Musaqat is binding (لازمة) on both parties before and after work begins — analogous to ijarah (hire) over subsisting assets.</li>
           <li>Even if all fruit is destroyed by a calamity or usurpation, the worker must complete the work — just as the worker in qirad (قراض/مضاربة) must continue despite no profit.</li>
@@ -259,14 +159,14 @@
 
         <hr />
 
-        <h2>3. Musaqat — Worker Who Flees, Falls Ill, or Is Imprisoned</h2>
+        <h2 id="s9">3. Musaqat — Worker Who Flees, Falls Ill, or Is Imprisoned</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s10">The Question</h3>
         <ul>
           <li>If the worker flees before completing the work and the owner (or a third party) completes it voluntarily (متبرعاً), does the worker retain his entitlement?</li>
         </ul>
 
-        <h3>Ruling</h3>
+        <h3 id="s11">Ruling</h3>
         <ul>
           <li>If the owner or a stranger completes the work <strong>voluntarily (تبرعاً)</strong> on behalf of the worker — whether the worker is absent or present — the worker <strong>retains his stipulated share</strong>.</li>
           <li>Al-Subki's view: if the owner worked in his own interest (not on behalf of the worker), or if a stranger worked on behalf of the owner rather than the worker, the worker loses his entitlement — and this view is sound (ظاهر).</li>
@@ -275,14 +175,14 @@
 
         <hr />
 
-        <h2>4. Musaqat — When No One Volunteers: Role of the Judge (Hakim)</h2>
+        <h2 id="s12">4. Musaqat — When No One Volunteers: Role of the Judge (Hakim)</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s13">The Question</h3>
         <ul>
           <li>If no one volunteers to complete the work and the worker has fled or refuses, what is the procedure?</li>
         </ul>
 
-        <h3>Ruling — Hierarchy of Remedies</h3>
+        <h3 id="s14">Ruling — Hierarchy of Remedies</h3>
         <ul>
           <li><strong>Step 1:</strong> Compel the worker to work if he can be brought before the judge.</li>
           <li><strong>Step 2:</strong> If he has fled and cannot be produced, the judge hires a substitute from the worker's assets (after establishing the musaqat and the flight).</li>
@@ -292,7 +192,7 @@
           <li><strong>If the judge is inaccessible</strong> (distant beyond the 'adwa distance, or present but unresponsive): the owner witnesses his expenditure formally — witnessing substitutes for judicial authorization — but only if he intends to reclaim the costs.</li>
         </ul>
 
-        <h3>Key Principles</h3>
+        <h3 id="s15">Key Principles</h3>
         <ul>
           <li>The worker's obligation to complete the work is treated like a debt (كالدين) — the judge acts as deputy to extract performance.</li>
           <li>If the musaqat was contracted <strong>on the worker's person (على العين)</strong> rather than in his liability (على الذمة), the contract is rescinded upon his flight and all fruit goes to the owner; no hiring on his behalf is permitted in this case per some scholars (al-Adhru'i, al-Subki, al-Nawawi, al-Nashā'ī).</li>
@@ -301,9 +201,9 @@
 
         <hr />
 
-        <h2>5. Musaqat — Death of the Worker</h2>
+        <h2 id="s16">5. Musaqat — Death of the Worker</h2>
 
-        <h3>Ruling</h3>
+        <h3 id="s17">Ruling</h3>
         <ul>
           <li>If the worker dies before completing work and leaves an estate: the heir completes the work from the estate — like any other debt of the deceased.</li>
           <li>The heir may complete the work personally or with his own funds but cannot be forced to use the estate's specific assets.</li>
@@ -314,9 +214,9 @@
 
         <hr />
 
-        <h2>6. Musaqat — Proven Treachery of the Worker</h2>
+        <h2 id="s18">6. Musaqat — Proven Treachery of the Worker</h2>
 
-        <h3>Ruling</h3>
+        <h3 id="s19">Ruling</h3>
         <ul>
           <li>If treachery (خيانة) is established by admission, testimony, or a returned oath: a supervisor (مشرف) is added — the worker's hand is not removed since performing the work remains his obligation.</li>
           <li>The supervisor's wages fall on the <strong>worker</strong> (when treachery is confirmed); if only suspicion (ريبة) exists, the wages fall on the <strong>owner</strong>.</li>
@@ -325,9 +225,9 @@
 
         <hr />
 
-        <h2>7. Musaqat — Fruit Turns Out to Belong to a Third Party</h2>
+        <h2 id="s20">7. Musaqat — Fruit Turns Out to Belong to a Third Party</h2>
 
-        <h3>Ruling</h3>
+        <h3 id="s21">Ruling</h3>
         <ul>
           <li>If the fruit turns out to be owned by someone other than the musaqat-party (i.e., the contract was made over something not owned): the worker who was <strong>ignorant</strong> of this receives <strong>ujrat al-mithl</strong> (fair market wage) — because he wasted his labor in exchange for a defective consideration.</li>
           <li>If the worker was <strong>aware</strong> the fruit wasn't the contracting party's: he receives <strong>nothing</strong> — the ijarah is void and no wage is owed for work in an unlawful context.</li>
@@ -335,15 +235,15 @@
 
         <hr />
 
-        <h2>8. Commercial Incentive Prizes (الجوائز التشجيعية) — Shafi'i Analysis</h2>
+        <h2 id="s22">8. Commercial Incentive Prizes (الجوائز التشجيعية) — Shafi'i Analysis</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s23">The Question</h3>
         <ul>
           <li>A store offers prizes or draws (سحب) to customers who purchase above a threshold. Is this permissible?</li>
           <li>A fatwa from the Jordanian Dar al-Ifta' ruled the practice impermissible when the customer's intent in purchasing is to obtain the prize.</li>
         </ul>
 
-        <h3>Discussion and Ruling</h3>
+        <h3 id="s24">Discussion and Ruling</h3>
         <ul>
           <li>Sheikh Salem's position: in the Shafi'i madhhab, <strong>consideration is given to the contract's wording (الألفاظ)</strong>, not the underlying intent (مقاصد). As long as no explicit or binding pre-contract condition is attached, the sale is valid.</li>
           <li>The Dar al-Ifta' fatwa (leaning toward other schools) held it impermissible if the buyer's <em>purpose</em> is the prize — a standard more aligned with Hanbali/Maliki methodology which looks to maqasid and practical outcomes.</li>
@@ -352,14 +252,14 @@
           <li>Key distinction: if the prize entry (القسيمة) is the object of the ji'ala — not the prize itself — then the obligation is to deliver the entry, not a specific prize. The prize is distributed by lot from among entries.</li>
         </ul>
 
-        <h3>Key Principles</h3>
+        <h3 id="s25">Key Principles</h3>
         <ul>
           <li>Shafi'i rule: <strong>pre-contract informal agreements (مواطأة قبل العقد)</strong> do not affect the validity of the contract — unless explicitly incorporated as a contractual condition in the offer and acceptance.</li>
           <li>Mixing madhhabs (تلفيق): impermissible when the combination produces a ruling no single scholar holds. One may follow a different madhhab entirely on a discrete question, but cannot splice together two conflicting views to produce a third position.</li>
           <li>Entering a transaction under a legal system that treats pre-contract conditions as binding (e.g., Hanafi-aligned civil law) while following the Shafi'i view internally: Sheikh Salem's view is that the sale contract itself is valid under the Shafi'i standard, but any extra-contractual payment the other party makes believing it is legally owed is not the Shafi'i party's right to keep — they were paid due to the other party's belief in a legal obligation, not voluntary generosity.</li>
         </ul>
 
-        <h3>Differences of Opinion</h3>
+        <h3 id="s26">Differences of Opinion</h3>
         <ul>
           <li><strong>Shafi'i madhhab:</strong> Contract valid if no explicit condition; buyer's intent irrelevant to contract validity; mawa'id (promises) not legally enforceable in court.</li>
           <li><strong>Other schools (Hanbali, Maliki):</strong> Substantive intent and outcomes (maalat) are considered; such purchases with prize-seeking intent may be impermissible as a form of gharar or quasi-gambling.</li>
@@ -368,14 +268,14 @@
 
         <hr />
 
-        <h2>9. Pre-Contract Conditions and the Riba Question (related digression)</h2>
+        <h2 id="s27">9. Pre-Contract Conditions and the Riba Question (related digression)</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s28">The Question</h3>
         <ul>
           <li>If two parties informally agree before the contract that a loan of 1,000 will be repaid as 1,200, then execute a clean loan contract with no mention of the excess — is this riba?</li>
         </ul>
 
-        <h3>Ruling</h3>
+        <h3 id="s29">Ruling</h3>
         <ul>
           <li>In the Shafi'i school: <strong>all pre-contract understandings (مواطأة قبل العقد) are non-operative</strong> — they do not affect the contract's validity.</li>
           <li>The clean loan is thus valid; the 200 excess cannot be enforced as a legal obligation.</li>
@@ -385,15 +285,15 @@
 
         <hr />
 
-        <h2>10. Sale of Insects and Animals with Newly Emerging Benefits</h2>
+        <h2 id="s30">10. Sale of Insects and Animals with Newly Emerging Benefits</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s31">The Question</h3>
         <ul>
           <li>Is it permissible to sell worms (ديدان) farmed as feed for chickens?</li>
           <li>Classical position: insects are generally impermissible to sell because they have no benefit (لا ينتفع بها).</li>
         </ul>
 
-        <h3>Ruling</h3>
+        <h3 id="s32">Ruling</h3>
         <ul>
           <li>Sheikh Salem's view (with acknowledged uncertainty): the prohibition was grounded in the <em>reason</em> (ta'lil — لعدم وجود المنفعة). If a genuine benefit now exists, the prohibition falls away.</li>
           <li>Evidence: jurists permitted selling <strong>silkworms (دود الحرير)</strong> for silk production, and <strong>leeches (العلق)</strong> for therapeutic bloodletting — both premised on usefulness.</li>
@@ -402,7 +302,7 @@
           <li>Distinction from ritual impurity (najasah): the prohibition on selling najis substances (e.g., contaminated oil, carrion) is <em>ta'abbudi</em> (ritual in nature), not conditioned on absence of benefit — so that category remains prohibited regardless.</li>
         </ul>
 
-        <h3>Differences of Opinion</h3>
+        <h3 id="s33">Differences of Opinion</h3>
         <ul>
           <li>Nizar noted a methodological parallel: al-Ramli tended to adhere strictly to the transmitted text (منقول); Ibn Hajar tended to apply the underlying ta'lil more flexibly. This session's discussion mirrors that methodological tension.</li>
           <li>Sheikh Salem affirmed: applying the ta'lil to new cases is a <em>takhrij mu'asir</em> (contemporary derivation) — valid in fatwa even if not a transmitted nass, as long as it does not contradict a definitive ruling.</li>
@@ -410,14 +310,14 @@
 
         <hr />
 
-        <h2>11. Purchasing Human Breast Milk for Bodybuilding</h2>
+        <h2 id="s34">11. Purchasing Human Breast Milk for Bodybuilding</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s35">The Question</h3>
         <ul>
           <li>Some bodybuilders claim breast milk from nursing women has muscle-building properties and wish to purchase it. Is this permissible?</li>
         </ul>
 
-        <h3>Ruling</h3>
+        <h3 id="s36">Ruling</h3>
         <ul>
           <li>Sheikh Salem: permissible in principle — the milk is <strong>pure (طاهر)</strong>, owned (مملوك), and there is genuine benefit (منفعة).</li>
           <li>No nursing relationship (رضاع) that triggers mahram status is established for an adult over two years of age.</li>
@@ -428,14 +328,14 @@
 
         <hr />
 
-        <h2>12. Music in Recordings — Pending Fatwa from Dar al-Mustafa</h2>
+        <h2 id="s37">12. Music in Recordings — Pending Fatwa from Dar al-Mustafa</h2>
 
-        <h3>The Question</h3>
+        <h3 id="s38">The Question</h3>
         <ul>
           <li>Is listening to music in recorded format (cassettes, digital) permissible, given that the original live act of playing may have already ended?</li>
         </ul>
 
-        <h3>Discussion</h3>
+        <h3 id="s39">Discussion</h3>
         <ul>
           <li>Some scholars argued: a recording is not a real-time sin; the prohibited act has already passed and what remains is merely a representation.</li>
           <li>Sheikh Salem's view: the <strong>form of the sin (صورة المعصية) remains present</strong> in the recording — analogous to a sinful image painted on a wall. Even if the original act has ended, approving and listening to the remaining form constitutes iqrar 'ala al-munkar (إقرار على المنكر — acquiescing to a wrong).</li>
@@ -443,12 +343,10 @@
           <li>Nizar noted that a recently published book compiling fatwas of Sheikh Salem's grandfather included a fatwa on "echo of sounds and music" (صدى الأصوات والموسيقى) ruling it impermissible, which aligns with Sheikh Salem's own position.</li>
         </ul>
 
-        <p>Allah knows best.</p></div>
+        <p>Allah knows best.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

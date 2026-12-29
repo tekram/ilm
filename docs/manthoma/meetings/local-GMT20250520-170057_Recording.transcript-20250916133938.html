@@ -4,220 +4,94 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Postpartum Bleeding Rules - May 20, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Postpartum Bleeding Rules - May 20, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Postpartum Bleeding Rules - May 20, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Postpartum bleeding (nifas) — definitions and main rule</a></li>
+          
+          <li class="sub"><a href="#s2">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s3">Differences of opinion (summary)</a></li>
+          
+          <li class="sub"><a href="#s4">Practical action items</a></li>
+          
+          <li><a href="#s5">Purity and animals entering water; fish; grain contamination</a></li>
+          
+          <li class="sub"><a href="#s6">Definitions</a></li>
+          
+          <li class="sub"><a href="#s7">Animals (non‑dog, non‑pig, non‑human) entering water</a></li>
+          
+          <li class="sub"><a href="#s8">Fish urine and aquatic contamination</a></li>
+          
+          <li class="sub"><a href="#s9">Grain heaps and minor contamination</a></li>
+          
+          <li class="sub"><a href="#s10">Practical action items</a></li>
+          
+          <li><a href="#s11">Istinjā’ (cleansing), prepuce (al‑qalf), retained fluids, and ghusl</a></li>
+          
+          <li class="sub"><a href="#s12">Key definitions and principles</a></li>
+          
+          <li class="sub"><a href="#s13">Main rulings</a></li>
+          
+          <li class="sub"><a href="#s14">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s15">Practical action items</a></li>
+          
+          <li><a href="#s16">Istihadha / chronic bleeding and urinary incontinence (practical worship rules)</a></li>
+          
+          <li class="sub"><a href="#s17">Definitions</a></li>
+          
+          <li class="sub"><a href="#s18">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s19">Practical action items</a></li>
+          
+          <li><a href="#s20">Zakat on receivables (debts owed to you) and business assets</a></li>
+          
+          <li class="sub"><a href="#s21">Definitions</a></li>
+          
+          <li class="sub"><a href="#s22">Main rulings</a></li>
+          
+          <li class="sub"><a href="#s23">Trade goods vs tools</a></li>
+          
+          <li class="sub"><a href="#s24">Practical action items</a></li>
+          
+          <li><a href="#s25">Closing phrase: &#34;أستودعكم الله&#34; (I entrust you to God)</a></li>
+          
+          <li><a href="#s26">Authorities, evidential note, and general guidance</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Postpartum Bleeding Rules - May 20, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-05-20</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Postpartum bleeding (nifas) — definitions and main rule</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Postpartum Bleeding Rules</h1>
+          <time datetime="2025-05-20T17:00:57">Tuesday, May 20, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Postpartum bleeding (nifas) — definitions and main rule</h2>
 <ul>
 <li>Definition: Nifas = blood discharged after childbirth; its legal effects determine suspension of prayer, fasting, and the obligation of ghusl.</li>
 <li>Starting point for counting: from the moment of delivery of the child, even if blood did not accompany the child.</li>
 <li>Main evidential hadith: Umm Salama — “The postpartum women used to sit for forty days” (reported by Abu Dawud, al‑Tirmidhi; graded hasan) — principal textual basis for the 40‑day measure.</li>
 </ul>
-<h3>Key rulings</h3>
+<h3 id="s2">Key rulings</h3>
 <ul>
 <li>No unanimous minimum: some early authorities held no fixed minimum (even a single emission or spot may be nifas); others reported minima (1 hour, 3, 4, 11, 25 days) in some transmissions.</li>
 <li>Customary maximums reported:</li>
@@ -226,13 +100,13 @@
 <li>Other maxima reported rarely (30, 50, 70 days).</li>
 <li>Ghusl after delivery: perform ghusl after childbirth; do not delay waiting for nifas to appear. The view requiring delay (e.g., one hour) is weak in this lesson.</li>
 </ul>
-<h3>Differences of opinion (summary)</h3>
+<h3 id="s3">Differences of opinion (summary)</h3>
 <ul>
 <li>Maximum duration: majority favor 40 days; some accept up to 60; rare reports of other lengths.</li>
 <li>Minimum and what counts as nifas: some say any post‑partum bleeding (even a drop or mingled spot) is nifas; some narrations specify minima (see above).</li>
 <li>Reconciliation: some read the 40‑day report as descriptive (common case) rather than absolute; others accept longer durations when clearly evidenced.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s4">Practical action items</h3>
 <ul>
 <li>Start counting nifas from delivery.</li>
 <li>Follow your madhhab/scholar on using 40 vs 60 days as a working maximum.</li>
@@ -241,30 +115,30 @@
 <li>If bleeding persists beyond the customary period, seek local scholarly guidance.</li>
 </ul>
 <hr>
-<h2>Purity and animals entering water; fish; grain contamination</h2>
-<h3>Definitions</h3>
+<h2 id="s5">Purity and animals entering water; fish; grain contamination</h2>
+<h3 id="s6">Definitions</h3>
 <ul>
 <li>Small/limited water vs flowing water: quantities where contact may affect ritual purity.</li>
 <li>Manfaḏ (outlet): the animal’s excretory opening where najāsa could be present.</li>
 <li>Musāmaḥa (excusal): juristic permissiveness that minor contact does not render the water impure.</li>
 </ul>
-<h3>Animals (non‑dog, non‑pig, non‑human) entering water</h3>
+<h3 id="s7">Animals (non‑dog, non‑pig, non‑human) entering water</h3>
 <ul>
 <li>Ruling presented (majority in lesson): when a tahir non‑human animal (e.g., mouse, bird, other beasts except dog/pig) enters small or flowing water, water is generally excused (remains usable) unless verified contamination is seen.</li>
 <li>Rejected rationale: the lesson rejects the claim that birds avoid contaminating water by “contracting”; permissiveness is juristic, not mechanical.</li>
 <li>Dissent (Qadi Husayn): if a larger beast with impurity on its outlet enters small water, the water is rendered impure (no excusal). He limits permissiveness to mice/birds.</li>
 </ul>
-<h3>Fish urine and aquatic contamination</h3>
+<h3 id="s8">Fish urine and aquatic contamination</h3>
 <ul>
 <li>Ruling: fish urine in water is regarded as pure/forgiven and does not render the water impure.</li>
 <li>Cautionary note: if fish contents visibly leak into food/oil, some jurists consider the food affected — inspect and act accordingly.</li>
 </ul>
-<h3>Grain heaps and minor contamination</h3>
+<h3 id="s9">Grain heaps and minor contamination</h3>
 <ul>
 <li>Ruling: when impurity falls on large grain heaps and removing it is unduly burdensome, leniency may apply (excusal) in certain classical formulations (e.g., dīsah contexts).</li>
 <li>Practical caution: if urine directly contaminates grain outside the specific hardship context, washing or discarding is required.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s10">Practical action items</h3>
 <ul>
 <li>If a mouse/bird/other non‑dog/pig animal falls into small household water without apparent contamination, you may rely on the permissive view and continue using it (especially for irrigation/garden use).</li>
 <li>If you can verify visible contamination (smell, color, particles), err on the side of purification or discard for use in purification.</li>
@@ -272,28 +146,28 @@
 <li>For grain: if contamination is minor and removal is impractical, consult a local scholar; otherwise wash/discard visibly contaminated portions.</li>
 </ul>
 <hr>
-<h2>Istinjā’ (cleansing), prepuce (al‑qalf), retained fluids, and ghusl</h2>
-<h3>Key definitions and principles</h3>
+<h2 id="s11">Istinjā’ (cleansing), prepuce (al‑qalf), retained fluids, and ghusl</h2>
+<h3 id="s12">Key definitions and principles</h3>
 <ul>
 <li>Istinjā’: cleansing with water after excretion to remove physical impurity (najasah).</li>
 <li>Qalf (prepuce): foreskin or similar covering where impurity can be retained under folds.</li>
 <li>Principle: inner parts/folds that correspond to the external organ must be washed in major purification (ghusl); stones (tayammum) alone are insufficient when impurity has reached inner folds.</li>
 </ul>
-<h3>Main rulings</h3>
+<h3 id="s13">Main rulings</h3>
 <ul>
 <li>When urine or semen is trapped under the prepuce, the inner surface must be washed during ghusl (major ritual bath).</li>
 <li>If semen was trapped and later released after ghusl was performed when it was still trapped, one does not need to repeat ghusl for that later release.</li>
 <li>A packing (al‑ḥashwah) used to stop blood becomes impure if it contains blood/urine and is a carrier of impurity.</li>
 <li>Cow urine on grain in the specific case of dīsah (cattle threshing/trampling) is excused by many scholars due to hardship; outside dīsah, washing is required.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s14">Differences of opinion</h3>
 <ul>
 <li>Validity of prayer while impurity remains under an uncut prepuce:</li>
 <li>Qāḍī Shurayḥ: prayer may be valid (lenient).</li>
 <li>al‑Qaffāl and the preferred view in the lesson: prayer is invalid until the impurity is removed and washed.</li>
 <li>Circumcision (khitan): classical positions vary—some make it recommended or obligatory; practices about who may perform it differ; consult local scholarly and medical advice.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s15">Practical action items</h3>
 <ul>
 <li>In janāba or after seminal/urinary emission, wash the glans and inner preputial fold thoroughly with water during ghusl.</li>
 <li>Do not rely on stones for cleansing when impurity has entered inner folds—water is required.</li>
@@ -302,13 +176,13 @@
 <li>For circumcision questions or ambiguous genital cases (khunthā), seek medical and qualified juristic guidance.</li>
 </ul>
 <hr>
-<h2>Istihadha / chronic bleeding and urinary incontinence (practical worship rules)</h2>
-<h3>Definitions</h3>
+<h2 id="s16">Istihadha / chronic bleeding and urinary incontinence (practical worship rules)</h2>
+<h3 id="s17">Definitions</h3>
 <ul>
 <li>Istihadha: irregular/pathological uterine bleeding outside the menstrual cycle.</li>
 <li>Sals / urinary incontinence: continuous or intermittent urine leakage.</li>
 </ul>
-<h3>Key rulings</h3>
+<h3 id="s18">Key rulings</h3>
 <ul>
 <li>If blood/urine issues after purification in chronic conditions, jurists disagree whether every discharge nullifies wudū’/ghusl.</li>
 <li>Two main approaches:</li>
@@ -318,7 +192,7 @@
 <ul>
 <li>For fasting: preservation of the fast can justify leniency in treatment of dressings or packing when changing/washing would invalidate the fast or cause harm.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s19">Practical action items</h3>
 <ul>
 <li>Ensure water reaches the skin in wudū’/ghusl even if covered (hair, grafts).</li>
 <li>With chronic bleeding/incontinence:</li>
@@ -328,26 +202,26 @@
 <li>When in doubt, follow local madhhab guidance or adopt the cautious practice for acts immediately affecting validity of worship.</li>
 </ul>
 <hr>
-<h2>Zakat on receivables (debts owed to you) and business assets</h2>
-<h3>Definitions</h3>
+<h2 id="s20">Zakat on receivables (debts owed to you) and business assets</h2>
+<h3 id="s21">Definitions</h3>
 <ul>
 <li>Receivables: debts owed by customers (accounts receivable).</li>
 <li>Hawl: completion of one lunar year in possession (relevant for zakat timing).</li>
 <li>Nisab: minimum threshold for zakat liability.</li>
 </ul>
-<h3>Main rulings</h3>
+<h3 id="s22">Main rulings</h3>
 <ul>
 <li>Zakat is due on wealth in possession at the hawl; collectible receivables may be included if reasonably certain/collectible.</li>
 <li>If debtors acknowledge the debt and it is collectible (not dilatory), include receivables in your zakatable assets at hawl.</li>
 <li>If receivables are doubtful/delayed/no evidence, you may exclude them from zakat until actually collected; pay zakat on what you later receive.</li>
 <li>Debts you owe: if you pay them before your hawl they reduce your zakatable wealth; unpaid debts at hawl are generally not deducted.</li>
 </ul>
-<h3>Trade goods vs tools</h3>
+<h3 id="s23">Trade goods vs tools</h3>
 <ul>
 <li>Inventory (raw materials, goods for sale, consumables used in trade) is zakatable.</li>
 <li>Fixed business tools and machinery used in production (e.g., welding machines) are generally excluded from zakat as tools of trade.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s24">Practical action items</h3>
 <ul>
 <li>At your zakat hawl date:</li>
 <li>Count cash, inventory, and collectible receivables (if evidence and collectible) toward nisab.</li>
@@ -358,7 +232,7 @@
 <li>When collecting previously deferred receivables, pay zakat on amounts received according to the applicable hawl rules.</li>
 </ul>
 <hr>
-<h2>Closing phrase: "أستودعكم الله" (I entrust you to God)</h2>
+<h2 id="s25">Closing phrase: "أستودعكم الله" (I entrust you to God)</h2>
 <ul>
 <li>Meaning: a supplication asking Allah to protect and safeguard those addressed.</li>
 <li>Legal status: permissible and commendable as general dua; no objection in fiqh.</li>
@@ -366,18 +240,16 @@
 <li>Evidence: general Qur’anic encouragement to supplicate (e.g., “Call upon Me; I will respond” — Qur’an 40:60).</li>
 </ul>
 <hr>
-<h2>Authorities, evidential note, and general guidance</h2>
+<h2 id="s26">Authorities, evidential note, and general guidance</h2>
 <ul>
 <li>Named jurists referenced: Malik, Abu Hanifa, Ahmad, al‑Awza‘i, al‑Hasan al‑Basri, Qadi Husayn, al‑Qaffāl, Ibn Rifa‘ah, Ibn Hajar, al‑Nawawi, and others — differences reflect transmitted reports and madhhabic positions.</li>
 <li>Many rulings above are juristic and based on classical transmission and ijtihad; some parts lacked direct Qur’an/hadith citation in the recording (except the hadith for nifas).</li>
 <li>Practical rule of thumb: follow the authoritative position of the madhhab or local qualified scholar you adhere to; when disputes affect obligatory acts (prayer/fast/ghusl), prefer the cautious ruling or seek local guidance.</li>
 </ul>
-<p>If you want, I can convert the practical action items into a short checklist for postpartum women, caregivers, or clinicians.</p></div>
+<p>If you want, I can convert the practical action items into a short checklist for postpartum women, caregivers, or clinicians.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

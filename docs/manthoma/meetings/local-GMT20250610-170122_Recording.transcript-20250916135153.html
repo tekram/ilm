@@ -4,421 +4,351 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Piety and Moral Guidance - June 10, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Piety and Moral Guidance - June 10, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Piety and Moral Guidance - June 10, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Overview</a></li>
+          
+          <li><a href="#s2">1. Imagining or visual transformation of gender — legal effect</a></li>
+          
+          <li class="sub"><a href="#s3">Definition / principle</a></li>
+          
+          <li class="sub"><a href="#s4">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s5">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s6">Practical actions</a></li>
+          
+          <li><a href="#s7">2. Menstruation (hayd) after suspected pregnancy / miscarriage — specific case</a></li>
+          
+          <li class="sub"><a href="#s8">Case summary</a></li>
+          
+          <li class="sub"><a href="#s9">Ruling given</a></li>
+          
+          <li class="sub"><a href="#s10">Practical actions</a></li>
+          
+          <li class="sub"><a href="#s11">Notes</a></li>
+          
+          <li><a href="#s12">3. Hayd, istihādah and habitual cycles (muʿtādah)</a></li>
+          
+          <li class="sub"><a href="#s13">Definitions</a></li>
+          
+          <li class="sub"><a href="#s14">Key principles &amp; rulings</a></li>
+          
+          <li class="sub"><a href="#s15">Juristic discussion / evidence</a></li>
+          
+          <li class="sub"><a href="#s16">Practical actions</a></li>
+          
+          <li><a href="#s17">4. Doubt during the prayer (purity or intention)</a></li>
+          
+          <li class="sub"><a href="#s18">Key ruling</a></li>
+          
+          <li class="sub"><a href="#s19">Evidence / authorities</a></li>
+          
+          <li class="sub"><a href="#s20">Practical actions</a></li>
+          
+          <li><a href="#s21">5. Exposure of another’s awrah during congregational prayer</a></li>
+          
+          <li class="sub"><a href="#s22">Scenarios &amp; key rulings</a></li>
+          
+          <li class="sub"><a href="#s23">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s24">Practical actions</a></li>
+          
+          <li><a href="#s25">6. Latecomer (masbūq) who joins imam in rukūʿ</a></li>
+          
+          <li class="sub"><a href="#s26">Key ruling</a></li>
+          
+          <li class="sub"><a href="#s27">Evidence / discussion</a></li>
+          
+          <li class="sub"><a href="#s28">Practical actions</a></li>
+          
+          <li><a href="#s29">7. Following imam’s prostration for a recited verse of prostration (sajdat al-tilāwah)</a></li>
+          
+          <li class="sub"><a href="#s30">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s31">Authorities</a></li>
+          
+          <li class="sub"><a href="#s32">Practical actions</a></li>
+          
+          <li><a href="#s33">8. Minute impurities and the ordinary‑sight standard</a></li>
+          
+          <li class="sub"><a href="#s34">Core principles</a></li>
+          
+          <li class="sub"><a href="#s35">Examples &amp; rulings</a></li>
+          
+          <li class="sub"><a href="#s36">Smell vs. sight</a></li>
+          
+          <li class="sub"><a href="#s37">Use of instruments</a></li>
+          
+          <li class="sub"><a href="#s38">Practical actions</a></li>
+          
+          <li><a href="#s39">9. Jumuʿah obligation relative to hearing/seeing the adhān</a></li>
+          
+          <li class="sub"><a href="#s40">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s41">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s42">Practical actions</a></li>
+          
+          <li><a href="#s43">10. Diyah (compensation) for diminished sight</a></li>
+          
+          <li class="sub"><a href="#s44">Ruling</a></li>
+          
+          <li class="sub"><a href="#s45">Practical action</a></li>
+          
+          <li><a href="#s46">11. Consistency in worship (example: witr)</a></li>
+          
+          <li class="sub"><a href="#s47">Principle and ruling</a></li>
+          
+          <li class="sub"><a href="#s48">Practical action</a></li>
+          
+          <li><a href="#s49">12. Greetings etiquette</a></li>
+          
+          <li class="sub"><a href="#s50">Evidence</a></li>
+          
+          <li class="sub"><a href="#s51">Rulings &amp; practice</a></li>
+          
+          <li class="sub"><a href="#s52">Practical action</a></li>
+          
+          <li><a href="#s53">Sources, Authorities &amp; Evidential Notes</a></li>
+          
+          <li><a href="#s54">Consolidated Practical Checklist</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Piety and Moral Guidance - June 10, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-06-10</span>
-          <span class="meta-chip">&#128336; 17:01</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Piety and Moral Guidance</h1>
+          <time datetime="2025-06-10T17:01:22">Tuesday, June 10, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p>Concise English summary of the lesson (Part 1). Topics covered: legal effect of imagined or actual gender change, a hayd/miscarriage case, rules on hayd/istihādah/habitual cycles, doubt during prayer, exposure of awrah in congregational prayer, joining the imam in rukūʿ, following sajdat al-tilāwah, rules on minute impurities (visibility standard), Jumuʿah obligation relative to hearing/seeing the adhān, use of instruments and smell as evidence of impurity, diyah for diminished sight, and practical etiquette for greetings. Classical authorities (Imam al-Ghazali and various jurists) are referenced; explicit Qurʾān/ḥadīth texts were rarely quoted in the excerpts (exceptions noted below).</p>
-<h2>1. Imagining or visual transformation of gender — legal effect</h2>
-<h3>Definition / principle</h3>
+<h2 id="s2">1. Imagining or visual transformation of gender — legal effect</h2>
+<h3 id="s3">Definition / principle</h3>
 <ul>
 <li>Legal rulings follow the person’s real/biological legal sex, not mere imagination, pictorial depiction, or non‑diagnostic appearance.</li>
 </ul>
-<h3>Key rulings</h3>
+<h3 id="s4">Key rulings</h3>
 <ul>
 <li>Imagining someone as the opposite sex does not change rulings on wudu, awrah, marriage, or other ritual matters.</li>
 <li>Surgical/medical changes do not automatically change the legal sex for ritual rulings in the presented opinion; cases of a biological male truly menstruating or becoming pregnant are treated skeptically unless fully proven.</li>
 <li>If a person’s appearance (natural or altered) provokes sexual desire (fitna), looking at them may become impermissible to prevent temptation — this is a precaution based on preventing fitna, not a change in legal sex.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s5">Differences of opinion</h3>
 <ul>
 <li>The excerpt does not elaborate formal divergent juristic positions; the instructor favors following biological/legal reality over imagination or appearance.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s6">Practical actions</h3>
 <ul>
 <li>Apply rulings according to the person’s real/legal sex.</li>
 <li>Avoid looking if the appearance provokes desire; instruct others likewise.</li>
 <li>Do not rely on imagination or pictures to determine nullification of wudu or similar rulings.</li>
 </ul>
-<h2>2. Menstruation (hayd) after suspected pregnancy / miscarriage — specific case</h2>
-<h3>Case summary</h3>
+<h2 id="s7">2. Menstruation (hayd) after suspected pregnancy / miscarriage — specific case</h2>
+<h3 id="s8">Case summary</h3>
 <ul>
 <li>Woman had ~1.5 months without bleeding (suspected pregnancy), then 13 days of painful bleeding (suspected miscarriage) with no expelled products seen. Bleeding stopped, then returned before 15 days of purity completed.</li>
 </ul>
-<h3>Ruling given</h3>
+<h3 id="s9">Ruling given</h3>
 <ul>
 <li>Absent confirmed proof of childbirth/delivery, treat that bleeding episode as hayd (menstrual bleeding).</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s10">Practical actions</h3>
 <ul>
 <li>The woman should refrain from prayer and fasting during the bleeding treated as hayd.</li>
 <li>If medical evidence (expelled fetal tissue, doctor confirmation) becomes available, revisit the ruling.</li>
 </ul>
-<h3>Notes</h3>
+<h3 id="s11">Notes</h3>
 <ul>
 <li>The ruling given is categorical in the excerpt; detailed Hanafi thresholds (mumayyiza distinctions, specific counting rules) should be applied if further details are provided.</li>
 </ul>
-<h2>3. Hayd, istihādah and habitual cycles (muʿtādah)</h2>
-<h3>Definitions</h3>
+<h2 id="s12">3. Hayd, istihādah and habitual cycles (muʿtādah)</h2>
+<h3 id="s13">Definitions</h3>
 <ul>
 <li>Hayd: menstrual bleeding that forbids prayer and fasting.</li>
 <li>Istihādah: non‑menstrual or prolonged bleeding treated as discharge that does not interrupt prayer/fast once classified.</li>
 <li>Muʿtādah (habitual): woman with a regular, known monthly pattern.</li>
 </ul>
-<h3>Key principles & rulings</h3>
+<h3 id="s14">Key principles & rulings</h3>
 <ul>
 <li>Presumption of habit: one follows the established pattern (habit) when in doubt; conjecture (shakk/ẓann) does not overturn established practice.</li>
 <li>If bleeding exceeds the woman’s usual hayd and continues, the excess is commonly treated as istihādah; she resumes her habitual counting of hayd/tahāra.</li>
 <li>Classical Hanafi benchmarks: hayd is generally limited to a maximum of 15 days; days beyond that are treated as istihādah for practical counting (application depends on specifics).</li>
 <li>If a woman is mumayyiza (able to distinguish menstrual blood from other discharge), different rules apply and require case-by-case application.</li>
 </ul>
-<h3>Juristic discussion / evidence</h3>
+<h3 id="s15">Juristic discussion / evidence</h3>
 <ul>
 <li>References to classical fiqh works and commentators (Ibn Yahyā, Ibn al‑Qāsim, al‑Mubṣūt, al‑Majmūʿ) about whether to “return to the last habit” during istihādah; instructor favors returning to the last established habit.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s16">Practical actions</h3>
 <ul>
 <li>Non‑mumayyiza habitual woman: follow usual hayd days (do not pray/fast) and usual tahūr days (pray/fast); treat continuous excess beyond habit as istihādah.</li>
 <li>Mumayyiza: consult specific rules or a qualified scholar.</li>
 <li>Keep medical evidence/documentation when pregnancy/miscarriage is suspected to determine correct classification.</li>
 </ul>
-<h2>4. Doubt during the prayer (purity or intention)</h2>
-<h3>Key ruling</h3>
+<h2 id="s17">4. Doubt during the prayer (purity or intention)</h2>
+<h3 id="s18">Key ruling</h3>
 <ul>
 <li>Brief, passing doubt that does not disturb certainty: continue the prayer.</li>
 <li>Prolonged doubt or sustained hesitation about purity (wudu) or intention: stop, re‑establish certainty (repeat wudu or prayer) to avoid invalid prayer.</li>
 </ul>
-<h3>Evidence / authorities</h3>
+<h3 id="s19">Evidence / authorities</h3>
 <ul>
 <li>Cited juristic statements that prolonged doubt in the condition of prayer invalidates it (e.g., al‑Bahjah citations).</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s20">Practical actions</h3>
 <ul>
 <li>If you briefly doubt but remain certain overall, continue.</li>
 <li>If you cannot regain certainty, stop, renew the condition (wudu/intention) and repeat the prayer.</li>
 </ul>
-<h2>5. Exposure of another’s awrah during congregational prayer</h2>
-<h3>Scenarios & key rulings</h3>
+<h2 id="s21">5. Exposure of another’s awrah during congregational prayer</h2>
+<h3 id="s22">Scenarios & key rulings</h3>
 <ul>
 <li>If a person’s awrah becomes exposed accidentally:</li>
 <li>If they cover immediately, prayer remains valid.</li>
 <li>If it remains uncovered, many jurists (and the instructor) consider the prayer invalid.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s23">Differences of opinion</h3>
 <ul>
 <li>Some jurists excuse uncovering caused by wind or other external rare causes (lenient), while others treat all non‑covered exposure as invalidating; variability exists among authorities (al‑Halabī, al‑Barmawī, Ibn al‑Qāsim, al‑Ziyādī, al‑Hafnī). The instructor favors a stricter approach limiting excusing causes (wind mainly).</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s24">Practical actions</h3>
 <ul>
 <li>If your awrah is exposed while praying, cover it immediately to preserve the prayer.</li>
 <li>If you see someone exposed, assist them to cover quickly.</li>
 <li>When uncertain of the cause, err on the side of covering and, if necessary, repeating the prayer according to the stricter outcome.</li>
 </ul>
-<h2>6. Latecomer (masbūq) who joins imam in rukūʿ</h2>
-<h3>Key ruling</h3>
+<h2 id="s25">6. Latecomer (masbūq) who joins imam in rukūʿ</h2>
+<h3 id="s26">Key ruling</h3>
 <ul>
 <li>A latecomer who arrives while the imam is in rukūʿ may be counted as having “caught” that rakʿah if he truly and confidently joins the imam and settles with him (yaqīn of joining).</li>
 <li>If he is uncertain whether he properly joined, the rakʿah is not counted for him.</li>
 </ul>
-<h3>Evidence / discussion</h3>
+<h3 id="s27">Evidence / discussion</h3>
 <ul>
 <li>Juristic debate exists about reliance on hearing al‑Fātiḥah vs. physical joining in rukūʿ; instructors reject misapplication of “no prayer without al‑Fātiḥah” to invalidate the masbūq’s joining in these cases.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s28">Practical actions</h3>
 <ul>
 <li>If you confidently join the imam in rukūʿ, count that rakʿah.</li>
 <li>If unsure, complete prayer cautiously (many recommend adding an extra rakʿah as a precaution).</li>
 </ul>
-<h2>7. Following imam’s prostration for a recited verse of prostration (sajdat al-tilāwah)</h2>
-<h3>Key rulings</h3>
+<h2 id="s29">7. Following imam’s prostration for a recited verse of prostration (sajdat al-tilāwah)</h2>
+<h3 id="s30">Key rulings</h3>
 <ul>
 <li>If you know for certain the imam did not recite a sajdah verse, do not follow his prostration (it would be a mistaken action).</li>
 <li>If uncertain whether the imam recited the sajdah verse, follow the imam (to preserve unity and because uncertainty favors following).</li>
 </ul>
-<h3>Authorities</h3>
+<h3 id="s31">Authorities</h3>
 <ul>
 <li>Shaykh ʿAbd al‑Raḥmān and other commentators cited the same practical distinction.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s32">Practical actions</h3>
 <ul>
 <li>Hear or be reasonably sure of the imam’s recitation; if you did not hear clearly, follow the imam when he prostrates.</li>
 </ul>
-<h2>8. Minute impurities and the ordinary‑sight standard</h2>
-<h3>Core principles</h3>
+<h2 id="s33">8. Minute impurities and the ordinary‑sight standard</h2>
+<h3 id="s34">Core principles</h3>
 <ul>
 <li>Legal assessments of impurity rely on what an average/moderate eye (al‑baṣar al‑muʿtadil) perceives.</li>
 <li>What is imperceptible to ordinary sight is generally disregarded to avoid undue hardship; presumption of purity (al‑aṣl ṭahāra) applies.</li>
 <li>Microscopic or technological detection beyond ordinary perception is not normally used to declare impurity, unless a reliable instrument makes the impurity perceptible in a practical sense.</li>
 </ul>
-<h3>Examples & rulings</h3>
+<h3 id="s35">Examples & rulings</h3>
 <ul>
 <li>Insects that carry minute, invisible impurity into oil/water: if no visible impurity results, the bulk remains usable.</li>
 <li>Many minute particles that are not visible: the excusal generally continues (texts interpreted as covering even if they increase).</li>
 <li>Bread baked in an oven fuelled by dung: the favored teaching here treats the loaf as permissible; if a visible contaminated crust adheres, wash that part (more cautious positions differ).</li>
 </ul>
-<h3>Smell vs. sight</h3>
+<h3 id="s36">Smell vs. sight</h3>
 <ul>
 <li>Smell alone, when no impurity is visible to ordinary sight, does not automatically render an item impure according to the instructor’s practical leaning; opinions differ.</li>
 </ul>
-<h3>Use of instruments</h3>
+<h3 id="s37">Use of instruments</h3>
 <ul>
 <li>If reliable instruments reveal impurity making it perceptible in a practical sense, the ruling may follow that perception; ordinarily one should not demand lab‑level detection to impose ritual burdens.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s38">Practical actions</h3>
 <ul>
 <li>Use the ordinary‑sight standard; do not declare items impure for hairline or microscopic traces.</li>
 <li>If you smell impurity but see nothing, cleaning for reassurance is recommended though the stricter legal consequence is not automatic.</li>
 <li>If a reliable device demonstrates impurity practically, act accordingly (clean/wash).</li>
 <li>For visibly contaminated food or bread crusts, wash the affected parts before use.</li>
 </ul>
-<h2>9. Jumuʿah obligation relative to hearing/seeing the adhān</h2>
-<h3>Key rulings</h3>
+<h2 id="s39">9. Jumuʿah obligation relative to hearing/seeing the adhān</h2>
+<h3 id="s40">Key rulings</h3>
 <ul>
 <li>Jumuʿah is not obligatory for those who do not receive/observe the call (adhān) with ordinary perception (hearing/seeing).</li>
 <li>An isolated individual who hears the adhān does not by their hearing make Jumuʿah incumbent on others who did not perceive it.</li>
 <li>Visual perception (seeing the congregation or caller with ordinary sight) can render Jumuʿah incumbent where hearing does not reach.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s41">Differences of opinion</h3>
 <ul>
 <li>Some jurists differ on whether self‑caused failure to hear/see excuses one; practical advice is to avoid deliberately obstructing perception.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s42">Practical actions</h3>
 <ul>
 <li>If you did not hear or see the adhān/congregation with ordinary senses, Jumuʿah is generally not incumbent.</li>
 <li>If you can see or hear the adhān with ordinary perception, consider Jumuʿah incumbent.</li>
 </ul>
-<h2>10. Diyah (compensation) for diminished sight</h2>
-<h3>Ruling</h3>
+<h2 id="s43">10. Diyah (compensation) for diminished sight</h2>
+<h3 id="s44">Ruling</h3>
 <ul>
 <li>Jurists treat diyah compensation similarly across degrees of reduced sight discussed; smaller reductions (relative to an exceptional seer) do not create distinct diyah categories in the presented material.</li>
 </ul>
-<h3>Practical action</h3>
+<h3 id="s45">Practical action</h3>
 <ul>
 <li>Follow relevant legal guidance in claims for diyah; differences in remaining acuity typically do not change the standard diyah applied.</li>
 </ul>
-<h2>11. Consistency in worship (example: witr)</h2>
-<h3>Principle and ruling</h3>
+<h2 id="s46">11. Consistency in worship (example: witr)</h2>
+<h3 id="s47">Principle and ruling</h3>
 <ul>
 <li>Prefer a sustainable, consistent baseline of worship (dā’im) over irregular extremes.</li>
 <li>For witr: maintain a regular minimum (e.g., commonly 3 rakʿahs); occasionally add extra, but avoid a pattern of sometimes omitting and sometimes overdoing.</li>
 </ul>
-<h3>Practical action</h3>
+<h3 id="s48">Practical action</h3>
 <ul>
 <li>Adopt a realistic daily minimum you can sustain; increase occasionally but keep the baseline.</li>
 </ul>
-<h2>12. Greetings etiquette</h2>
-<h3>Evidence</h3>
+<h2 id="s49">12. Greetings etiquette</h2>
+<h3 id="s50">Evidence</h3>
 <ul>
 <li>Qurʾān: respond to greeting (Q 4:86) — guidance supports returning salutations.</li>
 </ul>
-<h3>Rulings & practice</h3>
+<h3 id="s51">Rulings & practice</h3>
 <ul>
 <li>Respond to greetings; returning with at least equal wording is appropriate; better to respond with fuller formula (e.g., add mercy/blessings).</li>
 </ul>
-<h3>Practical action</h3>
+<h3 id="s52">Practical action</h3>
 <ul>
 <li>When greeted (e.g., "حياكم الله" or "بأمان الله"), reply suitably (e.g., "حياك الله", "وفي أمان الله", or "السلام عليكم ورحمة الله وبركاته").</li>
 </ul>
-<h2>Sources, Authorities & Evidential Notes</h2>
+<h2 id="s53">Sources, Authorities & Evidential Notes</h2>
 <ul>
 <li>Classical authorities and commentators referenced across sections: Imam al‑Ghazali (contextual praise), Abu Ḥanīfa, Ibn al‑Qāsim, Ibn Hajar, al‑Nawawī, and commentators on al‑Majmūʿ/al‑Mubṣūt among others.</li>
 <li>Explicit Qurʾān/ḥadīth citations seldom appear in the excerpt; the lesson relies primarily on juristic reasoning, established fiqh principles (presumption of purity, avoiding hardship), and classical commentary.</li>
 </ul>
-<h2>Consolidated Practical Checklist</h2>
+<h2 id="s54">Consolidated Practical Checklist</h2>
 <ul>
 <li>Gender/appearance: apply rulings by real/legal sex; avoid looking if appearance provokes fitna.</li>
 <li>Menstruation/miscarriage: treat bleeding as hayd absent proof of childbirth; consult medical proof if available.</li>
@@ -434,12 +364,10 @@
 <li>Worship consistency: choose a sustainable baseline (e.g., witr 3) and adhere to it.</li>
 <li>Greetings: respond; prefer fuller return of salam in line with Qurʾānic guidance (4:86).</li>
 </ul>
-<p>This summary synthesizes the lesson’s rulings and practical guidance; where detailed technical application is needed (e.g., precise Hanafi counting rules for hayd/istihādah or mummyyiza cases), consult the relevant school texts or a qualified scholar with the case specifics.</p></div>
+<p>This summary synthesizes the lesson’s rulings and practical guidance; where detailed technical application is needed (e.g., precise Hanafi counting rules for hayd/istihādah or mummyyiza cases), consult the relevant school texts or a qualified scholar with the case specifics.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

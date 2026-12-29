@@ -4,238 +4,116 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Friday Prayer Conditions - June 17, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Friday Prayer Conditions - June 17, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Friday Prayer Conditions - June 17, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Jumuʿah in a small village vs. nearby town</a></li>
+          
+          <li class="sub"><a href="#s2">Scenario</a></li>
+          
+          <li class="sub"><a href="#s3">Key ruling (Shafiʿi position presented)</a></li>
+          
+          <li class="sub"><a href="#s4">Definitions / conditions emphasized</a></li>
+          
+          <li class="sub"><a href="#s5">Differences of opinion / uncertainty</a></li>
+          
+          <li class="sub"><a href="#s6">Practical action items</a></li>
+          
+          <li><a href="#s7">Preaching/teaching in a town without official permission; fabricated stories; insulting others</a></li>
+          
+          <li class="sub"><a href="#s8">Main questions</a></li>
+          
+          <li class="sub"><a href="#s9">Core rulings</a></li>
+          
+          <li class="sub"><a href="#s10">Evidence / authorities</a></li>
+          
+          <li class="sub"><a href="#s11">Fictional speech vs. lying</a></li>
+          
+          <li class="sub"><a href="#s12">Insults (calling someone an animal)</a></li>
+          
+          <li class="sub"><a href="#s13">Practical action items</a></li>
+          
+          <li><a href="#s14">Who may preach (ahliyya) and mosque permissions</a></li>
+          
+          <li class="sub"><a href="#s15">Qualifications to preach</a></li>
+          
+          <li class="sub"><a href="#s16">Permission and place</a></li>
+          
+          <li class="sub"><a href="#s17">Obedience and preventing fitna</a></li>
+          
+          <li class="sub"><a href="#s18">Practical action items</a></li>
+          
+          <li><a href="#s19">Qunūt in Witr and related practice</a></li>
+          
+          <li class="sub"><a href="#s20">Positions reported</a></li>
+          
+          <li class="sub"><a href="#s21">Practical action items</a></li>
+          
+          <li><a href="#s22">Purity (najāsa) rulings: ash, food cooked in impure liquid, eggs</a></li>
+          
+          <li class="sub"><a href="#s23">General note</a></li>
+          
+          <li class="sub"><a href="#s24">1) Ash of impurity adhering to underside of bread or under roasted meat</a></li>
+          
+          <li class="sub"><a href="#s25">2) Food cooked in impure liquid (e.g., impure water, urine, etc.)</a></li>
+          
+          <li class="sub"><a href="#s26">3) Eggs cooked in impure liquid; ash/contact on shell</a></li>
+          
+          <li><a href="#s27">Local custom (ʿurf): Tarim example</a></li>
+          
+          <li><a href="#s28">Overarching evidential note &amp; consultation advice</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Friday Prayer Conditions - June 17, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-06-17</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Jumuʿah in a small village vs. nearby town</h2>
-<h3>Scenario</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Friday Prayer Conditions</h1>
+          <time datetime="2025-06-17T17:00:26">Tuesday, June 17, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Jumuʿah in a small village vs. nearby town</h2>
+<h3 id="s2">Scenario</h3>
 <ul>
 <li>Small village with fewer than 40 adult males; nearby town has ≥40.</li>
 <li>Question: May the village hold Jumuʿah (per the Shafiʿi position taught) or must villagers attend the town’s Jumuʿah?</li>
 </ul>
-<h3>Key ruling (Shafiʿi position presented)</h3>
+<h3 id="s3">Key ruling (Shafiʿi position presented)</h3>
 <ul>
 <li>A valid Jumuʿah is not established in a place where the resident adult male population is fewer than 40.</li>
 <li>Villagers thus may not lawfully hold their own Friday prayer under this ruling.</li>
 <li>If the call (adhān) for Jumuʿah from the nearby town is heard under normal conditions (calm voice, no strong wind, clear hearing), villagers are obliged to attend that Jumuʿah unless they have a valid excuse.</li>
 <li>If they do not hear the adhan and have no realistic means to attend, they are not obliged to go.</li>
 </ul>
-<h3>Definitions / conditions emphasized</h3>
+<h3 id="s4">Definitions / conditions emphasized</h3>
 <ul>
 <li>Numerical condition: 40 adult males is treated as the traditional threshold (presented as juristic/historical practice; no explicit Qurʾān/hadīth quoted in the lesson).</li>
 <li>Settlement (istiwṭān): those who form the congregation must be settled residents of the place, not merely temporary inhabitants (e.g., students who return home seasonally usually do not qualify as "settled").</li>
 <li>Location: Jumuʿah must be held within an inhabited/settled built-up area; uninhabited ruins, temporary camps, offshore platforms, or purely seasonal encampments are not valid locations in this view.</li>
 </ul>
-<h3>Differences of opinion / uncertainty</h3>
+<h3 id="s5">Differences of opinion / uncertainty</h3>
 <ul>
 <li>The lecturer applied the Shafiʿi (and described as mainstream) criteria. He noted that the Hanafī and Maliki schools may treat settlement or other technicalities differently but did not fully elaborate those variants.</li>
 <li>For borderline cases consult the specific madhhab or a local scholar.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s6">Practical action items</h3>
 <ul>
 <li>Do not organize independent Jumuʿah in a small village with <40 adult males if you follow the Shafiʿi ruling presented.</li>
 <li>Attend the nearest valid Jumuʿah if you hear its adhan and have no excuse.</li>
@@ -243,14 +121,14 @@
 <li>Do not hold Jumuʿah in uninhabited or only-seasonally populated sites according to this position; check local rulings before establishing one.</li>
 </ul>
 <hr>
-<h2>Preaching/teaching in a town without official permission; fabricated stories; insulting others</h2>
-<h3>Main questions</h3>
+<h2 id="s7">Preaching/teaching in a town without official permission; fabricated stories; insulting others</h2>
+<h3 id="s8">Main questions</h3>
 <ul>
 <li>May a visitor preach/teach or lead prayers in a town without the ruler’s permission?</li>
 <li>Are fabricated or fictional stories permissible in preaching?</li>
 <li>Is insulting someone by calling them an animal (e.g., “you donkey”) permitted?</li>
 </ul>
-<h3>Core rulings</h3>
+<h3 id="s9">Core rulings</h3>
 <ul>
 <li>A qualified, sincere visitor may preach or teach in small/private settings without the ruler’s permission provided the activity does not cause fitna and no fabricated (false) reports are used.</li>
 <li>An unqualified person (no adequate knowledge of fiqh, tafsīr, ḥadīth) must not preach even if the ruler permits.</li>
@@ -259,22 +137,22 @@
 <li>If local custom requires ruler’s permission for the main/central mosque, one must follow that custom. Otherwise, permission is not required for small informal teaching.</li>
 <li>If the ruler forbids preaching to prevent fitna, people should generally comply to avoid disorder; the ruler is blameworthy if he unjustly bars legitimate benefit.</li>
 </ul>
-<h3>Evidence / authorities</h3>
+<h3 id="s10">Evidence / authorities</h3>
 <ul>
 <li>Ruling relies on Ibn Hajar’s answer cited in the lesson: permission not required for qualified preachers in small settings; unqualified people must not preach even with permission.</li>
 <li>General juristic principle: obedience to legitimate authority in matters of public order, but unjust prevention is blameworthy on the ruler.</li>
 </ul>
-<h3>Fictional speech vs. lying</h3>
+<h3 id="s11">Fictional speech vs. lying</h3>
 <ul>
 <li>Telling fictional/parabolic stories is permissible if you clearly indicate they are fictional/hypothetical.</li>
 <li>Presenting fabricated stories as real (without disclosure) is impermissible (lying) and forbidden in preaching.</li>
 </ul>
-<h3>Insults (calling someone an animal)</h3>
+<h3 id="s12">Insults (calling someone an animal)</h3>
 <ul>
 <li>Insulting others with animal names is impermissible when false or abusive; it causes harm and is morally and legally blameworthy.</li>
 <li>Retaliatory insults remain sinful and generally should be avoided.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s13">Practical action items</h3>
 <ul>
 <li>Ensure your qualification before preaching (knowledge of fiqh, tafsīr, ḥadīth) or preach only from reliable sources.</li>
 <li>Avoid narrating unauthenticated or forged ḥadīth; use parables only when clearly presented as such.</li>
@@ -283,51 +161,51 @@
 <li>Report and seek correction from authorities if someone spreads fabricated religious reports.</li>
 </ul>
 <hr>
-<h2>Who may preach (ahliyya) and mosque permissions</h2>
-<h3>Qualifications to preach</h3>
+<h2 id="s14">Who may preach (ahliyya) and mosque permissions</h2>
+<h3 id="s15">Qualifications to preach</h3>
 <ul>
 <li>Two acceptable bases to preach publicly:</li>
 <li>The person has requisite scholarly competence (fiqh, tafsīr, ḥadīth).</li>
 <li>The person preaches from a trustworthy, established book.</li>
 <li>Without either, the person should not preach.</li>
 </ul>
-<h3>Permission and place</h3>
+<h3 id="s16">Permission and place</h3>
 <ul>
 <li>Small mosques/private settings: qualified preachers may generally teach without ruler permission.</li>
 <li>Major/central mosques: custom usually requires permission from the ruler or the person responsible (to prevent fitna); abide by that custom.</li>
 <li>Community members may lawfully prevent clearly unqualified persons from preaching.</li>
 </ul>
-<h3>Obedience and preventing fitna</h3>
+<h3 id="s17">Obedience and preventing fitna</h3>
 <ul>
 <li>If prohibition aims to prevent fitna, obedience is required even of qualified preachers; if prohibition is arbitrary, the ruler is blameworthy for unjust prevention, but public compliance is advised to avoid greater harm.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s18">Practical action items</h3>
 <ul>
 <li>Seek permission for public preaching in major mosques when custom dictates.</li>
 <li>Ensure competence or rely on reputable sources; discourage unqualified persons from the pulpit.</li>
 <li>When in doubt about a ruler’s motives, comply and consult scholars.</li>
 </ul>
 <hr>
-<h2>Qunūt in Witr and related practice</h2>
-<h3>Positions reported</h3>
+<h2 id="s19">Qunūt in Witr and related practice</h2>
+<h3 id="s20">Positions reported</h3>
 <ul>
 <li>Dominant Shafiʿi position in the lesson: qunūt is not generally prescribed in Witr except in specific cases — it is prescribed in certain situations (noted examples: qunūt in Fajr; qunūt in Witr during the latter half of Ramadan; qunūt during calamities/naazila).</li>
 <li>A secondary (weak) opinion recommends qunūt in Witr year‑round; this view is considered weak. Al‑Nawawī was mentioned in connection with inclination toward some broader practice.</li>
 <li>Local practices (e.g., Tarim) vary; some communities recite qunūt more frequently by local custom.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s21">Practical action items</h3>
 <ul>
 <li>Follow your madhhab and the local imam’s practice.</li>
 <li>If you follow the Shafiʿi mainstream described, do not perform qunūt in Witr except in the specified times (last half of Ramadan, calamity); treat year‑round qunūt as a weak opinion.</li>
 <li>Ask the local imam when unsure.</li>
 </ul>
 <hr>
-<h2>Purity (najāsa) rulings: ash, food cooked in impure liquid, eggs</h2>
-<h3>General note</h3>
+<h2 id="s22">Purity (najāsa) rulings: ash, food cooked in impure liquid, eggs</h2>
+<h3 id="s23">General note</h3>
 <ul>
 <li>Discussion relies on juristic reasoning, local practice, and empirical observations; no explicit Qurʾān or Prophet’s ḥadīth were quoted in the transcript excerpts.</li>
 </ul>
-<h3>1) Ash of impurity adhering to underside of bread or under roasted meat</h3>
+<h3 id="s24">1) Ash of impurity adhering to underside of bread or under roasted meat</h3>
 <ul>
 <li>Textual/initial position: such ash is impurity and would require purification.</li>
 <li>Authoritative commentary presented: ash of impurity in these cases is treated as pure (no mandatory washing) — this is the established practical ruling adopted in the lesson.</li>
@@ -336,7 +214,7 @@
 <ul>
 <li>Treat such ash as excused; no mandatory washing required by the established practical position in the lesson. If local scholars differ, follow local guidance.</li>
 </ul>
-<h3>2) Food cooked in impure liquid (e.g., impure water, urine, etc.)</h3>
+<h3 id="s25">2) Food cooked in impure liquid (e.g., impure water, urine, etc.)</h3>
 <ul>
 <li>Preferred ruling presented: washing the visible outer surface of the cooked food suffices to purify the whole; re-cooking in pure water or squeezing (ʿaṣr) is not required.</li>
 <li>Minority/weaker opinions:</li>
@@ -348,7 +226,7 @@
 <ul>
 <li>If food was cooked in impure liquid unknowingly, wash the outside thoroughly — this is generally sufficient in the presented school. Extra measures may be taken for reassurance but are not legally required by this view.</li>
 </ul>
-<h3>3) Eggs cooked in impure liquid; ash/contact on shell</h3>
+<h3 id="s26">3) Eggs cooked in impure liquid; ash/contact on shell</h3>
 <ul>
 <li>Majority/preferred position in the lesson: egg interior (white/yolk) remains pure; washing the shell suffices. No dislike (makrūh) in eating such eggs once shell cleaned.</li>
 <li>Maliki/minority position: more cautious — because shells have pores, impurity may penetrate and the egg should be treated like meat (potentially impure).</li>
@@ -362,7 +240,7 @@
 <li>If you follow Maliki rulings or prefer caution, avoid/effect stricter measures.</li>
 </ul>
 <hr>
-<h2>Local custom (ʿurf): Tarim example</h2>
+<h2 id="s27">Local custom (ʿurf): Tarim example</h2>
 <ul>
 <li>Tarim’s local practice is often treated as practical evidence in many matters; visiting scholars consult Tarim’s practices (e.g., funeral rites, qunūt practice).</li>
 <li>Local customs may determine mosque permissions, prayer variations, and accepted ritual practice — follow established local ʿurf when applicable.</li>
@@ -372,7 +250,7 @@
 <li>Take local custom into account and consult local scholars when cases are borderline.</li>
 </ul>
 <hr>
-<h2>Overarching evidential note & consultation advice</h2>
+<h2 id="s28">Overarching evidential note & consultation advice</h2>
 <ul>
 <li>The lessons cited juristic authorities (Ibn Hajar, al‑Nawawī) and local customary practice (e.g., Tarim) but did not recite explicit Qurʾān verses or specific prophetic ḥadīth in the provided excerpts.</li>
 <li>For borderline or community-level cases (Jumuʿah thresholds, mosque permissions, public food served, disputed impurity), consult a qualified local scholar who can apply the relevant evidences and the applicable madhhab position.</li>
@@ -385,12 +263,10 @@
 <li>Fictional stories: Label them fiction; do not present them as real.</li>
 <li>Insults: Avoid animal-name insults and abusive speech.</li>
 <li>Food/impurity: Wash visible surfaces; eggs interior presumed pure unless visibly contaminated; follow local madhhab for stricter positions.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

@@ -4,481 +4,325 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Manthoma – Sessions</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current { color: #d0ccf0; font-size: 14px; font-weight: 500; }
-
-      /* ── Hero ── */
-      .hero {
-        background: #0a1530;
-        color: #ffffff;
-        padding: 36px 32px 48px;
-      }
-      .hero-inner {
-        max-width: 860px;
-        margin: 0 auto;
-      }
-      .hero h1 {
-        font-size: clamp(24px, 4vw, 36px);
-        font-weight: 600;
-        line-height: 1.15;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 10px;
-      }
-      .hero p {
-        font-size: 15px;
-        color: #a4a0c8;
-        line-height: 1.5;
-      }
-
-      /* ── Container ── */
-      .container {
-        max-width: 860px;
-        margin: 0 auto;
-        padding: 40px 32px 72px;
-      }
-
-      /* ── Sessions ── */
-      .sessions-label {
-        font-size: 11px;
-        font-weight: 600;
-        letter-spacing: 1.2px;
-        text-transform: uppercase;
-        color: #787671;
-        margin-bottom: 20px;
-      }
-
-      .session-list {
-        list-style: none;
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-      }
-
-      .session-item {
-        background: #ffffff;
-        border: 1px solid #e5e3df;
-        border-radius: 10px;
-        transition: box-shadow 0.12s ease, border-color 0.12s ease;
-      }
-      .session-item:hover {
-        box-shadow: rgba(15, 15, 15, 0.06) 0px 3px 10px;
-        border-color: #c8c4be;
-      }
-
-      .session-link {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        padding: 16px 20px;
-        text-decoration: none;
-        color: inherit;
-      }
-
-      .session-title {
-        font-size: 15px;
-        font-weight: 500;
-        color: #1a1a1a;
-        flex: 1;
-        min-width: 0;
-      }
-
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        flex-shrink: 0;
-      }
-      .session-date {
-        font-size: 13px;
-        color: #787671;
-        white-space: nowrap;
-        font-variant-numeric: tabular-nums;
-      }
-      .session-arrow {
-        font-size: 14px;
-        color: #c8c4be;
-        transition: transform 0.12s ease, color 0.12s ease;
-      }
-      .session-item:hover .session-arrow {
-        transform: translateX(3px);
-        color: #5645d4;
-      }
-
-      .empty-state {
-        padding: 48px 0;
-        text-align: center;
-        color: #a4a097;
-        font-size: 15px;
-      }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .hero, .site-header { padding-left: 20px; padding-right: 20px; }
-        .container { padding-left: 20px; padding-right: 20px; }
-        .session-link { padding: 14px 16px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../assets/site.css" rel="stylesheet" />
+    <script src="../assets/site.js" defer></script>
+    <title>Manthoma – Lessons</title>
   </head>
-  <body>
-
-    <header class="site-header">
-      <a href="../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <span class="current">Manthoma</span>
+  <body class="c-manthoma">
+    <header class="band">
+      <div class="wrap">
+        <nav aria-label="Breadcrumb"><a href="../index.html">All classes</a></nav>
+        <div class="band-title">
+          <div>
+            <h1>Manthoma</h1>
+            <p>Manthoma lessons</p>
+          </div>
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+        </div>
+      </div>
     </header>
 
-    <div class="hero">
-      <div class="hero-inner">
-        <h1>Manthoma</h1>
-        <p>Manthoma lessons</p>
+    <main class="wrap">
+      
+      <div class="find" hidden>
+        <label for="find">Find a lesson</label>
+        <input id="find" type="search" placeholder="Topic, book or month" autocomplete="off" />
+        <output for="find">29 lessons</output>
       </div>
-    </div>
-
-    <div class="container">
-      <p class="sessions-label">
-        29 sessions
-      </p>
-
-      <ul class="session-list">
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250923-170030_Recording.transcript-20251014112024.html" class="session-link">
-            <span class="session-title">Cheese and Carrion Rulings - September 23, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-09-23</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250916-165939_Recording.transcript-20250916135221.html" class="session-link">
-            <span class="session-title">Footwear and Ritual Purity - September 16, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-09-16</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250909-170040_Recording.transcript-20250916135224.html" class="session-link">
-            <span class="session-title">Sale of Inherited Shares - September 09, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-09-09</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250902-170026_Recording.transcript-20250916135229.html" class="session-link">
-            <span class="session-title">Land Sale and Water Rights - September 02, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-09-02</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250826-165939_Recording.transcript-20250916135233.html" class="session-link">
-            <span class="session-title">Bequests and Timing Rules - August 26, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-08-26</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250812-170225_Recording.transcript-20250917070742.html" class="session-link">
-            <span class="session-title">Agency and Payment Rights - August 12, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-08-12</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250729-170044_Recording.transcript-20250917070746.html" class="session-link">
-            <span class="session-title">Hajj Hiring and Wages - July 29, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-29</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250722-170020_Recording.transcript-20250917070750.html" class="session-link">
-            <span class="session-title">Eid Moon Sighting Rules - July 22, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-22</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250715-170032_Recording.transcript-20250917070753.html" class="session-link">
-            <span class="session-title">Crescent Sighting Rules - July 15, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-15</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250708-170125_Recording.transcript-20250917070756.html" class="session-link">
-            <span class="session-title">Zakat Cash vs Goods - July 08, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-08</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250701-170035_Recording.transcript-20250916135202.html" class="session-link">
-            <span class="session-title">Zakat al-Fitr Transfer Rules - July 01, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-01</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250624-170025_Recording.transcript-20250916135159.html" class="session-link">
-            <span class="session-title">Friday Prayer for Travelers - June 24, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-06-24</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250617-170026_Recording.transcript-20250916135156.html" class="session-link">
-            <span class="session-title">Friday Prayer Conditions - June 17, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-06-17</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250610-170122_Recording.transcript-20250916135153.html" class="session-link">
-            <span class="session-title">Piety and Moral Guidance - June 10, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-06-10</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250602-153145_Recording.transcript-20250916135150.html" class="session-link">
-            <span class="session-title">Fiqh Fatwa Session - June 02, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-06-02</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250527-170218_Recording.transcript-20250916135146.html" class="session-link">
-            <span class="session-title">Iddah Rules for Twins - May 27, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-05-27</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250520-170057_Recording.transcript-20250916133938.html" class="session-link">
-            <span class="session-title">Postpartum Bleeding Rules - May 20, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-05-20</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250513-170024_Recording.transcript-20250916133934.html" class="session-link">
-            <span class="session-title">Postpartum Bleeding Rules - May 13, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-05-13</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250506-170048_Recording.transcript-20250916133930.html" class="session-link">
-            <span class="session-title">Menstruation and Purity Rules - May 06, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-05-06</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250429-170024_Recording.transcript-20250916133926.html" class="session-link">
-            <span class="session-title">Uncertain Menstruation Rules - April 29, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-04-29</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250422-170052_Recording.transcript-20250916133923.html" class="session-link">
-            <span class="session-title">Make-up Fasting Patterns - April 22, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-04-22</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250415-170109_Recording.transcript-20250916133919.html" class="session-link">
-            <span class="session-title">Impurity of Dead Bones - April 15, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-04-15</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250408-165758_Recording.transcript-20250916133916.html" class="session-link">
-            <span class="session-title">Makeup Fasts for Menstruation - April 08, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-04-08</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250114-170118_Recording.transcript-20250916133911.html" class="session-link">
-            <span class="session-title">Fasting During Menstrual Doubt - January 14, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-01-14</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250107-170039_Recording.transcript-20250916133906.html" class="session-link">
-            <span class="session-title">Prayer During Menstruation - January 07, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-01-07</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20241231-170120_Recording.transcript-20250916133902.html" class="session-link">
-            <span class="session-title">Menstrual Cycle Determination - December 31, 2024</span>
-            <span class="session-meta">
-              <span class="session-date">2024-12-31</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20241224-165753_Recording.transcript-20250916132416.html" class="session-link">
-            <span class="session-title">Menstruation Rulings - December 24, 2024</span>
-            <span class="session-meta">
-              <span class="session-date">2024-12-24</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20241217-165921_Recording.transcript-20250916124130.html" class="session-link">
-            <span class="session-title">Community Safety and Local Governance - December 17, 2024</span>
-            <span class="session-meta">
-              <span class="session-date">2024-12-17</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20241210-170021_Recording.transcript-20250916125829.html" class="session-link">
-            <span class="session-title">Menstrual Laws in Islamic Fiqh - December 10, 2024</span>
-            <span class="session-meta">
-              <span class="session-date">2024-12-10</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-      </ul>
-    </div>
-
-    <footer>
-      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← All Study Circles</a>
-    </footer>
-
+      
+      <section class="month">
+        <h2>September 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250923-170030_Recording.transcript-20251014112024.html">
+              <time datetime="2025-09-23">Tue 23 Sep</time>
+              <span class="lesson-title">Cheese and Carrion Rulings</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250916-165939_Recording.transcript-20250916135221.html">
+              <time datetime="2025-09-16">Tue 16 Sep</time>
+              <span class="lesson-title">Footwear and Ritual Purity</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250909-170040_Recording.transcript-20250916135224.html">
+              <time datetime="2025-09-09">Tue 9 Sep</time>
+              <span class="lesson-title">Sale of Inherited Shares</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250902-170026_Recording.transcript-20250916135229.html">
+              <time datetime="2025-09-02">Tue 2 Sep</time>
+              <span class="lesson-title">Land Sale and Water Rights</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>August 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250826-165939_Recording.transcript-20250916135233.html">
+              <time datetime="2025-08-26">Tue 26 Aug</time>
+              <span class="lesson-title">Bequests and Timing Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250812-170225_Recording.transcript-20250917070742.html">
+              <time datetime="2025-08-12">Tue 12 Aug</time>
+              <span class="lesson-title">Agency and Payment Rights</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>July 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250729-170044_Recording.transcript-20250917070746.html">
+              <time datetime="2025-07-29">Tue 29 Jul</time>
+              <span class="lesson-title">Hajj Hiring and Wages</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250722-170020_Recording.transcript-20250917070750.html">
+              <time datetime="2025-07-22">Tue 22 Jul</time>
+              <span class="lesson-title">Eid Moon Sighting Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250715-170032_Recording.transcript-20250917070753.html">
+              <time datetime="2025-07-15">Tue 15 Jul</time>
+              <span class="lesson-title">Crescent Sighting Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250708-170125_Recording.transcript-20250917070756.html">
+              <time datetime="2025-07-08">Tue 8 Jul</time>
+              <span class="lesson-title">Zakat Cash vs Goods</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250701-170035_Recording.transcript-20250916135202.html">
+              <time datetime="2025-07-01">Tue 1 Jul</time>
+              <span class="lesson-title">Zakat al-Fitr Transfer Rules</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>June 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250624-170025_Recording.transcript-20250916135159.html">
+              <time datetime="2025-06-24">Tue 24 Jun</time>
+              <span class="lesson-title">Friday Prayer for Travelers</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250617-170026_Recording.transcript-20250916135156.html">
+              <time datetime="2025-06-17">Tue 17 Jun</time>
+              <span class="lesson-title">Friday Prayer Conditions</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250610-170122_Recording.transcript-20250916135153.html">
+              <time datetime="2025-06-10">Tue 10 Jun</time>
+              <span class="lesson-title">Piety and Moral Guidance</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250602-153145_Recording.transcript-20250916135150.html">
+              <time datetime="2025-06-02">Mon 2 Jun</time>
+              <span class="lesson-title">Fiqh Fatwa Session</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>May 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250527-170218_Recording.transcript-20250916135146.html">
+              <time datetime="2025-05-27">Tue 27 May</time>
+              <span class="lesson-title">Iddah Rules for Twins</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250520-170057_Recording.transcript-20250916133938.html">
+              <time datetime="2025-05-20">Tue 20 May</time>
+              <span class="lesson-title">Postpartum Bleeding Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250513-170024_Recording.transcript-20250916133934.html">
+              <time datetime="2025-05-13">Tue 13 May</time>
+              <span class="lesson-title">Postpartum Bleeding Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250506-170048_Recording.transcript-20250916133930.html">
+              <time datetime="2025-05-06">Tue 6 May</time>
+              <span class="lesson-title">Menstruation and Purity Rules</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>April 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250429-170024_Recording.transcript-20250916133926.html">
+              <time datetime="2025-04-29">Tue 29 Apr</time>
+              <span class="lesson-title">Uncertain Menstruation Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250422-170052_Recording.transcript-20250916133923.html">
+              <time datetime="2025-04-22">Tue 22 Apr</time>
+              <span class="lesson-title">Make-up Fasting Patterns</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250415-170109_Recording.transcript-20250916133919.html">
+              <time datetime="2025-04-15">Tue 15 Apr</time>
+              <span class="lesson-title">Impurity of Dead Bones</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250408-165758_Recording.transcript-20250916133916.html">
+              <time datetime="2025-04-08">Tue 8 Apr</time>
+              <span class="lesson-title">Makeup Fasts for Menstruation</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>January 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250114-170118_Recording.transcript-20250916133911.html">
+              <time datetime="2025-01-14">Tue 14 Jan</time>
+              <span class="lesson-title">Fasting During Menstrual Doubt</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250107-170039_Recording.transcript-20250916133906.html">
+              <time datetime="2025-01-07">Tue 7 Jan</time>
+              <span class="lesson-title">Prayer During Menstruation</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>December 2024</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20241231-170120_Recording.transcript-20250916133902.html">
+              <time datetime="2024-12-31">Tue 31 Dec</time>
+              <span class="lesson-title">Menstrual Cycle Determination</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20241224-165753_Recording.transcript-20250916132416.html">
+              <time datetime="2024-12-24">Tue 24 Dec</time>
+              <span class="lesson-title">Menstruation Rulings</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20241217-165921_Recording.transcript-20250916124130.html">
+              <time datetime="2024-12-17">Tue 17 Dec</time>
+              <span class="lesson-title">Community Safety and Local Governance</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20241210-170021_Recording.transcript-20250916125829.html">
+              <time datetime="2024-12-10">Tue 10 Dec</time>
+              <span class="lesson-title">Menstrual Laws in Islamic Fiqh</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <p class="none" hidden>No lesson matches that. Try a shorter word, or clear the box to see every lesson.</p>
+      
+    </main>
   </body>
 </html>

@@ -4,214 +4,84 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Footwear and Ritual Purity - September 16, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Footwear and Ritual Purity - September 16, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Footwear and Ritual Purity - September 16, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Definitions &amp; technical terms</a></li>
+          
+          <li><a href="#s2">Topic 1 — Use of pig hair in shoemaking and related tools</a></li>
+          
+          <li class="sub"><a href="#s3">Question</a></li>
+          
+          <li class="sub"><a href="#s4">Key rulings (three main positions)</a></li>
+          
+          <li class="sub"><a href="#s5">Evidences and reasoning cited in the lesson</a></li>
+          
+          <li class="sub"><a href="#s6">Differences of opinion (concise)</a></li>
+          
+          <li class="sub"><a href="#s7">Practical action items</a></li>
+          
+          <li><a href="#s8">Topic 2 — Excusal (ʿAfw) for small amounts of impurity</a></li>
+          
+          <li class="sub"><a href="#s9">Main question</a></li>
+          
+          <li class="sub"><a href="#s10">Two principal positions</a></li>
+          
+          <li class="sub"><a href="#s11">Measures and practical criteria</a></li>
+          
+          <li class="sub"><a href="#s12">Evidences cited in the lesson</a></li>
+          
+          <li class="sub"><a href="#s13">Rulings on animal excrement (rooth)</a></li>
+          
+          <li class="sub"><a href="#s14">Practical action items</a></li>
+          
+          <li><a href="#s15">Topic 3 — Additional Hanafi purity points from the lesson (summary)</a></li>
+          
+          <li class="sub"><a href="#s16">Internalized impurity (eaten impurities)</a></li>
+          
+          <li class="sub"><a href="#s17">Eggs of animals whose meat is not eaten</a></li>
+          
+          <li class="sub"><a href="#s18">Istinjāʼ methods and dog-skin</a></li>
+          
+          <li class="sub"><a href="#s19">Presumption of purity &amp; reputation (shuhrah)</a></li>
+          
+          <li class="sub"><a href="#s20">Practical action items</a></li>
+          
+          <li><a href="#s21">Consolidated practical checklist (daily practice)</a></li>
+          
+          <li><a href="#s22">Evidences and sources (as cited in the lesson)</a></li>
+          
+          <li><a href="#s23">Differences of opinion — concise recap</a></li>
+          
+          <li><a href="#s24">Administrative / follow-up items (from meeting closing)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Footwear and Ritual Purity - September 16, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-09-16</span>
-          <span class="meta-chip">&#128336; 16:59</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Definitions & technical terms</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Footwear and Ritual Purity</h1>
+          <time datetime="2025-09-16T16:59:39">Tuesday, September 16, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Definitions & technical terms</h2>
 <ul>
 <li>Kharz / khaf makhruz (الخَرز / الخف المخروز): stitching or pegging of a shoe (the sewn shoe).</li>
 <li>Askāf / askāfī (الأسكاف / الأسكافية): shoemaker.</li>
@@ -223,10 +93,10 @@
 <li>Istihālah: transformation that may alter legal status of a substance.</li>
 <li>Al‑asl fil‑ashyāʼ al‑ṭahārah: legal presumption that things are pure unless impurity is proven.</li>
 </ul>
-<h2>Topic 1 — Use of pig hair in shoemaking and related tools</h2>
-<h3>Question</h3>
+<h2 id="s2">Topic 1 — Use of pig hair in shoemaking and related tools</h2>
+<h3 id="s3">Question</h3>
 <p>Is it permissible for a shoemaker to stitch shoes with pig hair, or to use combs/tools made of pig hair, given the pig is ritually impure?</p>
-<h3>Key rulings (three main positions)</h3>
+<h3 id="s4">Key rulings (three main positions)</h3>
 <ul>
 <li>Lenient/professional exception:</li>
 <li>Some reports (attributed in parts to Abu Hanifa or transmitted within Hanafi circles) permit the craftsman (askāf) to use pig hair out of necessity for sewing shoes. This is a narrow professional/necessity allowance.</li>
@@ -235,20 +105,20 @@
 <li>Restricted leniency / compromise:</li>
 <li>Permit only in necessity or for the craftsman; otherwise require pure alternatives (līf, linen, cotton). This is a common practical compromise in Hanafi post-classical discussions.</li>
 </ul>
-<h3>Evidences and reasoning cited in the lesson</h3>
+<h3 id="s5">Evidences and reasoning cited in the lesson</h3>
 <ul>
 <li>Pig hair classified as impurity; purification would be difficult — analogy made to the hadithic rule of washing seven times (one with earth) for certain severe impurities (lesson cites the hadith about washing a vessel licked by a dog).</li>
 <li>Transmission and practical manuals: some Shāfiʿī and Hanafi commentators adopt practical allowances in daily craft, but treat certainty of impurity as decisive—wet contact transmits najāsah.</li>
 <li>Presumption of purity (asl) used where only doubt exists: mere suspicion does not automatically render the product impure.</li>
 </ul>
-<h3>Differences of opinion (concise)</h3>
+<h3 id="s6">Differences of opinion (concise)</h3>
 <ul>
 <li>Abu Hanifa: reports vary — some allow the craftsman in need, others record prohibition.</li>
 <li>Hanafi commentators: mixed—some allow limited professional use; others insist on prohibition when impurity is proven.</li>
 <li>Imam Aḥmad (Ibn Hanbal): reported to forbid sewing with pig hair; recommends līf as substitute.</li>
 <li>Shāfiʿī commentators: practically more lenient in some manuals, but they require proof for impurity and rely on presumption of purity in doubtful cases.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s7">Practical action items</h3>
 <ul>
 <li>Prefer pure materials (līf, linen, cotton) for stitching shoes, combs, and any tool that will touch clothing or items used in worship.</li>
 <li>If pig hair is used:</li>
@@ -257,30 +127,30 @@
 <li>When dealing with a known pig-hair comb applied to textiles: wash the affected textile if wet contact occurred; if only doubtful, prefer replacement or professional consultation.</li>
 <li>Consult a qualified scholar of your madhhab for local rulings and, where feasible, replace suspect materials with unambiguous substitutes.</li>
 </ul>
-<h2>Topic 2 — Excusal (ʿAfw) for small amounts of impurity</h2>
-<h3>Main question</h3>
+<h2 id="s8">Topic 2 — Excusal (ʿAfw) for small amounts of impurity</h2>
+<h3 id="s9">Main question</h3>
 <p>Are very small quantities of najāsah excused so purification is not required before prayer?</p>
-<h3>Two principal positions</h3>
+<h3 id="s10">Two principal positions</h3>
 <ul>
 <li>Broad excusal (reported to Abu Hanifa): any impurity below a dirham‑al‑baghli measure (classical small coin-size) is excused.</li>
 <li>Restricted excusal (majority practical position): limit excusal mainly to small amounts of blood; for urine and feces (and major impurities) there is no general excusal — even small traces must be removed.</li>
 </ul>
-<h3>Measures and practical criteria</h3>
+<h3 id="s11">Measures and practical criteria</h3>
 <ul>
 <li>Classical measures cited in transmissions: palm-size, dirham-size, a span (shibr), and in some extreme reports a cubit — the palm/dirham measures are most commonly adopted practically.</li>
 <li>Where quantitative measurement is uncertain, rely on local custom (ʿurf) and err on the side of purification.</li>
 </ul>
-<h3>Evidences cited in the lesson</h3>
+<h3 id="s12">Evidences cited in the lesson</h3>
 <ul>
 <li>Hadith referenced (as cited in the lesson): report in the Ṣaḥīḥayn about two graves and punishment, with one cause linked to failure to purify from urine — used to argue against broad leniency for urine.</li>
 <li>Hadithic practice of washing seven times (one with earth) cited as proof of severity for some impurities (analogy to dog-licked vessel hadith).</li>
 </ul>
-<h3>Rulings on animal excrement (rooth)</h3>
+<h3 id="s13">Rulings on animal excrement (rooth)</h3>
 <ul>
 <li>Dung of animals whose meat is eaten: some Hanafi reports allow leniency for very small amounts; mainstream practical rulings are cautious.</li>
 <li>Dung of animals whose meat is not eaten (predators, etc.): generally treated as impure with no broad excusal.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s14">Practical action items</h3>
 <ul>
 <li>Do not adopt broad leniency for urine and feces; clean any trace you can before prayer.</li>
 <li>For blood: small amounts below the local dirham/palm measure may be excused in common Hanafi practice; larger amounts require washing.</li>
@@ -288,34 +158,34 @@
 <li>When in doubt about size or removal, prefer purification (clean the spot, change/clean garments or khuffs).</li>
 <li>Follow your school/region’s practiced position; consult a scholar for difficult cases.</li>
 </ul>
-<h2>Topic 3 — Additional Hanafi purity points from the lesson (summary)</h2>
-<h3>Internalized impurity (eaten impurities)</h3>
+<h2 id="s15">Topic 3 — Additional Hanafi purity points from the lesson (summary)</h2>
+<h3 id="s16">Internalized impurity (eaten impurities)</h3>
 <ul>
 <li>If an impurity is eaten and undergoes transformation (istihālah) in the stomach, many Hanafi texts treat the resulting substance like ordinary food; rulings are more lenient for the person.</li>
 <li>For clear major impurities (najāsa mughallaẓa, e.g., pork), stricter rules apply: rinse mouth; for utensils follow classical prescriptions (seven washings, one with earth) as cited in the lesson.</li>
 <li>If impurity was consumed deliberately, classical advice includes expelling it if possible; if by compulsion/forgetfulness the ruling is mitigated.</li>
 </ul>
-<h3>Eggs of animals whose meat is not eaten</h3>
+<h3 id="s17">Eggs of animals whose meat is not eaten</h3>
 <ul>
 <li>Eggs are generally tahir (pure) and permitted even if the parent animal’s flesh is not eaten (e.g., some birds, reptiles), unless there is real fear of harm (poison). Eggs may be sold and eaten by default.</li>
 </ul>
-<h3>Istinjāʼ methods and dog-skin</h3>
+<h3 id="s18">Istinjāʼ methods and dog-skin</h3>
 <ul>
 <li>Valid methods: stones (ḥijārah) and water are accepted for istinjāʼ.</li>
 <li>Dog-skin as a cleaning method was transmitted in a minority report but is rejected in practice by the lesson — do not rely on dog‑skin for purification.</li>
 </ul>
-<h3>Presumption of purity & reputation (shuhrah)</h3>
+<h3 id="s19">Presumption of purity & reputation (shuhrah)</h3>
 <ul>
 <li>Default legal principle: things are presumed pure unless impurity is proven. Mere rumor or suspicion that pig fat/skin was used (e.g., in cheese) does not automatically make the product impure.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s20">Practical action items</h3>
 <ul>
 <li>Use stones or water for istinjāʼ; do not rely on dog skin.</li>
 <li>Eat or sell eggs by default unless credible harm is suspected.</li>
 <li>When buying cheese or garments from non‑Muslims, maintain presumption of purity unless you have firm evidence of impurity.</li>
 <li>If you consumed a clear major impurity, act according to the stricter classical guidance (clean mouth, cleanse utensils, repentance).</li>
 </ul>
-<h2>Consolidated practical checklist (daily practice)</h2>
+<h2 id="s21">Consolidated practical checklist (daily practice)</h2>
 <ul>
 <li>Avoid pig-hair threads/combs for items touching clothing or used in worship; prefer palm-fiber, linen, cotton.</li>
 <li>If pig hair was used and impurity is certain (especially wet contact), treat the contact as najis and clean or avoid using the item in ṣalāh.</li>
@@ -327,33 +197,31 @@
 <li>Use stones or water for istinjāʼ. If you mistakenly used dog-skin, repeat proper cleaning when possible.</li>
 <li>In doubtful cases, follow your madhhab and consult a qualified scholar.</li>
 </ul>
-<h2>Evidences and sources (as cited in the lesson)</h2>
+<h2 id="s22">Evidences and sources (as cited in the lesson)</h2>
 <ul>
 <li>Hadiths cited in the lesson:</li>
 <li>Hadith about graves being punished (reported in the Ṣaḥīḥayn) used to caution against leniency with urine.</li>
 <li>Hadith about washing an object seven times (one with earth) invoked analogically for severe impurities (cf. hadith on dog-licked vessel).</li>
 <li>Classical fiqh works referenced: al‑Majmūʿ, al‑Jawāhir, and post-classical Hanafi commentaries; also practical manuals (al‑Rawdah, Tuhfat al‑Muhtāj) were cited in commentary.</li>
 </ul>
-<h2>Differences of opinion — concise recap</h2>
+<h2 id="s23">Differences of opinion — concise recap</h2>
 <ul>
 <li>Use of pig hair: permissive for craftsmen in necessity (some Hanafi reports) vs. general prohibition (many commentators and Imam Aḥmad); compromise permits only necessity or craftsman use, otherwise forbid.</li>
 <li>ʿAfw (excusal) limits: Abu Hanifa’s broader report vs. common practical restriction (esp. for urine/feces); measurements vary across transmissions.</li>
 <li>Istinjāʼ materials: stones/water accepted; dog-skin transmission exists but is not relied upon.</li>
 <li>Eggs and goods from non‑Muslims: default presumption of purity vs. objections where proof of impurity exists.</li>
 </ul>
-<h2>Administrative / follow-up items (from meeting closing)</h2>
+<h2 id="s24">Administrative / follow-up items (from meeting closing)</h2>
 <ul>
 <li>Circulate the Jordanian Dar al‑Ifta decisions referenced (items 5 and 6) to participants for review.</li>
 <li>Request and collect alternate opinions from attendees before the next session.</li>
 <li>Prepare specific modern questions (e.g., financial transactional issues) and relevant classical sources for the next meeting.</li>
 <li>Next meeting scheduled for next week (as agreed).</li>
 </ul>
-<p>If you want, I can produce a one-page printable checklist for shoemakers and tailors (materials to avoid, permitted substitutes, and handling procedure if pig hair was used).</p></div>
+<p>If you want, I can produce a one-page printable checklist for shoemakers and tailors (materials to avoid, permitted substitutes, and handling procedure if pig hair was used).</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

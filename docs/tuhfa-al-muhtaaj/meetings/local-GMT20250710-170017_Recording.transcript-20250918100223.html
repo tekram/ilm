@@ -4,220 +4,64 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Commercial Partnership Rules - July 10, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Commercial Partnership Rules - July 10, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Commercial Partnership Rules - July 10, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Partnership (sharika) — Core definitions and principles</a></li>
+          
+          <li><a href="#s2">Profit and loss — key rulings</a></li>
+          
+          <li><a href="#s3">Agency, authority, and limits of a partner</a></li>
+          
+          <li><a href="#s4">Custody, ownership kinds, and evidentiary rules</a></li>
+          
+          <li><a href="#s5">Dissolution, incapacity, death, and revocation</a></li>
+          
+          <li><a href="#s6">Special practical scenarios</a></li>
+          
+          <li><a href="#s7">Dealing in foreign currency and exchange‑rate guarantees</a></li>
+          
+          <li><a href="#s8">Guardianship / protected persons (maḥjūr `alayh) — special caution</a></li>
+          
+          <li><a href="#s9">Differences of opinion (brief)</a></li>
+          
+          <li><a href="#s10">Practical action items / drafting checklist</a></li>
+          
+          <li><a href="#s11">Evidences and sources</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Commercial Partnership Rules - July 10, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-07-10</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Partnership (sharika) — Core definitions and principles</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Commercial Partnership Rules</h1>
+          <time datetime="2025-07-10T17:00:17">Thursday, July 10, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Partnership (sharika) — Core definitions and principles</h2>
 <ul>
 <li>A partnership (mushārakah) does not require equal capital contributions. Partners may contribute unequal sums and the partnership remains valid.</li>
 <li>Default rule: profit and loss follow the proportion of each partner’s capital (monetary value), unless the partners validly agree otherwise.</li>
 <li>Partners are mutual agents (wakīl) for partnership affairs; agency (wakāla) rules generally apply to their acts, authority, revocation, and termination.</li>
 </ul>
-<h2>Profit and loss — key rulings</h2>
+<h2 id="s2">Profit and loss — key rulings</h2>
 <ul>
 <li>Profit and loss are apportioned pro rata to capital contributed, not by headcount or necessarily by amount of work, unless an express valid agreement provides otherwise.</li>
 <li>It is not required that exact amounts be known at contract formation if proportions or a method to determine amounts can be ascertained later (e.g., weighing/counting, agent reporting).</li>
@@ -225,7 +69,7 @@
 <li>Return of capitals to owners; and</li>
 <li>Compensation to the managing/working partner for labor (ujrat al‑mithl) where appropriate.</li>
 </ul>
-<h2>Agency, authority, and limits of a partner</h2>
+<h2 id="s3">Agency, authority, and limits of a partner</h2>
 <ul>
 <li>Each partner may act for the partnership within the ordinary scope of partnership business; valid acts bind the partnership to the extent of the acting partner’s authority/share.</li>
 <li>Acts beyond a partner’s authority:</li>
@@ -234,7 +78,7 @@
 <li>Explicit authorization is required for risky, exceptional, or unusual undertakings (e.g., taking partnership goods on a sea voyage, guaranteeing exchange‑rates, selling on credit). Vague or overly broad phrases (“do as you wish”) are legally problematic.</li>
 <li>Prohibited or restricted dispositions include selling on credit or using illiquid/non-local currency without consent if that harms other partners; grossly unfair sales (ghubn fāḥish) are generally not binding on the other partners and may be valid only for the acting partner’s share.</li>
 </ul>
-<h2>Custody, ownership kinds, and evidentiary rules</h2>
+<h2 id="s4">Custody, ownership kinds, and evidentiary rules</h2>
 <ul>
 <li>Possession (yad) of partnership property is treated as a trust (amāna). The partner in custody has strong evidentiary standing.</li>
 <li>The holder’s statement or oath about possession is given weight; possession creates probative effect in disputes.</li>
@@ -244,7 +88,7 @@
 <li>For hidden causes (e.g., theft), an oath and corroboration may suffice where appropriate.</li>
 <li>Mixing unlawfully seized funds with lawful funds requires separation (afirāz) and accounting; rightful owners may reclaim their portions.</li>
 </ul>
-<h2>Dissolution, incapacity, death, and revocation</h2>
+<h2 id="s5">Dissolution, incapacity, death, and revocation</h2>
 <ul>
 <li>Partnership/agency is revocable and generally dissolves upon death, insanity, prolonged unconsciousness, bankruptcy (fālūs, as applicable), or other loss of legal capacity.</li>
 <li>Practical outcomes when a partner dies:</li>
@@ -252,7 +96,7 @@
 <li>There is jurisprudential variation: the majority treat death itself as terminating agency/partnership even without notice; some Maliki/Hanbali reports require knowledge of death for revocation to take effect.</li>
 <li>A unilateral revocation by a partner dissolves partnership rights under agency principles; procedure and effects should be specified contractually to avoid dispute.</li>
 </ul>
-<h2>Special practical scenarios</h2>
+<h2 id="s6">Special practical scenarios</h2>
 <ul>
 <li>Unauthorized delivery of partnership assets (e.g., giving tenants property, emigrating with a share) exceeds authority; assets taken without consent generally sever partnership rights over those assets.</li>
 <li>If one partner converts joint money to merchandise or entrusts it to third parties without consent, the conversion may be valid in form but the acting partner bears liability (daman) for any resulting loss.</li>
@@ -260,26 +104,26 @@
 <li>If there is no mixing of capital and no clear partnership terms, the arrangement may be treated as wages (ujrah) or separate ownership of inputs rather than a profit‑sharing mushārakah.</li>
 <li>To be treated as mushārakah, capital mixing or explicit partnership terms must be established.</li>
 </ul>
-<h2>Dealing in foreign currency and exchange‑rate guarantees</h2>
+<h2 id="s7">Dealing in foreign currency and exchange‑rate guarantees</h2>
 <ul>
 <li>Trading/investing in a foreign currency is permissible if agreed and practically usable; however:</li>
 <li>Fixing a future return in a foreign currency at today’s exchange rate (an exchange‑rate guarantee) shifts risk to the manager/worker and may be impermissible or legally problematic (resembles gharār/speculation or an unauthorized guarantee).</li>
 <li>Local statutory restrictions on currency use may render such arrangements unenforceable; confirm applicable state law and convert to usable currency when necessary.</li>
 <li>Operators should avoid accepting guaranteed exchange‑rate obligations unless fully hedged and contractually clarified.</li>
 </ul>
-<h2>Guardianship / protected persons (maḥjūr `alayh) — special caution</h2>
+<h2 id="s8">Guardianship / protected persons (maḥjūr `alayh) — special caution</h2>
 <ul>
 <li>Disposition of a guardian/protected person’s immovable property requires a higher standard of maṣlaḥah (clear necessity or substantial benefit), not mere probability of benefit.</li>
 <li>General travel permission does not automatically authorize taking a protected person’s money on a risky voyage; customary commercial practice (ahl al‑naj‘ah) may permit taking capital on journeys in some trades.</li>
 </ul>
-<h2>Differences of opinion (brief)</h2>
+<h2 id="s9">Differences of opinion (brief)</h2>
 <ul>
 <li>Capital equality: majority/authoritative juristic view permits unequal capitals; profit follows capital proportion — equality is not a condition for validity.</li>
 <li>Death/incapacity: majority treat death as terminating agency/partnership; some Maliki/Hanbali positions emphasize knowledge-of-death for termination.</li>
 <li>Treatment of clauses contradictory to essential partnership rules: majority hold such stipulations may render the contract defective; remedies differ (return of capitals, wage to worker).</li>
 <li>Minor madhhab differences exist on combining salary with profit share, heirs’ rights, and procedural matters — specify governing school/position if important.</li>
 </ul>
-<h2>Practical action items / drafting checklist</h2>
+<h2 id="s10">Practical action items / drafting checklist</h2>
 <ul>
 <li>Record in writing:</li>
 <li>Each partner’s capital (or a clear method to determine it later) and the agreed profit‑sharing ratio.</li>
@@ -294,16 +138,14 @@
 <li>For mixed‑input ventures (land/seed/tools/labor), explicitly state whether the arrangement is a partnership or a set of hire/loan arrangements; if intended as mushārakah, ensure capital mixing or clear profit‑sharing terms.</li>
 <li>In case of dispute, document contemporaneous intentions; be aware that agency rules and evidentiary principles (holder’s oath, possession) strongly affect outcomes. Seek juristic/legal counsel for complex or cross‑jurisdictional currency issues.</li>
 </ul>
-<h2>Evidences and sources</h2>
+<h2 id="s11">Evidences and sources</h2>
 <ul>
 <li>The lesson did not quote Qur’an or hadith; rulings were presented from fiqh principles and classical jurisprudence (references in the lesson include Ibn Hajar, al‑Ramli, al‑Khatib and texts such as al‑Manhaj, al‑Nihaya, al‑Mughni).</li>
 <li>When needed in sensitive or contested matters, consult textual proofs and competent juristic opinion applicable to the parties’ madhhab and local law.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

@@ -4,214 +4,82 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Menstrual Cycle Determination - December 31, 2024</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Menstrual Cycle Determination - December 31, 2024</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Menstrual Cycle Determination - December 31, 2024</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Topic and context</a></li>
+          
+          <li><a href="#s2">Key definitions</a></li>
+          
+          <li><a href="#s3">Rulings on the mutahayyirah (woman confused about her cycle)</a></li>
+          
+          <li class="sub"><a href="#s4">Fundamental approach</a></li>
+          
+          <li class="sub"><a href="#s5">Classification rule (beginner vs. habitual)</a></li>
+          
+          <li class="sub"><a href="#s6">On ʿiddah (waiting period)</a></li>
+          
+          <li class="sub"><a href="#s7">Practical steps when advising</a></li>
+          
+          <li><a href="#s8">Rulings for the mustahadhah (purification for prayer)</a></li>
+          
+          <li class="sub"><a href="#s9">Basic principles</a></li>
+          
+          <li class="sub"><a href="#s10">Timing and validity of ghusl relative to prayer time — four positions</a></li>
+          
+          <li><a href="#s11">Rulings on blood, wound fluids, cupping, contaminated liquids</a></li>
+          
+          <li class="sub"><a href="#s12">General principles</a></li>
+          
+          <li class="sub"><a href="#s13">Blood of boils, cupping, wounds (dam al‑dammāmīl)</a></li>
+          
+          <li class="sub"><a href="#s14">Wound/blister fluids (judrā) &amp; pus</a></li>
+          
+          <li class="sub"><a href="#s15">Contaminated liquids (e.g., urine in wine)</a></li>
+          
+          <li><a href="#s16">Insect‑related residues (lice/fleas: blood, skins, eggs)</a></li>
+          
+          <li class="sub"><a href="#s17">Main rulings</a></li>
+          
+          <li class="sub"><a href="#s18">Differences about repetition of prayer</a></li>
+          
+          <li><a href="#s19">Differences of opinion — concise recap</a></li>
+          
+          <li><a href="#s20">Practical action items (clear steps)</a></li>
+          
+          <li><a href="#s21">Evidence and sources</a></li>
+          
+          <li><a href="#s22">Practical checklist (quick)</a></li>
+          
+          <li><a href="#s23">Recommended follow‑up</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Menstrual Cycle Determination - December 31, 2024</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2024-12-31</span>
-          <span class="meta-chip">&#128336; 17:01</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Topic and context</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Menstrual Cycle Determination</h1>
+          <time datetime="2024-12-31T17:01:20">Tuesday, December 31, 2024</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Topic and context</h2>
 <ul>
 <li>Fiqh lesson (Shāfiʿī context, part 1/5) covering two related subjects:</li>
 <li>The mutahayyirah: a woman confused about whether bleeding is menstrual (haydh) and how to determine her nūbah (cycle), with implications for ʿiddah (waiting period).</li>
@@ -219,7 +87,7 @@
 <li>Also covered: juristic treatment of small blood, wound/exudate fluids, cupping/phlebotomy blood, contaminated liquids, and insect‑related residues.</li>
 <li>Mostly based on classical scholars (al‑Nawawī, al‑Rāfiʿī, Ibn Hajar, Ramli, etc.); one hadith quoted on moderation (Bukhari). No direct Qurʾānic/ḥadīth texts used for the menstrual rulings in the transcript.</li>
 </ul>
-<h2>Key definitions</h2>
+<h2 id="s2">Key definitions</h2>
 <ul>
 <li>Mutahayyirah: a woman uncertain whether a bleed is menstrual or non‑menstrual, or whether she is a beginner (mubtadiʾah) or habitual (mutaʿawwidah).</li>
 <li>Nūbah (noubah): the menstrual cycle/interval used to identify a pattern (period from a bleed to the next or the cycle interval reported by the woman).</li>
@@ -228,34 +96,34 @@
 <li>Dam al‑ajnabī (foreign blood): blood outside the menstrual/postpartum seat (wounds, cupping, boils, insect secretions).</li>
 <li>ʿUrf: customary measure determining "little" vs. "much."</li>
 </ul>
-<h2>Rulings on the mutahayyirah (woman confused about her cycle)</h2>
-<h3>Fundamental approach</h3>
+<h2 id="s3">Rulings on the mutahayyirah (woman confused about her cycle)</h2>
+<h3 id="s4">Fundamental approach</h3>
 <ul>
 <li>Act with precaution when there is uncertainty — adopt the stricter position to avoid premature permissibility.</li>
 <li>Determine the nūbah from what the woman reports:</li>
 <li>If she gives a bound (e.g., “never exceeds X days/months”), take that bound as her nūbah.</li>
 <li>If she gives no bound, treat her as most confused and follow the stricter rulings.</li>
 </ul>
-<h3>Classification rule (beginner vs. habitual)</h3>
+<h3 id="s5">Classification rule (beginner vs. habitual)</h3>
 <ul>
 <li>If the candidate nūbah is less than 30 days → treat as beginner (mubtadiʾah).</li>
 <li>If it exceeds 30 days → treat as habitual (mutaʿawwidah).</li>
 <li>When comparing intervals, the larger relevant measure tends to determine classification.</li>
 </ul>
-<h3>On ʿiddah (waiting period)</h3>
+<h3 id="s6">On ʿiddah (waiting period)</h3>
 <ul>
 <li>Instructor emphasized applying the more stringent opinions so ʿiddah is not shortened erroneously.</li>
 <li>Practical working rule (lesson conclusion): follow the majority practical norm (e.g., count three months where applicable) unless the woman knows a different habitual length.</li>
 <li>If menopause is reached or expected age reached, treat per rules for menopausal cessation; if bleeding stops during ʿiddah apply the appropriate cessation rules.</li>
 </ul>
-<h3>Practical steps when advising</h3>
+<h3 id="s7">Practical steps when advising</h3>
 <ul>
 <li>Ask the woman for any known maximum or pattern; if given, use it for nūbah.</li>
 <li>If the time between a bleed and a divorce/event equals or exceeds her nūbah, follow what passed; if shorter, complete the nūbah and add the prescribed small intervals per the stricter positions.</li>
 <li>In cases affecting marriage/divorce, prefer stricter scholarly positions; consult a qualified jurist with full dates/details.</li>
 </ul>
-<h2>Rulings for the mustahadhah (purification for prayer)</h2>
-<h3>Basic principles</h3>
+<h2 id="s8">Rulings for the mustahadhah (purification for prayer)</h2>
+<h3 id="s9">Basic principles</h3>
 <ul>
 <li>If a mustahadhah knows the usual time her bleeding stops (e.g., stops at sunset), then:</li>
 <li>She performs ghusl after that known cessation and that ghusl suffices for the prayer that begins at that time.</li>
@@ -263,7 +131,7 @@
 <li>If she does not know the cessation time:</li>
 <li>Safer majority view: perform ghusl at each obligatory prayer time (precaution).</li>
 </ul>
-<h3>Timing and validity of ghusl relative to prayer time — four positions</h3>
+<h3 id="s10">Timing and validity of ghusl relative to prayer time — four positions</h3>
 <p>1. Ghusl must occur during the prayer time (and suffices).</p>
 <p>2. Ghusl must occur during the time and the woman must hasten immediately to pray.</p>
 <p>3. It suffices that ghusl finishes exactly at the beginning of the prayer time.</p>
@@ -273,34 +141,34 @@
 <li>Best practice: pray promptly after the ghusl if intending to use it for that prayer.</li>
 <li>If delay occurs, many scholars require renewing wudu before praying because bleeding might have resumed; renewing wudu is a safe precaution.</li>
 </ul>
-<h2>Rulings on blood, wound fluids, cupping, contaminated liquids</h2>
-<h3>General principles</h3>
+<h2 id="s11">Rulings on blood, wound fluids, cupping, contaminated liquids</h2>
+<h3 id="s12">General principles</h3>
 <ul>
 <li>The distinction between "little" (qalīl) and "much" (kathīr) is governed primarily by ʿurf (local custom).</li>
 <li>Small unmixed foreign blood (dam al‑ajnabī), commonly unavoidable stains, is often excused (maʿfū) and does not invalidate prayer.</li>
 <li>If foreign blood mixes with other substances or visibly soils clothes/skin (tadammukh), stricter opinions require removal and treat it as impurity.</li>
 </ul>
-<h3>Blood of boils, cupping, wounds (dam al‑dammāmīl)</h3>
+<h3 id="s13">Blood of boils, cupping, wounds (dam al‑dammāmīl)</h3>
 <ul>
 <li>Two authoritative positions:</li>
 <li>al‑Rāfiʿī: when such bleeding tends to be continuous, treat like istihāḍah — apply containment/binding/packing and precautionary measures.</li>
 <li>al‑Nawawī (madhhab‑al‑muʿtamad in lesson): treat these exudates as excused — leniency applies.</li>
 <li>Practical outcome: the lesson favors al‑Nawawī’s leniency but recommends istihādhah measures if bleeding is continuous and hard to stop.</li>
 </ul>
-<h3>Wound/blister fluids (judrā) & pus</h3>
+<h3 id="s14">Wound/blister fluids (judrā) & pus</h3>
 <ul>
 <li>al‑Nawawī: wound/blister fluids are pure (ṭāhir) unless they change color, smell, or taste — then they are impure.</li>
 <li>al‑Rāfiʿī: leans to treating such fluids like pus (impure) though allows leniency for minute amounts.</li>
 <li>Practical adoption: follow al‑Nawawī’s criterion — treat unchanged wound exudates like sweat (pure); altered fluids are impure and should be removed.</li>
 </ul>
-<h3>Contaminated liquids (e.g., urine in wine)</h3>
+<h3 id="s15">Contaminated liquids (e.g., urine in wine)</h3>
 <ul>
 <li>General rule taught: if an impure substance falls into a liquid, that liquid becomes impure; impurity persists despite later transformation (e.g., wine → vinegar) in most positions.</li>
 <li>Notable textual nuance: a transmitted textual statement accepted in class states that when juice is poured and then that mixture ferments and becomes vinegar, the resulting vinegar is treated as pure in that specific chain of events. This is a narrow exception found in the textual sources and affects practical outcomes if the specific sequence is established.</li>
 <li>Practical implication: details matter — ascertain which substance was poured when and whether fermentation actually occurred; consult the texts or a scholar for complex chains.</li>
 </ul>
-<h2>Insect‑related residues (lice/fleas: blood, skins, eggs)</h2>
-<h3>Main rulings</h3>
+<h2 id="s16">Insect‑related residues (lice/fleas: blood, skins, eggs)</h2>
+<h3 id="s17">Main rulings</h3>
 <ul>
 <li>Tiny secretions/blood of lice and fleas on clothes/body:</li>
 <li>Generally excused (maʿfū) and do not invalidate prayer when small and customary.</li>
@@ -311,13 +179,13 @@
 <li>Egg with living insect/viable stage: treated as pure.</li>
 <li>Egg with a dead insect inside: impure technically but often pardoned; remove when possible.</li>
 </ul>
-<h3>Differences about repetition of prayer</h3>
+<h3 id="s18">Differences about repetition of prayer</h3>
 <ul>
 <li>Dispute whether a prayer performed unknowingly with an insect skin present must be repeated:</li>
 <li>Some (e.g., al‑Zayyadi) require repetition even if unaware.</li>
 <li>Others (e.g., al‑Rashidi, Shibr Malsi following Ibn al‑ʿImād) pardon the unaware person.</li>
 </ul>
-<h2>Differences of opinion — concise recap</h2>
+<h2 id="s19">Differences of opinion — concise recap</h2>
 <ul>
 <li>Mutahayyirah: classification and computation of ʿiddah vary by school; instructor recommends stricter positions when uncertainty affects permissibility.</li>
 <li>Mustahadhah ghusl timing: four positions range from ghusl strictly within the prayer time and immediate prayer to allowance for finishing exactly at the start; majority trend toward requiring ghusl at each prayer time if cessation time unknown.</li>
@@ -326,7 +194,7 @@
 <li>al‑Rāfiʿī and some other authorities: stricter — treat many exudates like istihādhah/pus, require containment or removal.</li>
 <li>Contaminated liquids: majority rule impurity persists; narrow textual exception accepted in class for a specific fermentation scenario.</li>
 </ul>
-<h2>Practical action items (clear steps)</h2>
+<h2 id="s20">Practical action items (clear steps)</h2>
 <ul>
 <li>For a woman uncertain about her cycle:</li>
 <li>Ask for any habitual bound; if given, adopt it as nūbah. If none, adopt the cautious rule.</li>
@@ -347,13 +215,13 @@
 <li>Ignore tiny unavoidable secretions; remove insect skins/bodies; clean large stains produced by crushing insects.</li>
 <li>If uncertain and the impurity is minor/unintended, rely on leniency; for visible urine or large stains, clean and repeat prayer if performed in known impurity.</li>
 </ul>
-<h2>Evidence and sources</h2>
+<h2 id="s21">Evidence and sources</h2>
 <ul>
 <li>Lesson relies on classical juristic authorities: al‑Nawawī, al‑Rāfiʿī, Ibn Hajar, Ramli, al‑Bijarmi, al‑Zayyadi, al‑Rashidi, Shibr Malsi, Ibn al‑ʿImād, and passages of Al‑Mughni and its marginalia.</li>
 <li>Hadith cited in the class: “Religion is easy... be moderate and near to perfection...” (Bukhari) — used to stress moderation in voluntary worship.</li>
 <li>No explicit Qurʾānic verses or Prophetic texts were quoted for the menstrual/wound‑blood rulings in the transcript; rulings are juristic.</li>
 </ul>
-<h2>Practical checklist (quick)</h2>
+<h2 id="s22">Practical checklist (quick)</h2>
 <ul>
 <li>Mutahayyirah: obtain any reported nūbah; if none, be precautious; classify by 30‑day benchmark.</li>
 <li>Mustahadhah:</li>
@@ -366,17 +234,15 @@
 <li>Insect skins/bodies: remove; eggs/secretions — apply leniency unless large/obvious.</li>
 <li>Dog/pig blood or clear urine contamination: always treat as impure and cleanse.</li>
 </ul>
-<h2>Recommended follow‑up</h2>
+<h2 id="s23">Recommended follow‑up</h2>
 <ul>
 <li>For concrete cases (dates, durations, exact quantities, fermentation chains), consult the classical texts cited (Al‑Mughni and its commentaries) or a qualified local scholar to apply the specific madhhab rulings.</li>
 <li>If you follow a particular madhhab (Hanafi/Shāfiʿī/Malic), ask for a tailored flowchart or ruling per that school.</li>
 </ul>
-<p>Allah knows best.</p></div>
+<p>Allah knows best.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

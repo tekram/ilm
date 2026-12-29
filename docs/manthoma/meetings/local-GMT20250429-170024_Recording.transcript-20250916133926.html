@@ -4,215 +4,91 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Uncertain Menstruation Rules - April 29, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Uncertain Menstruation Rules - April 29, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Uncertain Menstruation Rules - April 29, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Woman who is mutaḥayyirah (uncertain about menstruation/purity)</a></li>
+          
+          <li class="sub"><a href="#s2">Definitions and governing principles</a></li>
+          
+          <li class="sub"><a href="#s3">Key specific rulings (from Imam al‑Nawāwī and the teacher)</a></li>
+          
+          <li class="sub"><a href="#s4">Method for periodic-length reports (practical decision method)</a></li>
+          
+          <li class="sub"><a href="#s5">Evidences and authorities</a></li>
+          
+          <li class="sub"><a href="#s6">Differences of opinion (concise)</a></li>
+          
+          <li class="sub"><a href="#s7">Practical action items</a></li>
+          
+          <li><a href="#s8">Menstruation (hayd) — determining purity and practical conduct (summary)</a></li>
+          
+          <li><a href="#s9">Footwear (khuff/na‘l) and street dirt — wiping vs washing</a></li>
+          
+          <li class="sub"><a href="#s10">Definitions</a></li>
+          
+          <li class="sub"><a href="#s11">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s12">Evidences</a></li>
+          
+          <li class="sub"><a href="#s13">Conditions that limit leniency (three practical conditions)</a></li>
+          
+          <li class="sub"><a href="#s14">Practical action items</a></li>
+          
+          <li><a href="#s15">Walking in mosques with soiled shoes &amp; bat excreta</a></li>
+          
+          <li class="sub"><a href="#s16">Mosque entry with soiled shoes</a></li>
+          
+          <li class="sub"><a href="#s17">Bat excreta (urine/droppings)</a></li>
+          
+          <li class="sub"><a href="#s18">Practical action items</a></li>
+          
+          <li><a href="#s19">Small animal impurities (fleas, flies, mice, rodents) — clothes, food, and water</a></li>
+          
+          <li class="sub"><a href="#s20">General principles</a></li>
+          
+          <li class="sub"><a href="#s21">Specific rulings</a></li>
+          
+          <li class="sub"><a href="#s22">Differences of opinion (concise)</a></li>
+          
+          <li class="sub"><a href="#s23">Practical action items</a></li>
+          
+          <li><a href="#s24">Evidences and authorities across lessons</a></li>
+          
+          <li><a href="#s25">Key differences of opinion — quick summary</a></li>
+          
+          <li><a href="#s26">Consolidated practical checklist (for students and affected women)</a></li>
+          
+          <li><a href="#s27">Etiquette note (closing)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Uncertain Menstruation Rules - April 29, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-04-29</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Woman who is mutaḥayyirah (uncertain about menstruation/purity)</h2>
-<h3>Definitions and governing principles</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Uncertain Menstruation Rules</h1>
+          <time datetime="2025-04-29T17:00:24">Tuesday, April 29, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Woman who is mutaḥayyirah (uncertain about menstruation/purity)</h2>
+<h3 id="s2">Definitions and governing principles</h3>
 <ul>
 <li>Mutaḥayyirah: a woman who is unsure whether she is currently menstruating (hayd) or pure (taharah).</li>
 <li>Core rules:</li>
@@ -220,7 +96,7 @@
 <li>If a time is certainly purity → she may perform all acts of worship and intercourse.</li>
 <li>If a time is doubtful → intercourse is forbidden; for prayer adopt precautions of a pure woman (routine wudu), and perform ghusl at any time when there is a possible cessation (ihtimal inqitāʿ) if she wishes to pray.</li>
 </ul>
-<h3>Key specific rulings (from Imam al‑Nawāwī and the teacher)</h3>
+<h3 id="s3">Key specific rulings (from Imam al‑Nawāwī and the teacher)</h3>
 <ul>
 <li>Prayer behind a mutaḥayyirah:</li>
 <li>Prayer led by a mutaḥayyirah is invalid for followers (majority/authoritative view stated): one cannot rely on an imam whose purity is doubtful.</li>
@@ -240,7 +116,7 @@
 <li>Known previous patterns:</li>
 <li>If she remembers definite menses days or definite pure days, treat those days accordingly; areas of doubt are handled by the general precautionary rules above.</li>
 </ul>
-<h3>Method for periodic-length reports (practical decision method)</h3>
+<h3 id="s4">Method for periodic-length reports (practical decision method)</h3>
 <ul>
 <li>For women who know the length of bleeding (e.g., 3, 5, 10 days) but not when it falls monthly:</li>
 <li>Partition the month into ranges where those bleeding-days could fall; mark days that are certainly menses, certainly pure, and doubtful.</li>
@@ -252,19 +128,19 @@
 <li>10-day cycle unknown start: no day is certainly menses/pure; ordinarily pray and fast as if pure, but perform ghusl at any possible cessation point to resume prayers when bleeding could have stopped.</li>
 <li>3-day cycle: partition the month into possible 3‑day spans; pray with wudu in days that may be pure; perform ghusl only when a possible cessation time arrives.</li>
 </ul>
-<h3>Evidences and authorities</h3>
+<h3 id="s5">Evidences and authorities</h3>
 <ul>
 <li>Primary sources cited: Imam al‑Nawāwī’s chapter and teacher’s commentary; references to al‑Ghazālī’s summary.</li>
 <li>No specific Qur’anic verse or Prophetic hadith was quoted in this transcript portion; rulings rely on classical fiqh method and juristic precedent.</li>
 </ul>
-<h3>Differences of opinion (concise)</h3>
+<h3 id="s6">Differences of opinion (concise)</h3>
 <ul>
 <li>Validity of praying behind a mutaḥayyirah — majority: invalid.</li>
 <li>Kaffāra for intercourse with a mutaḥayyirah during Ramadan — two views; instructor favors no kaffāra.</li>
 <li>Effect of post‑completion doubt about qada’ intention — two views; instructor favors maintaining the completed day.</li>
 <li>Other fine points of counting and fixing patterns across months show variation among jurists.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s7">Practical action items</h3>
 <ul>
 <li>Establish: (1) how many days her menses usually last, (2) any definitely known days of menses or purity this month.</li>
 <li>Partition the month and mark days as certainly menses / certainly pure / doubtful.</li>
@@ -274,7 +150,7 @@
 <li>Husbands must continue maintenance; encourage women to track bleeding to reduce future doubt.</li>
 </ul>
 <hr>
-<h2>Menstruation (hayd) — determining purity and practical conduct (summary)</h2>
+<h2 id="s8">Menstruation (hayd) — determining purity and practical conduct (summary)</h2>
 <ul>
 <li>Treat each prayer-time according to certainty:</li>
 <li>Tahara yaqīnīya (certain purity): pray normally.</li>
@@ -283,31 +159,31 @@
 <li>Conservative approach: when in doubt about a specific day, prefer measures that protect the validity of worship (wudu, delay intercourse, ghusl when cessation is possible).</li>
 </ul>
 <hr>
-<h2>Footwear (khuff/na‘l) and street dirt — wiping vs washing</h2>
-<h3>Definitions</h3>
+<h2 id="s9">Footwear (khuff/na‘l) and street dirt — wiping vs washing</h2>
+<h3 id="s10">Definitions</h3>
 <ul>
 <li>Khuff/na‘l: any footwear (shoe, sandal, slipper).</li>
 <li>Najāsa: juridical impurity (e.g., feces, urine).</li>
 <li>Qadhar/adhā (dirt/harm): ordinary street dirt or non‑juridical residues.</li>
 </ul>
-<h3>Key rulings</h3>
+<h3 id="s11">Key rulings</h3>
 <ul>
 <li>Superficial non‑impure dirt (dust, mud, benign secretions that wipe off) — wiping (masḥ) on earth is permitted; praying in shoes is valid.</li>
 <li>Clear, attached najāsa (feces, wet urine, adhered filth) — washing the sole/shoe is required; wiping is insufficient.</li>
 <li>If impurity has soaked into or beneath the khuff, or into the interior, washing is required.</li>
 <li>Deliberate stepping into filth generally removes the leniency; accidental contamination may allow wiping if conditions below are met.</li>
 </ul>
-<h3>Evidences</h3>
+<h3 id="s12">Evidences</h3>
 <ul>
 <li>Hadith of Abu Sa‘id al‑Khudrī (Sunan Abū Dāwūd): permitting wiping shoes when dirt/harm is seen — used as support for leniency.</li>
 <li>A hadith attributed to Abū Hurayrah (“the earth is purifying”) discussed but had weak chains; not relied upon heavily.</li>
 <li>Scholarly commentaries (al‑Nawāwī, Ibn al‑Rif‘ah, al‑Rafi‘i) distinguish surface dirt from true najāsa.</li>
 </ul>
-<h3>Conditions that limit leniency (three practical conditions)</h3>
+<h3 id="s13">Conditions that limit leniency (three practical conditions)</h3>
 <p>1. The impurity must be removable by rubbing (not a clinging mass).</p>
 <p>2. The impurity should be dry when wiping; wet impurities risk spreading.</p>
 <p>3. Contamination must be unintentional (not deliberate).</p>
-<h3>Practical action items</h3>
+<h3 id="s14">Practical action items</h3>
 <ul>
 <li>Inspect the sole: dust/wipe for ordinary dirt; wash for clear najāsa.</li>
 <li>If shoe fell into impure liquid or is soaked — wash it.</li>
@@ -315,14 +191,14 @@
 <li>When in doubt, prefer washing if feasible; wipe only under conditions of minor/dry accidental contamination.</li>
 </ul>
 <hr>
-<h2>Walking in mosques with soiled shoes & bat excreta</h2>
-<h3>Mosque entry with soiled shoes</h3>
+<h2 id="s15">Walking in mosques with soiled shoes & bat excreta</h2>
+<h3 id="s16">Mosque entry with soiled shoes</h3>
 <ul>
 <li>It is impermissible to enter or walk inside a mosque with shoes that carry known najāsa; adding impurity deliberately is sinful.</li>
 <li>Exception: necessity (ḍarūra), e.g., extreme heat that would harm the feet — prohibition may be lifted by necessity, not by mere dislike.</li>
 <li>If mosque is already dirty, do not worsen it; clean when possible.</li>
 </ul>
-<h3>Bat excreta (urine/droppings)</h3>
+<h3 id="s17">Bat excreta (urine/droppings)</h3>
 <ul>
 <li>Many jurists offer leniency (iʿfāʼ, “excuse”) for bat droppings/urine in places where bats commonly mix with people — due to prevalence and hardship of absolute avoidance.</li>
 <li>Conditions commonly attached to excusing:</li>
@@ -331,21 +207,21 @@
 <li>It did not spread through deliberate action beyond where it fell.</li>
 <li>Differences: some texts excuse wet and dry excreta equally; others restrict to certain cases (e.g., during flight or dry deposits). Schools diverge in details.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s18">Practical action items</h3>
 <ul>
 <li>Do not enter or pray in a mosque with visibly impure shoes; clean or remove them.</li>
 <li>Clean isolated bat droppings if feasible. If excreta are widespread and unavoidable, many juristic opinions permit treating them as excused under the three conditions above — but follow local scholarly guidance.</li>
 <li>Avoid intentionally spreading or leaving impurities in places of worship.</li>
 </ul>
 <hr>
-<h2>Small animal impurities (fleas, flies, mice, rodents) — clothes, food, and water</h2>
-<h3>General principles</h3>
+<h2 id="s19">Small animal impurities (fleas, flies, mice, rodents) — clothes, food, and water</h2>
+<h3 id="s20">General principles</h3>
 <ul>
 <li>Many small animal residues (insect blood, small droppings) may be treated as excused in Hanafi discussions, subject to conditions (type of animal, dry vs wet state, whether mixed with moisture).</li>
 <li>Dogs, pigs, and human excreta are generally not excused — require purification.</li>
 <li>Work clothes (clothes worn in one’s trade) sometimes have a classical leniency for minor contamination; stored clothes are treated more strictly.</li>
 </ul>
-<h3>Specific rulings</h3>
+<h3 id="s21">Specific rulings</h3>
 <ul>
 <li>Mouse droppings:</li>
 <li>On work clothes: some leniency (excused) in certain Hanafi statements.</li>
@@ -355,13 +231,13 @@
 <li>Bats and flying animals: discussed above; often excused by prevalence.</li>
 <li>Dog and pig impurities: always require removal/washing; no excuse.</li>
 </ul>
-<h3>Differences of opinion (concise)</h3>
+<h3 id="s22">Differences of opinion (concise)</h3>
 <ul>
 <li>Hanafi: relatively broader excusal for small non‑dog/pig animal impurities, with conditional allowances for work clothes and for liquids after removing solids.</li>
 <li>Maliki (per some later authorities): sometimes more expansive leniency for small contamination in liquids/wealth if the thing is not materially altered.</li>
 <li>Shafi‘i: narrower — often only the affected outlet portion of water is excused; human/dog/pig impurities not excused.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s23">Practical action items</h3>
 <ul>
 <li>Remove visible solids first; if no moisture contact, use/consume after removal per many jurists.</li>
 <li>For contaminated clothes: wash stored/clean garments; work clothes may be treated more leniently per classical positions.</li>
@@ -369,7 +245,7 @@
 <li>In mosques/communal areas: clean and avoid relying on leniency where worship is affected.</li>
 </ul>
 <hr>
-<h2>Evidences and authorities across lessons</h2>
+<h2 id="s24">Evidences and authorities across lessons</h2>
 <ul>
 <li>Primary juristic sources cited: Imam al‑Nawāwī’s chapter and the teacher’s commentary; references to al‑Ghazālī, Hadramiyya notes, Mukhtaṣar Tashyīd al‑Binyān.</li>
 <li>Hadith cited for footwear leniency: Abu Sa‘id al‑Khudrī (Sunan Abū Dāwūd) permitting wiping shoes when dirt/harm is seen.</li>
@@ -377,7 +253,7 @@
 <li>Much of the content is classical fiqh reasoning rather than explicit Qur’anic/hadith proof-texts in the transcript.</li>
 </ul>
 <hr>
-<h2>Key differences of opinion — quick summary</h2>
+<h2 id="s25">Key differences of opinion — quick summary</h2>
 <ul>
 <li>Prayer validity behind a mutaḥayyirah — majority: invalid.</li>
 <li>Kaffāra for intercourse with a mutaḥayyirah during Ramadan — disputed; instructor favors no kaffāra.</li>
@@ -385,7 +261,7 @@
 <li>Excusing bat/mouse/insect impurities — scope and conditions differ by school and commentator; dog/pig/human impurities are generally not excused.</li>
 </ul>
 <hr>
-<h2>Consolidated practical checklist (for students and affected women)</h2>
+<h2 id="s26">Consolidated practical checklist (for students and affected women)</h2>
 <ul>
 <li>For mutaḥayyirah cases:</li>
 <li>Record average bleeding length and any definite pure/menstrual days.</li>
@@ -401,15 +277,13 @@
 <li>Encourage women to track cycles to minimize recurring doubt.</li>
 </ul>
 <hr>
-<h2>Etiquette note (closing)</h2>
+<h2 id="s27">Etiquette note (closing)</h2>
 <ul>
 <li>Greeting/parting prayer phrases: respond to salutations; Qur’an 4:86 commands returning a greeting with equal or better phrase. Respond with “Wa ʿalaykum as‑salām” and a brief dua.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

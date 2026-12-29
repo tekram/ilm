@@ -4,235 +4,62 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Ihya al-Mawat: Apparent & Hidden Minerals (Tuhfa) + Fiqh Academy Resolutions - September 17, 2026</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p {
-        margin: 1em 0;
-      }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li {
-        margin: 0.45em 0;
-      }
-      .summary-content strong {
-        font-weight: 600;
-        color: #1a1a1a;
-      }
-      .summary-content em {
-        color: #5d5b54;
-      }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code {
-        background: none;
-        padding: 0;
-      }
-      /* first h1/h2 shouldn't have a huge top margin */
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child {
-        margin-top: 0;
-      }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Ihya al-Mawat: Apparent &amp; Hidden Minerals (Tuhfa) + Fiqh Academy Resolutions - September 17, 2026</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Ihya al-Mawat: Apparent & Hidden Minerals (Tuhfa) + Fiqh Academy Resolutions - September 17, 2026</span>
-    </header>
-
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Ihya al-Mawat: Apparent & Hidden Minerals (Tuhfa) + Fiqh Academy Resolutions - September 17, 2026</h1>
-        <div class="session-meta">
-          <span class="meta-chip">📅 2026-09-17</span>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
           
-          <span class="meta-chip">🕐 16:00</span>
+          <li><a href="#s1">Overview</a></li>
           
-        </div>
-      </div>
-    </div>
+          <li><a href="#s2">Book 1: Tuhfat al-Muhtaj, Kitab Ihya&#39; al-Mawat</a></li>
+          
+          <li class="sub"><a href="#s3">1. Apparent Minerals (al-Ma&#39;din al-Zahir)</a></li>
+          
+          <li class="sub"><a href="#s4">2. Hidden Minerals (al-Ma&#39;din al-Batin)</a></li>
+          
+          <li><a href="#s5">Book 2: Fatawa al-Majma&#39; al-Fiqhi al-Islami al-Duwali (International Islamic Fiqh Academy Resolutions)</a></li>
+          
+          <li class="sub"><a href="#s6">Resolution 10/2 — Unifying the start of lunar months</a></li>
+          
+          <li class="sub"><a href="#s7">Resolution 12/6/2 — Letters of guarantee (khitab al-daman)</a></li>
+          
+          <li class="sub"><a href="#s8">Resolution (IDB inquiries) — Loan service fees</a></li>
+          
+          <li class="sub"><a href="#s9">Resolution — Leasing operations (ijara muntahiya bi-tamlik)</a></li>
+          
+          <li class="sub"><a href="#s10">Resolution — Deferred sale with installments / foreign trade financing</a></li>
+          
+          <li class="sub"><a href="#s11">Resolution — Disposal of interest earned on foreign bank deposits</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Ihya al-Mawat: Apparent &amp; Hidden Minerals (Tuhfa)<span class="second">Fiqh Academy Resolutions</span></h1>
+          <time datetime="2026-09-17T16:00:20">Thursday, September 17, 2026</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p><strong>Book 1 (Tuhfat al-Muhtaj, Kitab Ihya' al-Mawat):</strong> the session covers the section on jointly-owned property (al-a'yan al-mushtaraka) — apparent minerals (ma'din zahir) and hidden minerals (ma'din batin) — and its modern application to oil, gas, and mining rights. <strong>Book 2 (Fatawa al-Majma' al-Fiqhi al-Islami al-Duwali, the International Islamic Fiqh Academy):</strong> the class reads and discusses six resolutions covering the Islamic lunar calendar, letters of guarantee, loan service fees, Islamic-bank leasing and installment-sale financing, and the disposal of interest earned on foreign bank deposits.</p>
 <hr>
-<h2>Book 1: Tuhfat al-Muhtaj, Kitab Ihya' al-Mawat</h2>
-<h3>1. Apparent Minerals (al-Ma'din al-Zahir)</h3>
+<h2 id="s2">Book 1: Tuhfat al-Muhtaj, Kitab Ihya' al-Mawat</h2>
+<h3 id="s3">1. Apparent Minerals (al-Ma'din al-Zahir)</h3>
 <p><strong>Background:</strong> apparent minerals are those extracted without labor beyond the initial find — naphtha, sulfur, tar (qar), mummiya, millstone rock, kohl stone, natural/mountain salt, and stray gold nuggets exposed by a flood.</p>
 <p><strong>Ruling:</strong></p>
 <ul>
@@ -243,7 +70,7 @@
 <li>Similarly barred from exclusive grant: land claimed merely for its firewood or hunting, ponds claimed for their fish, wild unowned trees/thickets (al-ayka), sea/land game, and ambergris cast up by the sea (belongs to whoever finds it — rulers have no claim to it).</li>
 </ul>
 <p><strong>Discussion note — modern application to petroleum:</strong> since oil requires effort (hafr/processing) to extract, it falls under "minerals requiring processing" — a company that reclaims/develops a field (drilling infrastructure, refining plant, housing for workers) thereby "revives" the site and acquires real ownership of what it extracts, not merely a right of taking. This is distinguished from the claim that "the oil belongs to all Muslims" — that principle applies to minerals extracted without labor, not to petroleum.</p>
-<h3>2. Hidden Minerals (al-Ma'din al-Batin)</h3>
+<h3 id="s4">2. Hidden Minerals (al-Ma'din al-Batin)</h3>
 <p><strong>Ruling:</strong></p>
 <ul>
 <li>Gold, silver, iron, copper, turquoise, ruby, and similar buried minerals are never owned merely by digging/labor at the site, nor by reclaiming barren land generally — because such digging is destructive (kharab) rather than constructive of the site, unlike ordinary land reclamation.</li>
@@ -253,17 +80,17 @@
 </ul>
 <p><strong>Discussion note — modern mining survey:</strong> applied to a real istifta' (fatwa request) about a mining company that surveys land with geological equipment, marks out numbered plots (awtad) with an estimated gold content, and wants to sell rights to those plots. Conclusion: since the company staked its claim knowing gold was there, it owns neither the land nor the gold (both jahala); it may only sell/transfer its priority right to search and extract in a plot it has already staked — a waiver of that right, paid for even in gold, since the transaction is a waiver of a right, not a sale of the (still unknown) gold itself.</p>
 <hr>
-<h2>Book 2: Fatawa al-Majma' al-Fiqhi al-Islami al-Duwali (International Islamic Fiqh Academy Resolutions)</h2>
-<h3>Resolution 10/2 — Unifying the start of lunar months</h3>
+<h2 id="s5">Book 2: Fatawa al-Majma' al-Fiqhi al-Islami al-Duwali (International Islamic Fiqh Academy Resolutions)</h2>
+<h3 id="s6">Resolution 10/2 — Unifying the start of lunar months</h3>
 <p>Tasked the Academy's General Secretariat with commissioning documented scientific studies from experts in astronomical calculation and meteorology, and placed the issue on the next session's agenda for further technical and juristic study.</p>
-<h3>Resolution 12/6/2 — Letters of guarantee (khitab al-daman)</h3>
+<h3 id="s7">Resolution 12/6/2 — Letters of guarantee (khitab al-daman)</h3>
 <ul>
 <li>An unsecured (bila ghita') letter of guarantee is a suretyship (daman/kafala) — the guarantor merely joins his own liability (dhimma) to the debtor's for what is owed now or later; a secured one, where the requester has covering funds on deposit, is instead a wakala (agency) — paid or unpaid — combined with a kafala for the beneficiary's benefit.</li>
 <li>Kafala is a gratuitous contract (tabarru') meant for irfaq/ihsan (mutual aid); the resolution's stated reasoning is that charging a fee for it resembles a loan that draws a benefit to the lender (forbidden), since if the guarantor ever has to pay out on the guarantee, that payment functions like a loan to the debtor, and receiving a fee for standing ready to make it looks like being paid to lend.</li>
 <li>Ruling: no fee may be charged for the guarantee operation itself (regardless of whether the letter is secured or unsecured); but actual administrative costs of issuing the letter are permissible, provided they do not exceed the customary fee (ajr al-mithl) for such services — and where full or partial cover is provided, the admin fee may reflect the actual cost of processing that cover.</li>
 <li>Class discussion — teacher's own view diverges from the resolution's stated reasoning: he holds that a letter of guarantee, secured or not, is not riba as such at all, because the guarantee contract itself is not a loan (qard) — it only risks becoming problematic if a fee is explicitly stipulated (shart) as a condition inside the guarantee contract itself; even then, the defect only invalidates that specific condition (fasid ash-shart), not necessarily the whole arrangement, and doesn't automatically make it riba. He invoked the legal maxim "ma kana sarihan fi babihi wa wajada nafadhan fi mawdi'ihi la yakunu kinayatan fi ghayrihi" (what is explicit in its own domain and finds legal effect there is not construed as an implicit reference to something else) — i.e. an explicit daman contract is not implicitly reclassified as a qard (loan) merely because payment might occur. He added that, out of caution, he does not stress this looser position publicly/to laypeople, since other schools do treat it as invalid, and normalizing the leniency risks people falling into genuine riba through carelessness — better to treat it as a doubtful matter (shubha) to be avoided than to publicize the permission.</li>
 </ul>
-<h3>Resolution (IDB inquiries) — Loan service fees</h3>
+<h3 id="s8">Resolution (IDB inquiries) — Loan service fees</h3>
 <p>Charging fees for loan-related services is permitted only within the bounds of actual expenses; any amount beyond actual cost is forbidden as riba. Extended class discussion on where the line falls:</p>
 <ul>
 <li><strong>Genuine pass-through/transfer costs</strong> — e.g., a wire-transfer fee, or paying a third party (courier, exchange house) to physically move the money to the borrower — are real, itemizable costs distinct from the loan itself; the teacher affirmed these may be charged to the borrower (e.g., "I lend you $1,000, but the $10 wire fee is on you") without this constituting a conditioned benefit to the lender, since the fee compensates an outside service, not the loan.</li>
@@ -271,7 +98,7 @@
 <li><strong>A tangential question was raised</strong>: may a lender charge a prospective borrower for the cost of investigating his creditworthiness before agreeing to lend (asking around, checking his standing) — analogized to paying $10 of one's own time/effort to make inquiries about someone before lending to him? The teacher's tentative answer: this fee is not obligatory on the borrower unless he specifically committed to it in advance (e.g., by a vow-like undertaking), since the inquiry is undertaken for the lender's own protection, not requested as a service by the borrower — so it cannot simply be added as a precondition of the loan itself, even though the underlying due-diligence activity (checking solvency, litigation history) is legitimate.</li>
 <li>Final synthesis: the resolution's "actual expenses" is best read as covering only real amounts paid out to third parties for the specific transaction (transfer/remittance costs, exchange fees), not the bank's general payroll/administrative cost of running its lending operation — though the class noted the Academy's own wording is broad enough ("ujur khadamat," fees for services) that it does not explicitly draw this line itself.</li>
 </ul>
-<h3>Resolution — Leasing operations (ijara muntahiya bi-tamlik)</h3>
+<h3 id="s9">Resolution — Leasing operations (ijara muntahiya bi-tamlik)</h3>
 <ul>
 <li>A bank's promise to lease equipment to a client after the bank acquires it is permissible.</li>
 <li>The bank appointing the client (or, preferably, someone else) as its agent to purchase specified equipment on the bank's behalf, intending to then lease it to the client, is a valid agency; the resolution itself prefers a purchasing agent other than the eventual lessee where feasible.</li>
@@ -280,15 +107,13 @@
 <li>Risk of loss/defect (halak, ta'yib) lies with the bank as owner unless caused by the lessee's misuse or negligence (ta'addi/taqsir), in which case liability shifts to the lessee.</li>
 <li>Insurance costs on the equipment fall on the bank, "as far as possible through Islamic companies" — but the class flagged this phrase as genuinely ambiguous and left it unresolved: does "Islamic companies" mean companies that are Shari'a-compliant/cooperative (takaful) in their actual insurance structure, or merely companies that are nominally "Islamic" while still selling conventional (non-takaful) insurance products, which almost none of the "Islamic insurance companies" in the region actually do? The teacher noted the Academy elsewhere does not endorse conventional commercial insurance, so the phrase should be read as referring specifically to genuine takaful/cooperative arrangements — but agreed the point in the resolution's own text remained unclear enough that it was flagged for the class to mark and revisit rather than settled definitively on the spot.</li>
 </ul>
-<h3>Resolution — Deferred sale with installments / foreign trade financing</h3>
+<h3 id="s10">Resolution — Deferred sale with installments / foreign trade financing</h3>
 <p>Same principles as the leasing resolution apply: a promise to sell after the bank takes ownership is valid; agency to purchase on the bank's behalf is valid (preferably not the eventual buyer himself, for the same qabid/muqbid concern); the sale contract must follow actual possession by the bank ("do not sell what you do not yet own"), and must be a separate contract from the agency/promise. The same framework governs foreign trade financing — where the bank finances a client's purchase of goods from abroad rather than acquiring the goods for its own use — the same conditions on ownership-before-sale and separation of contracts apply equally there.</p>
-<h3>Resolution — Disposal of interest earned on foreign bank deposits</h3>
-<p>The Islamic Development Bank, when obliged to deposit funds in foreign (interest-bearing) banks, may not use the resulting interest to protect the real value of its own capital against currency fluctuation — such interest must instead be spent entirely on public-benefit purposes (training, research, relief efforts, financial and technical assistance to member states, and institutions/schools propagating Islamic knowledge), not retained by the Bank for its own use. Class discussion probed why the interest is not simply returned to the foreign bank that paid it (the ordinarily preferred disposal of ill-gotten gain where the source is known and reachable): the teacher recalled having previously argued the interest should, in principle, be returned to the paying bank if a mechanism exists; a participant countered that return is not practically feasible, since Islamic financial institutions operating in those host countries typically hold only non-interest-bearing accounts with no established channel to redirect interest income back to the origin, and the funds have effectively become commingled and untraceable to a specific counterparty. Given this practical impossibility of return, the class concluded the money is properly treated as "lost property" (mal da'i') — money whose rightful owner cannot realistically be identified or reached — which is why it must be redirected to public-benefit spending rather than kept or refunded.</p></div>
+<h3 id="s11">Resolution — Disposal of interest earned on foreign bank deposits</h3>
+<p>The Islamic Development Bank, when obliged to deposit funds in foreign (interest-bearing) banks, may not use the resulting interest to protect the real value of its own capital against currency fluctuation — such interest must instead be spent entirely on public-benefit purposes (training, research, relief efforts, financial and technical assistance to member states, and institutions/schools propagating Islamic knowledge), not retained by the Bank for its own use. Class discussion probed why the interest is not simply returned to the foreign bank that paid it (the ordinarily preferred disposal of ill-gotten gain where the source is known and reachable): the teacher recalled having previously argued the interest should, in principle, be returned to the paying bank if a mechanism exists; a participant countered that return is not practically feasible, since Islamic financial institutions operating in those host countries typically hold only non-interest-bearing accounts with no established channel to redirect interest income back to the origin, and the funds have effectively become commingled and untraceable to a specific counterparty. Given this practical impossibility of return, the class concluded the money is properly treated as "lost property" (mal da'i') — money whose rightful owner cannot realistically be identified or reached — which is why it must be redirected to public-benefit spending rather than kept or refunded.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

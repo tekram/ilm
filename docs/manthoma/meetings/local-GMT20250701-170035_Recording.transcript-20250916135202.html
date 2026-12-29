@@ -4,242 +4,124 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Zakat al-Fitr Transfer Rules - July 01, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Zakat al-Fitr Transfer Rules - July 01, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Zakat al-Fitr Transfer Rules - July 01, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Zakat: Transfer between localities (including zakat al‑fitr)</a></li>
+          
+          <li class="sub"><a href="#s2">Key ruling</a></li>
+          
+          <li class="sub"><a href="#s3">Definitions / controlling criterion</a></li>
+          
+          <li class="sub"><a href="#s4">Evidences / authorities</a></li>
+          
+          <li class="sub"><a href="#s5">Applied example</a></li>
+          
+          <li class="sub"><a href="#s6">Differences of opinion (summary)</a></li>
+          
+          <li class="sub"><a href="#s7">Practical action items</a></li>
+          
+          <li><a href="#s8">Case: Farmer compelled by ruler to hand food (intention and discharge of zakah)</a></li>
+          
+          <li class="sub"><a href="#s9">Scenario</a></li>
+          
+          <li class="sub"><a href="#s10">Ruling</a></li>
+          
+          <li class="sub"><a href="#s11">Key technical terms</a></li>
+          
+          <li class="sub"><a href="#s12">Practical action items</a></li>
+          
+          <li><a href="#s13">Paying zakah to rulers/state/officials — general principles</a></li>
+          
+          <li class="sub"><a href="#s14">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s15">Differences and contested cases</a></li>
+          
+          <li class="sub"><a href="#s16">Practical action items</a></li>
+          
+          <li><a href="#s17">Zakat al‑Fitr (sadaqat al‑fitr): measure and quality when paid in dates</a></li>
+          
+          <li class="sub"><a href="#s18">Scriptural basis</a></li>
+          
+          <li class="sub"><a href="#s19">Key rulings on measure</a></li>
+          
+          <li class="sub"><a href="#s20">Processed dates (pitted, mashed, peeled — marzum / sīn)</a></li>
+          
+          <li class="sub"><a href="#s21">Practical action items</a></li>
+          
+          <li><a href="#s22">Purification (taharah) of foods, utensils, vessels, and leather contaminated by najasah</a></li>
+          
+          <li class="sub"><a href="#s23">General principle</a></li>
+          
+          <li class="sub"><a href="#s24">Food soaked in impurity (e.g., olives in urine)</a></li>
+          
+          <li class="sub"><a href="#s25">Knives, swords, and metal tools</a></li>
+          
+          <li class="sub"><a href="#s26">Wine and vessels, porous jars (rashḥah)</a></li>
+          
+          <li class="sub"><a href="#s27">Leather and tanning (dabbgh)</a></li>
+          
+          <li class="sub"><a href="#s28">Practical action items for purification</a></li>
+          
+          <li><a href="#s29">Summary of principal differences of opinion (condensed)</a></li>
+          
+          <li><a href="#s30">Practical consolidated checklist</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Zakat al-Fitr Transfer Rules - July 01, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-07-01</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Zakat: Transfer between localities (including zakat al‑fitr)</h2>
-<h3>Key ruling</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Zakat al-Fitr Transfer Rules</h1>
+          <time datetime="2025-07-01T17:00:35">Tuesday, July 1, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Zakat: Transfer between localities (including zakat al‑fitr)</h2>
+<h3 id="s2">Key ruling</h3>
 <ul>
 <li>Predominant Shafi‘i position: generally impermissible to transfer zakah/zakat al‑fitr out of the originating town.</li>
 <li>Well‑attested opposing view (Hanafi and many later Shafi‘i authorities): permitted to send zakah to another place, especially to relatives/friends or known deserving recipients.</li>
 <li>Maliki school: more restrictive — often forbids transfer.</li>
 <li>Consensus exception: if the imam or his authorized collector distributes, he may send zakah to another locality.</li>
 </ul>
-<h3>Definitions / controlling criterion</h3>
+<h3 id="s3">Definitions / controlling criterion</h3>
 <ul>
 <li>“Same town” is determined by local custom (ʿurf), not strictly by walls, administrative borders, or built continuity.</li>
 <li>The source locality can depend on where the money is held and who distributes it: owner/payer versus imam/collector.</li>
 </ul>
-<h3>Evidences / authorities</h3>
+<h3 id="s4">Evidences / authorities</h3>
 <ul>
 <li>Juristic reasoning and classical authorities cited (Abu Hanifa, Ibn ‘Ajlan, Ibn al‑Salah, local jurists). No explicit Qur’an or full hadith text quoted in the lessons for this issue.</li>
 </ul>
-<h3>Applied example</h3>
+<h3 id="s5">Applied example</h3>
 <ul>
 <li>Damun and Tarim: treated as one locality if customary unity exists → transfer permitted.</li>
 </ul>
-<h3>Differences of opinion (summary)</h3>
+<h3 id="s6">Differences of opinion (summary)</h3>
 <ul>
 <li>Shafi‘i majority: prohibit transfer.</li>
 <li>Hanafi and many later Shafi‘i: permit transfer in many cases.</li>
 <li>Maliki: stricter, generally disallow.</li>
 <li>Consensus: imam/authorized collector may transfer.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s7">Practical action items</h3>
 <ul>
 <li>Before transferring zakah/zakat al‑fitr, ascertain local ʿurf: are the places regarded as one town? If yes, transfer is permissible.</li>
 <li>If sending to relatives/trusted recipients elsewhere, rely on permissive opinions but consult a local scholar if uncertain.</li>
@@ -247,33 +129,33 @@
 <li>Keep records: where funds were held and who distributed them.</li>
 </ul>
 <hr>
-<h2>Case: Farmer compelled by ruler to hand food (intention and discharge of zakah)</h2>
-<h3>Scenario</h3>
+<h2 id="s8">Case: Farmer compelled by ruler to hand food (intention and discharge of zakah)</h2>
+<h3 id="s9">Scenario</h3>
 <ul>
 <li>A farmer gave food to the ruler intending it to be his zakah; the ruler took it as a tax/security levy and placed it with the sultan.</li>
 </ul>
-<h3>Ruling</h3>
+<h3 id="s10">Ruling</h3>
 <ul>
 <li>Generally: the farmer’s intention does not discharge his zakah obligation.</li>
 <li>Reason: the ruler took it as tax/security, not explicitly as zakah; a unilateral intention by the payer does not transform a tax into zakah.</li>
 <li>Exception (rare): if the ruler legitimately and effectively collects as zakah (explicitly taken/recorded as zakah, ruler has tawliyah/shawka), the payment may count as zakah.</li>
 </ul>
-<h3>Key technical terms</h3>
+<h3 id="s11">Key technical terms</h3>
 <ul>
 <li>Tawliyah: legitimate appointment/recognition of a ruler.</li>
 <li>Shawka: effective authority/control.</li>
 <li>Taghallub: authority established by conquest/force.</li>
 <li>Qabd: possession/receipt — relevant where payer must have taken possession before giving (important in some madhhabs).</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s12">Practical action items</h3>
 <ul>
 <li>Do not rely on intending a forced tax to be zakah unless the collector explicitly takes and records it as zakah and is a legitimate zakah administrator.</li>
 <li>If government deducts zakah from salary, verify whether it is explicitly recorded as zakah and reaches eligible recipients; otherwise give zakah personally.</li>
 <li>Seek a local fatwa when in doubt; retain receipts when giving through official channels.</li>
 </ul>
 <hr>
-<h2>Paying zakah to rulers/state/officials — general principles</h2>
-<h3>Key rulings</h3>
+<h2 id="s13">Paying zakah to rulers/state/officials — general principles</h2>
+<h3 id="s14">Key rulings</h3>
 <ul>
 <li>Payment to a ruler or state discharges zakah if:</li>
 <li>The collector explicitly takes it as zakah (niyyah/name), and</li>
@@ -282,72 +164,72 @@
 <li>Forced exactions (robbery/unjust seizure) do not absolve the payer unless the funds were taken as zakah by a legitimate collector.</li>
 <li>If a ruler takes zakah and later spends it wrongly, the payer is still absolved if it was accepted as zakah.</li>
 </ul>
-<h3>Differences and contested cases</h3>
+<h3 id="s15">Differences and contested cases</h3>
 <ul>
 <li>Validity disputed when rulers lack real authority, are under non‑Muslim protectorates, or are non‑Muslim agents — rulings depend on classification of authority and local circumstance.</li>
 <li>Juristic difference on whether non‑Muslim/female rulers placed by force have binding administrative/judicial authority.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s16">Practical action items</h3>
 <ul>
 <li>Prefer giving zakah to recognized local collectors who explicitly take it as zakah.</li>
 <li>Do not treat ordinary state taxes as zakah; in non‑Muslim countries do not intend taxes as zakah.</li>
 <li>When paying through state channels, obtain clear confirmation that collection is as zakah and that funds reach rightful recipients.</li>
 </ul>
 <hr>
-<h2>Zakat al‑Fitr (sadaqat al‑fitr): measure and quality when paid in dates</h2>
-<h3>Scriptural basis</h3>
+<h2 id="s17">Zakat al‑Fitr (sadaqat al‑fitr): measure and quality when paid in dates</h2>
+<h3 id="s18">Scriptural basis</h3>
 <ul>
 <li>Classical hadith requirement: one sa‘ of a staple food per person (hadith reported in Bukhari & Muslim).</li>
 </ul>
-<h3>Key rulings on measure</h3>
+<h3 id="s19">Key rulings on measure</h3>
 <ul>
 <li>Classical measure: one sa‘ (volume). Local conversions vary.</li>
 <li>Hadrami teaching: often cited as six Hadrami ratl/abṭāl; in some local calibrations ~7–7.5 ratl recommended as a precaution.</li>
 <li>Always follow local scholarly conversion of the sa‘ to current weights/measures.</li>
 </ul>
-<h3>Processed dates (pitted, mashed, peeled — marzum / sīn)</h3>
+<h3 id="s20">Processed dates (pitted, mashed, peeled — marzum / sīn)</h3>
 <ul>
 <li>Majority view: removing pits (pitted dates) or heavy processing that reduces the staple character is a defect → such forms do not count for fitrah.</li>
 <li>Minority/conditional view (Abu Zurʿa and others): permitted if that processed form is commonly the staple in the locality and its taste/colour/odor remain essentially unchanged.</li>
 <li>Mashed/peeled dates that spoil quickly are generally discouraged for fitrah by stricter texts (e.g., al‑Tuhfa).</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s21">Practical action items</h3>
 <ul>
 <li>Prefer to give fitrah in the staple form commonly consumed by recipients.</li>
 <li>If using processed dates, ensure they remain the ordinary staple (not spoiled or materially altered); otherwise increase the quantity or give whole staple dates.</li>
 <li>When unsure about the local sa‘ conversion, give the larger amount (precaution e.g., 7–7.5 ratl in some Hadrami contexts) or consult local mufti.</li>
 </ul>
 <hr>
-<h2>Purification (taharah) of foods, utensils, vessels, and leather contaminated by najasah</h2>
-<h3>General principle</h3>
+<h2 id="s22">Purification (taharah) of foods, utensils, vessels, and leather contaminated by najasah</h2>
+<h3 id="s23">General principle</h3>
 <ul>
 <li>Purification is judged by what appears: washing/removing the visible impurity suffices where inner penetration is not established.</li>
 <li>Scholars differ in cases of porous vessels, wine‑saturated containers, and leather; majority positions summarized below.</li>
 </ul>
-<h3>Food soaked in impurity (e.g., olives in urine)</h3>
+<h3 id="s24">Food soaked in impurity (e.g., olives in urine)</h3>
 <ul>
 <li>Preferred ruling: wash the exterior (commonly two washes) — this suffices to purify similar interior substance.</li>
 <li>Caveat: if impurity penetrated by heat or other means, more intensive treatment may be required.</li>
 </ul>
-<h3>Knives, swords, and metal tools</h3>
+<h3 id="s25">Knives, swords, and metal tools</h3>
 <ul>
 <li>Washing the apparent surface (two washes) generally suffices.</li>
 <li>If washing would damage a blade’s cutting edge (ṣaqālah), wiping off visible impurity is permitted (Imam Malik’s practice).</li>
 <li>Cutting dry foods with a contaminated blade: majority say dry items do not become impure by cutting.</li>
 </ul>
-<h3>Wine and vessels, porous jars (rashḥah)</h3>
+<h3 id="s26">Wine and vessels, porous jars (rashḥah)</h3>
 <ul>
 <li>Vinegar: many scholars accept vinegar as pure; others are stricter.</li>
 <li>Ordinary porous vessels: pouring water into/over them is generally sufficient for purification.</li>
 <li>Minority (Imam Ahmad): in saturated cases, breaking the vessel was prescribed.</li>
 <li>External seepage need not be waited for; thorough rinsing or pouring suffices in the preferred view.</li>
 </ul>
-<h3>Leather and tanning (dabbgh)</h3>
+<h3 id="s27">Leather and tanning (dabbgh)</h3>
 <ul>
 <li>Tanning normally purifies hides that became impure by death (not properly slaughtered); such tanned leather is considered pure.</li>
 <li>Exception: dog and pig skins remain impure even after tanning — they are not purified by the tanning process.</li>
 </ul>
-<h3>Practical action items for purification</h3>
+<h3 id="s28">Practical action items for purification</h3>
 <ul>
 <li>Wash visible impurity; two washings are commonly cited for food/tools.</li>
 <li>If washing would damage a valuable blade, wipe until the impurity is removed.</li>
@@ -355,7 +237,7 @@
 <li>For leather goods from non‑Muslim countries or uncertain processes: if doubt exists about tanning/washing, clean the surface when feasible; avoid dog/pig leather.</li>
 </ul>
 <hr>
-<h2>Summary of principal differences of opinion (condensed)</h2>
+<h2 id="s29">Summary of principal differences of opinion (condensed)</h2>
 <ul>
 <li>Transfer of zakah between towns: Shafi‘i majority forbids; Hanafi and many later Shafi‘i permit; Maliki stricter; imam/collector exception agreed.</li>
 <li>State taxes vs. zakah: disagreement over whether paying taxes under compulsion can discharge zakah without explicit zakah collection and legitimate authority.</li>
@@ -364,7 +246,7 @@
 <li>Leather: tanning purifies most hides; dog and pig skins remain impure — majority position.</li>
 </ul>
 <hr>
-<h2>Practical consolidated checklist</h2>
+<h2 id="s30">Practical consolidated checklist</h2>
 <ul>
 <li>Before transferring zakah/zakat al‑fitr between localities: check local ʿurf; if unsure, consult local scholars.</li>
 <li>When paying zakah via state or officials:</li>
@@ -383,12 +265,10 @@
 <p>Sources and authorities referenced (as taught)</p>
 <ul>
 <li>Madhhabs: Shafi‘i, Hanafi, Maliki; jurists: Ibn Hajar, Ibn ‘Ajlan, Ibn al‑Salah, Abu Zurʿa, Imam Ahmad, Imam Malik, al‑Nawawi; texts: al‑Tuhfa and other classical fiqh works. Hadith basis for fitrah: sa‘ of staple food (reported in Bukhari & Muslim).</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

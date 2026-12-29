@@ -4,225 +4,79 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Agency and Representation - July 17, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Agency and Representation - July 17, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Agency and Representation - July 17, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Agency (al‑Wakāla) — Definition &amp; Scope</a></li>
+          
+          <li class="sub"><a href="#s2">Definitions</a></li>
+          
+          <li class="sub"><a href="#s3">Core ruling</a></li>
+          
+          <li><a href="#s4">Evidences &amp; Practical Precedents</a></li>
+          
+          <li><a href="#s5">Conditions &amp; Limits for Valid Agency</a></li>
+          
+          <li><a href="#s6">Specific Issues &amp; Rulings</a></li>
+          
+          <li class="sub"><a href="#s7">Acts of worship &amp; personal acts</a></li>
+          
+          <li class="sub"><a href="#s8">Conditional/suspended agency (taʿlīq)</a></li>
+          
+          <li class="sub"><a href="#s9">Agency for those lacking capacity</a></li>
+          
+          <li class="sub"><a href="#s10">Agency to take possession / collect goods</a></li>
+          
+          <li><a href="#s11">Zakāh Collection Controversy</a></li>
+          
+          <li><a href="#s12">Differences of Opinion (Notable)</a></li>
+          
+          <li><a href="#s13">Practical Action Items</a></li>
+          
+          <li><a href="#s14">Key Takeaways (Concise)</a></li>
+          
+          <li><a href="#s15">Definitions &amp; Key Terms</a></li>
+          
+          <li><a href="#s16">Evidences Cited (brief)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Agency and Representation - July 17, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-07-17</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Agency (al‑Wakāla) — Definition & Scope</h2>
-<h3>Definitions</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Agency and Representation</h1>
+          <time datetime="2025-07-17T17:00:15">Thursday, July 17, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Agency (al‑Wakāla) — Definition & Scope</h2>
+<h3 id="s2">Definitions</h3>
 <ul>
 <li>Linguistic: wakāla (وَكَالة) — delegation, entrusting; related word tawkīl (توكيل).</li>
 <li>Technical (fiqh): authorization of a person (wakīl, agent) to perform on behalf of another (muwakkil, principal) legal acts that accept deputation (niyāba). Applies to worldly transactions, not to acts of worship.</li>
 </ul>
-<h3>Core ruling</h3>
+<h3 id="s3">Core ruling</h3>
 <ul>
 <li>Valid where the subject “accepts deputation” — i.e., ordinary legal transactions, property dealings, representation in marriage contracts (by guardians), commerce, taking delivery, etc.</li>
 <li>Agency cannot validly authorize acts that are intrinsically personal or worship‑related (e.g., prayer, expiation, personal vows, or personally required marital actions in certain cases).</li>
 </ul>
-<h2>Evidences & Practical Precedents</h2>
+<h2 id="s4">Evidences & Practical Precedents</h2>
 <ul>
 <li>Qurʾān (general moral support): “And cooperate in righteousness and piety” — used to encourage facilitation and lawful representation.</li>
 <li>Hadith (moral support): “Allah helps the servant as long as the servant is in the help of his brother.” (reported in al‑Tabarānī; variants in Muslim) — cited to commend helping others via agency.</li>
@@ -231,7 +85,7 @@
 <li>Delegation in trade (example: ʿUrwah al‑Baqrī delegated to buy a sheep for one dinar).</li>
 <li>Juristic authorities cited: al‑Māwardī, al‑Subkī, az‑Zarkashī, Ibn Hajar, al‑Qaffāl, Ibn Rifʿah — classical debate informs practical positions.</li>
 </ul>
-<h2>Conditions & Limits for Valid Agency</h2>
+<h2 id="s5">Conditions & Limits for Valid Agency</h2>
 <ul>
 <li>Principal’s capacity:</li>
 <li>Principal must have the legal right over the subject (ownership/guardianship) and be sane and legally competent (rāshid).</li>
@@ -245,22 +99,22 @@
 <li>Acceptance (qabūl):</li>
 <li>Agent’s clear acceptance completes the agency; acceptance is recommended (mandūb) and in some altruistic cases refusal is blameworthy.</li>
 </ul>
-<h2>Specific Issues & Rulings</h2>
-<h3>Acts of worship & personal acts</h3>
+<h2 id="s6">Specific Issues & Rulings</h2>
+<h3 id="s7">Acts of worship & personal acts</h3>
 <ul>
 <li>Non‑delegable: prayer, vows (nadhar), expiation (kafāra), personal oaths, and many personal‑status actions that require personal presence or intent.</li>
 <li>Marriage (nikāḥ):</li>
 <li>Women generally do not appoint a third party to contract their marriage in their place; her consent to the walī suffices. Guardians may represent the ward within their legal remit.</li>
 <li>A muhrim cannot lawfully be appointed to consummate or have intercourse on behalf of another; agency cannot override ihrām prohibitions.</li>
 </ul>
-<h3>Conditional/suspended agency (taʿlīq)</h3>
+<h3 id="s8">Conditional/suspended agency (taʿlīq)</h3>
 <ul>
 <li>Scholarly split:</li>
 <li>Some hold suspended/conditional agency is defective but valid — it takes effect when condition occurs.</li>
 <li>Others hold it void; yet even they may accept that an underlying permission (idhn) could permit the agent to act once condition materializes.</li>
 <li>Practical rule: avoid ambiguous suspensive wording; state timing (immediate or contingent).</li>
 </ul>
-<h3>Agency for those lacking capacity</h3>
+<h3 id="s9">Agency for those lacking capacity</h3>
 <ul>
 <li>General principle: one cannot validly appoint as agent someone who cannot legitimately perform the delegated act.</li>
 <li>Exception/nuance:</li>
@@ -268,12 +122,12 @@
 <li>Blind persons: juristic divergence — many permit blind people to be agents in sales/purchases (with safeguards); others treat them as needing case‑by‑case consideration.</li>
 <li>Safīh, bankrupt, or insane: may be appointed only for acts they are legally competent to perform or when guardian makes the appointment.</li>
 </ul>
-<h3>Agency to take possession / collect goods</h3>
+<h3 id="s10">Agency to take possession / collect goods</h3>
 <ul>
 <li>Valid to appoint an agent to take delivery; transfer of ownership depends on principal’s intention and the legal effect of delivery by agent.</li>
 <li>When agent collects goods, clarify whether collection is on behalf of the principal or for the agent personally.</li>
 </ul>
-<h2>Zakāh Collection Controversy</h2>
+<h2 id="s11">Zakāh Collection Controversy</h2>
 <ul>
 <li>Core question: may a rightful zakāh recipient be appointed as agent to collect zakāh?</li>
 <li>Juristic positions:</li>
@@ -283,7 +137,7 @@
 <li>Prefer appointing a non‑recipient collector.</li>
 <li>If a recipient is appointed, document explicit intentions: whether the collector takes as owner or as deliverer to the named beneficiary.</li>
 </ul>
-<h2>Differences of Opinion (Notable)</h2>
+<h2 id="s12">Differences of Opinion (Notable)</h2>
 <ul>
 <li>Conditional agency: valid-but-defective vs. void opinions.</li>
 <li>Whether guardians may delegate beyond what they themselves could do — some jurists restrict, others allow.</li>
@@ -291,7 +145,7 @@
 <li>Zakāh collectors: disputed; outcome often tied to intention and local madhhab reasoning.</li>
 <li>Taking by force (akhadh bi‑l‑ẓafar): debated; some jurists disallow agency for forcible recovery, others allow when principal truly incapable — prefer judicial/legal routes.</li>
 </ul>
-<h2>Practical Action Items</h2>
+<h2 id="s13">Practical Action Items</h2>
 <ul>
 <li>For Principals:</li>
 <li>Ensure you have authority (ownership/guardianship) over subject matter.</li>
@@ -322,7 +176,7 @@
 <li>Prefer non‑recipient collectors for zakāh.</li>
 <li>Consult a qualified jurist from your madhhab, and where relevant, local legal authorities (especially for forcible recovery or matters implicating public order).</li>
 </ul>
-<h2>Key Takeaways (Concise)</h2>
+<h2 id="s14">Key Takeaways (Concise)</h2>
 <ul>
 <li>Wakāla is a valid and widely used contract for worldly legal acts; it does not apply to acts of worship or intrinsically personal duties.</li>
 <li>Valid agency requires principal’s capacity, agent’s competence and trustworthiness, and clear scope/acceptance.</li>
@@ -330,7 +184,7 @@
 <li>Conditional/suspended authorizations and appointing limited‑capacity persons involve juristic nuance — avoid ambiguity and document intentions.</li>
 <li>In zakāh and other sensitive transfers, operative intention at disposal/receipt is decisive; to prevent dispute, make intentions explicit.</li>
 </ul>
-<h2>Definitions & Key Terms</h2>
+<h2 id="s15">Definitions & Key Terms</h2>
 <ul>
 <li>Wakāla: agency/representation.</li>
 <li>Muwakkil: principal (appointing party).</li>
@@ -340,17 +194,15 @@
 <li>Safīh / mahjūr: legally interdicted fool with restricted capacity.</li>
 <li>Mādhūn lahu: one granted limited permission/authority.</li>
 </ul>
-<h2>Evidences Cited (brief)</h2>
+<h2 id="s16">Evidences Cited (brief)</h2>
 <ul>
 <li>Qurʾān: “And cooperate in righteousness and piety.” (general moral support)</li>
 <li>Hadith: “Allah helps the servant as long as the servant is in the help of his brother.” (reported in al‑Tabarānī; variant in Muslim) — used to commend facilitation by agency.</li>
 <li>Prophetic practice: agents appointed in marriage and trade (early Muslim examples).</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

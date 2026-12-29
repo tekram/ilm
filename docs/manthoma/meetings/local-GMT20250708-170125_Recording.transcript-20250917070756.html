@@ -4,216 +4,62 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Zakat Cash vs Goods - July 08, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Zakat Cash vs Goods - July 08, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Zakat Cash vs Goods - July 08, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Overview</a></li>
+          
+          <li><a href="#s2">Key rulings (concise)</a></li>
+          
+          <li><a href="#s3">Definitions and concepts</a></li>
+          
+          <li><a href="#s4">Evidences cited</a></li>
+          
+          <li><a href="#s5">Differences of opinion (summary)</a></li>
+          
+          <li><a href="#s6">Practical examples and clarifications</a></li>
+          
+          <li><a href="#s7">Purity rulings — insects / small creatures in food and drink</a></li>
+          
+          <li><a href="#s8">Human corpses and purity</a></li>
+          
+          <li><a href="#s9">Gold leaf / edible precious metals and wasting food</a></li>
+          
+          <li><a href="#s10">Practical action items (how to act)</a></li>
+          
+          <li><a href="#s11">Authorities, cautions and methodological notes</a></li>
+          
+          <li><a href="#s12">Short checklist for immediate practice</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Zakat Cash vs Goods - July 08, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-07-08</span>
-          <span class="meta-chip">&#128336; 17:01</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Zakat Cash vs Goods</h1>
+          <time datetime="2025-07-08T17:01:25">Tuesday, July 8, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p>This summary merges the lessons on: substituting goods for monetary zakāh (including zakāt al‑fiṭr), zakāh when wealth is in mixed coins/metal/currencies, distribution rules (relatives abroad, merchants), disallowed sale‑and‑refund stratagems, rulings on insects/animals in food and drink (including the fly narration), purity of human corpses, and wasting edible wealth (including gold leaf on food).</p>
-<h2>Key rulings (concise)</h2>
+<h2 id="s2">Key rulings (concise)</h2>
 <ul>
 <li>Zakat on money (zakat al‑nuqūd / trade capital)</li>
 <li>Shafi‘i position: zakāh on cash must be paid in cash (like‑for‑like). Giving food, garments or other goods does NOT discharge monetary zakāh.</li>
@@ -233,14 +79,14 @@
 <li>Prohibited/undesirable stratagems</li>
 <li>Sale‑and‑refund tricks (sell to a poor person, take cash, then return it to treat it as zakāh) are blameworthy (makrūh) and discouraged; they resemble legal stratagems and may be invalid according to stronger positions.</li>
 </ul>
-<h2>Definitions and concepts</h2>
+<h2 id="s3">Definitions and concepts</h2>
 <ul>
 <li>Nisāb: the threshold for zakāh liability (e.g., classical example 40 Majidi riyals for silver).</li>
 <li>Like‑for‑like (jins bi‑jins): principle that zakāh of an item should be discharged by that same kind/value (money→money, gold→gold).</li>
 <li>Difference of type (jins) vs attribute (sīfah): type = intrinsic value difference (different metal/content); attribute = minor differences (mint, slight wear) where market value is effectively equal.</li>
 <li>Middle/median (awsaṭ): choose a representative or median type/value when many varieties make separate calculation impractical.</li>
 </ul>
-<h2>Evidences cited</h2>
+<h2 id="s4">Evidences cited</h2>
 <ul>
 <li>Hadith — fly in a drink: “If a fly falls into the drink of one of you, dip it then remove it…” (Sahih al‑Bukhari; variants exist). Used to permit dipping/removal for flies in drinks.</li>
 <li>Hadith — rodent in fat: Narrations in Sunan (e.g., Abu Dawud and others) about a mouse/rat falling into ghee/samn instruct discarding the mouse and affected fat or pouring out the liquid; used to rule certain liquids/fats contaminated.</li>
@@ -248,7 +94,7 @@
 <li>Sahihayn / Prophetic reports: hadiths stating “the believer is not najis” used to support purity of the deceased believer.</li>
 <li>Juristic texts: classical Shafi‘i works (e.g., al‑Tuhfa), and jurists like Ibn Hajar, al‑Kurdī, Imam al‑Ghazali referenced for specific legal refinements.</li>
 </ul>
-<h2>Differences of opinion (summary)</h2>
+<h2 id="s5">Differences of opinion (summary)</h2>
 <ul>
 <li>Zakat substitution</li>
 <li>Shafi‘i: strict like‑for‑like; money must be paid in money.</li>
@@ -264,14 +110,14 @@
 <li>Zakat distribution to relatives abroad</li>
 <li>Some jurists allow sending zakāh to eligible poor outside locality; the Shafi‘i position presented is restrictive, especially concerning emigrant children.</li>
 </ul>
-<h2>Practical examples and clarifications</h2>
+<h2 id="s6">Practical examples and clarifications</h2>
 <ul>
 <li>Cannot discharge 40 Majidi riyals of zakāh by handing over a French riyal of the same weight but much lower market value.</li>
 <li>If many coin types exist and dividing is hard: calculate total market value and pay equivalent zakāh amount, or pay from the median/higher category rather than the cheapest.</li>
 <li>Merchant who wants to give goods as zakāh: sell goods, then give proceeds as zakāh; directly handing over stock is generally invalid in the stricter view.</li>
 <li>Zakat al‑fitr: prefer staple food; in cities cash may better serve recipients — follow local madhhab guidance.</li>
 </ul>
-<h2>Purity rulings — insects / small creatures in food and drink</h2>
+<h2 id="s7">Purity rulings — insects / small creatures in food and drink</h2>
 <ul>
 <li>Fly in drink: follow the Prophetic prescription — wet/dip then remove the fly (Sahih Bukhari); this indicates permissibility for such a case.</li>
 <li>Other small insects:</li>
@@ -284,12 +130,12 @@
 <li>If selling/giving food that contains insects, inform the buyer/recipient; otherwise the server is blameworthy if the recipient would have refused.</li>
 <li>If no human will accept it, feeding to animals that will eat it is permitted.</li>
 </ul>
-<h2>Human corpses and purity</h2>
+<h2 id="s8">Human corpses and purity</h2>
 <ul>
 <li>A human corpse is not ritual najāsah in the sense that would bar normal handling for burial; Qur’an 17:70 and Prophetic reports support that believers are not najis.</li>
 <li>Practical caveat: if a corpse emits visible filth that soils a carrier’s clothes/body, that visible filth must be cleansed before prayer (ordinary impurity rules apply to the soiling, not to the corpse per se).</li>
 </ul>
-<h2>Gold leaf / edible precious metals and wasting food</h2>
+<h2 id="s9">Gold leaf / edible precious metals and wasting food</h2>
 <ul>
 <li>Using edible gold as decorative food ornament:</li>
 <li>Not intrinsically haram, but likely blameworthy and potentially forbidden if it is pure ostentation and waste of wealth.</li>
@@ -298,7 +144,7 @@
 <li>Deliberate waste of edible food without valid reason is blameworthy and impermissible.</li>
 <li>If food becomes spoiled, discard; otherwise prefer storage, redistribution to those in need, or feeding animals.</li>
 </ul>
-<h2>Practical action items (how to act)</h2>
+<h2 id="s10">Practical action items (how to act)</h2>
 <ul>
 <li>Zakat payments</li>
 <li>Pay zakāh on cash in cash when following Shafi‘i rulings; if following Hanafi or permissive narrations, giving staple goods may discharge zakāh — apply such leniency cautiously.</li>
@@ -318,13 +164,13 @@
 <li>Purity and corpses</li>
 <li>Perform funeral washing/shrouding as required; treat the corpse with dignity — do not regard it as elevating ritual impurity. Clean any visible filth transferred to carriers before prayer.</li>
 </ul>
-<h2>Authorities, cautions and methodological notes</h2>
+<h2 id="s11">Authorities, cautions and methodological notes</h2>
 <ul>
 <li>Primary juristic authorities cited: Shafi‘i texts (e.g., al‑Tuhfa), Ibn Hajar, al‑Kurdī, Imam al‑Ghazali, and reports in Sahih al‑Bukhari and other hadith collections (Abu Dawud, Sunan compilations).</li>
 <li>Use of lenient/exceptional opinions: permitted only with caution and preferably when genuine hardship or benefit justifies it; avoid widespread reliance on weak/isolated reports that undermine established obligations.</li>
 <li>When in doubt about classification of modern instruments (paper money, banknotes) as “gold” or “silver” for zakāh, consult a qualified local jurist to determine customary/legal treatment and ensure equivalent value is delivered.</li>
 </ul>
-<h2>Short checklist for immediate practice</h2>
+<h2 id="s12">Short checklist for immediate practice</h2>
 <ul>
 <li>Determine nisāb and calculate zakāh on actual market value at the due time.</li>
 <li>Pay like with like when possible (money→money, gold→gold, silver→silver).</li>
@@ -334,12 +180,10 @@
 <li>Follow the fly hadith for drinks; discard clearly contaminated liquids; remove carcasses from solids where allowed.</li>
 <li>Avoid wasteful use of precious items as food decoration; prefer moderation and legitimate benefit.</li>
 </ul>
-<p>(For complex cases — mixed coins, foreign currencies, zakāh distribution to relatives abroad, or disputed contamination scenarios — consult a qualified local Shafi‘i scholar with full details of your holdings and context.)</p></div>
+<p>(For complex cases — mixed coins, foreign currencies, zakāh distribution to relatives abroad, or disputed contamination scenarios — consult a qualified local Shafi‘i scholar with full details of your holdings and context.)</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

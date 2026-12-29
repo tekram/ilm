@@ -4,214 +4,56 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Cheese and Carrion Rulings - September 23, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Cheese and Carrion Rulings - September 23, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Cheese and Carrion Rulings - September 23, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Definitions</a></li>
+          
+          <li><a href="#s2">Main ruling on rennet (anfahah) and cheese</a></li>
+          
+          <li><a href="#s3">Evidences and juristic reasoning</a></li>
+          
+          <li><a href="#s4">Differences of opinion (concise)</a></li>
+          
+          <li><a href="#s5">Illustrative jurisprudential examples (methodology: al‑asl vs al‑ghālib)</a></li>
+          
+          <li><a href="#s6">Related rulings summarized</a></li>
+          
+          <li><a href="#s7">Practical action items (clear, actionable)</a></li>
+          
+          <li><a href="#s8">Key cautions and general principles</a></li>
+          
+          <li><a href="#s9">Evidences and authorities referenced</a></li>
+          
+          <li><a href="#s10">Short consolidated takeaway</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Cheese and Carrion Rulings - September 23, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-09-23</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Definitions</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Cheese and Carrion Rulings</h1>
+          <time datetime="2025-09-23T17:00:30">Tuesday, September 23, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Definitions</h2>
 <ul>
 <li>Anfahah (الانفحة): the substance taken from an animal’s stomach (rennet) used to coagulate milk and make cheese.</li>
 <li>Maytah (الميتة): an animal that died without lawful ritual slaughter.</li>
@@ -221,7 +63,7 @@
 <li>Al‑asl (الأصل): the original legal presumption (e.g., things are pure unless known otherwise).</li>
 <li>Al‑ghālib (الغالب): the prevailing probability or dominant circumstance that may point away from the original presumption.</li>
 </ul>
-<h2>Main ruling on rennet (anfahah) and cheese</h2>
+<h2 id="s2">Main ruling on rennet (anfahah) and cheese</h2>
 <ul>
 <li>Two primary positions:</li>
 <li>Abu Hanifa (reported): rennet is ritually pure; cheese made with rennet taken from a maytah or from the slaughter of a disallowed slaughterer (e.g., Magians) remains pure and may be eaten.</li>
@@ -229,7 +71,7 @@
 <li>Exception agreed by many jurists: if the rennet came from a very young animal that had only fed on milk (suckling), its stomach contents are treated as milk — using it is permissible because the substance was pure milk.</li>
 <li>Practical rule: knowledge of source controls the ruling — known impurity forbids consumption; unknown origin invokes the presumption of purity unless context makes impurity more likely.</li>
 </ul>
-<h2>Evidences and juristic reasoning</h2>
+<h2 id="s3">Evidences and juristic reasoning</h2>
 <ul>
 <li>Presumption of purity (ghalabat al‑ṭahārah): do not declare impurity without clear evidence or trustworthy report. This principle underlies permissive rulings for market foods.</li>
 <li>Prophetic practice cited:</li>
@@ -237,7 +79,7 @@
 <li>Report that the Prophet ﷺ wore a robe woven by Magians — cited to support permissibility of wearing garments associated with non‑Muslim producers in ordinary cases.</li>
 <li>Methodological principle: al‑asl (original presumption) generally prevails over al‑ghālib, but some jurists accept al‑ghālib in specific technical cases; al‑Qarāfī gives precedence to al‑asl except where earlier jurists explicitly followed the ghālib.</li>
 </ul>
-<h2>Differences of opinion (concise)</h2>
+<h2 id="s4">Differences of opinion (concise)</h2>
 <ul>
 <li>Rennet/cheese:</li>
 <li>Abu Hanifa: pure regardless of source (maytah or disallowed slaughter).</li>
@@ -251,7 +93,7 @@
 <li>Use of al‑ghālib vs al‑asl:</li>
 <li>Majority tendency in the lesson: prefer al‑asl; exceptions exist where jurists acted on al‑ghālib (e.g., the juice→vinegar→wine divorce example).</li>
 </ul>
-<h2>Illustrative jurisprudential examples (methodology: al‑asl vs al‑ghālib)</h2>
+<h2 id="s5">Illustrative jurisprudential examples (methodology: al‑asl vs al‑ghālib)</h2>
 <ul>
 <li>Carrion claim: do not accept a seller’s bare assurance that meat is lawful if the original prohibition (carrion) applies; require proof (bayyina).</li>
 <li>Juice → vinegar → wine (divorce scenario): some jurists applied al‑ghālib (accepted probable fermentation stage) and ruled a divorce occurred; others held to al‑asl (no divorce without certainty). This shows authorized exceptions to the general preference for al‑asl.</li>
@@ -260,7 +102,7 @@
 <li>Khuff wiping, qasr, and similar concessions: in doubt, act to preserve worship validity (perform required action) and apply rukhsa when conditions are met.</li>
 <li>Witness testimony: judges may act on credible testimony even when it appears to conflict with original presumption; judicial context permits reliance on apparent facts.</li>
 </ul>
-<h2>Related rulings summarized</h2>
+<h2 id="s6">Related rulings summarized</h2>
 <ul>
 <li>Market goods:</li>
 <li>If sold openly by Muslims or People of the Book in the market (in containers/hands), presume permissibility.</li>
@@ -277,7 +119,7 @@
 <li>Gambling proceeds (sahth):</li>
 <li>Items known to be proceeds of gambling (e.g., cracked eggs used in a game) are forbidden; eggs merely used temporarily and returned without loss are not necessarily prohibited.</li>
 </ul>
-<h2>Practical action items (clear, actionable)</h2>
+<h2 id="s7">Practical action items (clear, actionable)</h2>
 <ul>
 <li>Buying cheese/market food:</li>
 <li>Prefer vendors who are Muslim or Ahl al‑Kitāb and sell openly — assume permissibility.</li>
@@ -296,31 +138,29 @@
 <li>Default to al‑asl unless strong, specific precedent or convincing probability (al‑ghālib) applies; require bayyina for claims contradicting the original rule (e.g., lawful slaughter vs carrion).</li>
 <li>Cite precedents when accepting al‑ghālib in technical cases.</li>
 </ul>
-<h2>Key cautions and general principles</h2>
+<h2 id="s8">Key cautions and general principles</h2>
 <ul>
 <li>The decisive factor is knowledge/evidence about the origin or contamination. Known impurity forbids; unknown origin favors permissibility.</li>
 <li>Avoid excessive scrupulosity (waswasa, tanattuʿ): do not invent extra acts of worship or purification without valid reason; scholars caution that extreme rigor beyond textual warrant is blameworthy.</li>
 <li>Apply the majority/prevailing reality (ghalaba) sensibly: if Muslims predominate in a market, presume purity; if non‑Muslims predominate, be cautious.</li>
 <li>When in equipoise (istiwāʾ) or when the presumption of purity prevails, do not adopt innovative prohibitions.</li>
 </ul>
-<h2>Evidences and authorities referenced</h2>
+<h2 id="s9">Evidences and authorities referenced</h2>
 <ul>
 <li>Prophetic practice: report that the Prophet ﷺ ate Syrian cheese without inquiry (cited via Ibn Hajar, Al‑Tuhfa). Report that the Prophet ﷺ wore garments woven by Magians — used as practical evidence.</li>
 <li>Jurists cited: Ibn ʿAbbās (reports), Ibn Hajar, al‑Nawawi, al‑Qarāfī, al‑ʿAbbādī, al‑Zubayrī, al‑Dārimī — referenced for principles and specific rulings.</li>
 <li>Methodological principles invoked: presumption of purity (ghalabat al‑ṭahārah), al‑asl vs al‑ghālib, rukhsa (concession), avoiding bidʿa (innovation) and tanattuʿ (excessive stringency).</li>
 </ul>
-<h2>Short consolidated takeaway</h2>
+<h2 id="s10">Short consolidated takeaway</h2>
 <ul>
 <li>Do not label cheese made with rennet impure unless you know the rennet came from a maytah or disallowed slaughterer; Abu Hanifa permits it, others forbid it — rely on your madhhab or trustworthy evidence.</li>
 <li>For market foods and doubtful contamination, rely on presumption of purity unless clear evidence or trustworthy testimony indicates impurity; avoid needless suspicion, but verify when contextual signs make impurity likely.</li>
 <li>Judges should generally adhere to the original presumption (al‑asl) but may accept the prevailing probability (al‑ghālib) in narrowly defined technical cases — always require clear evidence to overturn the original rule.</li>
 </ul>
-<p>في أمان الله والسلامة.</p></div>
+<p>في أمان الله والسلامة.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

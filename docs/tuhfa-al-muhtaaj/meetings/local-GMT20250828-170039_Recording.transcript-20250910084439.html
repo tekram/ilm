@@ -4,216 +4,60 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Agency (Wakala) Rules and Termination - August 28, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Agency (Wakala) Rules and Termination - August 28, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Agency (Wakala) Rules and Termination - August 28, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Comprehensive Summary of Islamic Jurisprudence Lessons on Agency (Al-Wakala), Delegation, Sales Transactions, Travel, and Medical Rulings</a></li>
+          
+          <li class="sub"><a href="#s2">1. Agency (Al-Wakala): Definition, Nature, and Permissibility</a></li>
+          
+          <li class="sub"><a href="#s3">2. Revocation (Al-‘Azl) of Agency</a></li>
+          
+          <li class="sub"><a href="#s4">3. Delegation (Wikala) in Hajj and Incapacity</a></li>
+          
+          <li class="sub"><a href="#s5">4. Agency in Purchase Transactions and Sales Contracts</a></li>
+          
+          <li class="sub"><a href="#s6">5. Legal Evidences and Judicial Role</a></li>
+          
+          <li class="sub"><a href="#s7">6. Jurisprudential Rulings on Village Boundaries and Travel</a></li>
+          
+          <li class="sub"><a href="#s8">7. Medical Procedures and Cosmetic Surgery</a></li>
+          
+          <li class="sub"><a href="#s9">8. Role of Scholars and Fatwa Accessibility</a></li>
+          
+          <li><a href="#s10">Practical Action Items</a></li>
+          
+          <li><a href="#s11">Key Evidences and References</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Agency (Wakala) Rules and Termination - August 28, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-08-28</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Comprehensive Summary of Islamic Jurisprudence Lessons on Agency (Al-Wakala), Delegation, Sales Transactions, Travel, and Medical Rulings</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Agency (Wakala) Rules and Termination</h1>
+          <time datetime="2025-08-28T17:00:39">Thursday, August 28, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Comprehensive Summary of Islamic Jurisprudence Lessons on Agency (Al-Wakala), Delegation, Sales Transactions, Travel, and Medical Rulings</h2>
 <hr>
-<h3>1. Agency (Al-Wakala): Definition, Nature, and Permissibility</h3>
+<h3 id="s2">1. Agency (Al-Wakala): Definition, Nature, and Permissibility</h3>
 <ul>
 <li><strong>Definition:</strong> Agency is a contract where one party (agent/wakil) acts on behalf of another (principal/muwakkil).</li>
 <li><strong>Permissibility:</strong> Agency is generally permissible and revocable by either party.</li>
@@ -221,7 +65,7 @@
 <li><strong>Exception:</strong> If agency is combined with a lease term (e.g., "I rented you to deliver"), it becomes a binding lease contract, not revocable like ordinary agency.</li>
 </ul>
 <hr>
-<h3>2. Revocation (Al-‘Azl) of Agency</h3>
+<h3 id="s3">2. Revocation (Al-‘Azl) of Agency</h3>
 <ul>
 <li><strong>Revocability:</strong> Agency is revocable at any time by the principal, even without the agent’s knowledge or consent.</li>
 <li><strong>Methods:</strong> Verbal statements such as "I dismiss you," "I revoke the agency," or "I cancel the agency" suffice.</li>
@@ -234,7 +78,7 @@
 <li><strong>Temporary Incapacity:</strong> Minor or temporary fainting does not terminate agency unless it impairs the agent’s ability to act.</li>
 </ul>
 <hr>
-<h3>3. Delegation (Wikala) in Hajj and Incapacity</h3>
+<h3 id="s4">3. Delegation (Wikala) in Hajj and Incapacity</h3>
 <ul>
 <li><strong>Condition for Delegation in Hajj:</strong> The principal must be genuinely incapacitated (ʿājiz) to validly delegate performing Hajj rites.</li>
 <li><strong>Fainting vs. Incapacity:</strong> Temporary fainting or mental lapses do not qualify as incapacity.</li>
@@ -245,7 +89,7 @@
 <li><strong>Marriage and Sale of Slaves:</strong> Delegation rules differ; authority in one does not imply authority in the other.</li>
 </ul>
 <hr>
-<h3>4. Agency in Purchase Transactions and Sales Contracts</h3>
+<h3 id="s5">4. Agency in Purchase Transactions and Sales Contracts</h3>
 <ul>
 <li><strong>Agent’s Declaration:</strong> If the agent buys explicitly for the principal and the seller acknowledges, the sale is valid for the principal.</li>
 <li><strong>Seller’s Denial:</strong> If the seller denies agency or knowledge thereof, the sale may be invalid unless evidence supports agency.</li>
@@ -258,14 +102,14 @@
 <li><strong>Multiple Agents:</strong> Coordination required; disputes may invalidate transactions.</li>
 </ul>
 <hr>
-<h3>5. Legal Evidences and Judicial Role</h3>
+<h3 id="s6">5. Legal Evidences and Judicial Role</h3>
 <ul>
 <li><strong>Proofs of Agency:</strong> Include seller’s acknowledgment, witnesses, oaths by principal or agent.</li>
 <li><strong>Judicial Approach:</strong> Judges should be lenient, encourage reconciliation, and avoid invalidating transactions unnecessarily.</li>
 <li><strong>Conditional Statements:</strong> Agents may make conditional admissions to comply with judicial orders without conceding liability.</li>
 </ul>
 <hr>
-<h3>6. Jurisprudential Rulings on Village Boundaries and Travel</h3>
+<h3 id="s7">6. Jurisprudential Rulings on Village Boundaries and Travel</h3>
 <ul>
 <li><strong>Connected Villages:</strong> Physically connected villages without significant separation are treated as one village for travel rulings.</li>
 <li><strong>Separation Criteria:</strong> Physical barriers (walls, moats) or large distances recognized by custom (‘urf) separate villages.</li>
@@ -275,7 +119,7 @@
 <li><strong>Implications:</strong> Affects rulings like shortening prayers and other travel-related jurisprudence.</li>
 </ul>
 <hr>
-<h3>7. Medical Procedures and Cosmetic Surgery</h3>
+<h3 id="s8">7. Medical Procedures and Cosmetic Surgery</h3>
 <ul>
 <li><strong>Permissibility of Surgery:</strong> Allowed to remove physical defects causing harm or psychological distress (e.g., excess skin after weight loss).</li>
 <li><strong>Distinction:</strong> Removing defects (sal'ah) is permissible; altering creation without necessity is prohibited.</li>
@@ -284,14 +128,14 @@
 <li><strong>Consultation:</strong> Seek knowledgeable scholars and medical advice before proceeding.</li>
 </ul>
 <hr>
-<h3>8. Role of Scholars and Fatwa Accessibility</h3>
+<h3 id="s9">8. Role of Scholars and Fatwa Accessibility</h3>
 <ul>
 <li><strong>Contemporary Needs:</strong> The role of hadith scholars (muhaddith) is less critical today due to established knowledge.</li>
 <li><strong>Muftis:</strong> Qualified jurists (muftis) remain essential for issuing legal rulings.</li>
 <li><strong>Online Fatwa:</strong> Communities may rely on accessible online muftis if communication is effective, fulfilling communal obligations.</li>
 </ul>
 <hr>
-<h2>Practical Action Items</h2>
+<h2 id="s10">Practical Action Items</h2>
 <ul>
 <li><strong>Agency and Revocation:</strong></li>
 <li>Principals should clearly state revocation in the agent’s presence or with witnesses.</li>
@@ -326,7 +170,7 @@
 <li>Utilize qualified online muftis if local access is limited.</li>
 </ul>
 <hr>
-<h2>Key Evidences and References</h2>
+<h2 id="s11">Key Evidences and References</h2>
 <ul>
 <li>Classical scholars such as Imam Nawawi and Al-Ghazali support revocability and immediate effect of agency dismissal.</li>
 <li>Analogies with divorce (talaq) underpin revocation rulings.</li>
@@ -335,12 +179,10 @@
 <li>Custom (‘urf) plays a crucial role in defining village boundaries and travel rulings.</li>
 </ul>
 <hr>
-<p><strong>Allah knows best.</strong></p></div>
+<p><strong>Allah knows best.</strong></p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

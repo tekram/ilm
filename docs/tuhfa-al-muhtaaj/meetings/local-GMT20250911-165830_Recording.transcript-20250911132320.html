@@ -4,217 +4,97 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Acknowledgment and Legal Testimony in Fiqh - September 11, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Acknowledgment and Legal Testimony in Fiqh - September 11, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-al-muhtaaj">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa Al-Muhtaaj</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Acknowledgment and Legal Testimony in Fiqh - September 11, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Comprehensive Summary of Islamic Jurisprudence on Confession (Iqrar), Puberty, Oaths, Testimony, and Debt Acknowledgments</a></li>
+          
+          <li><a href="#s2">1. Islamic Law on Confession (Iqrar)</a></li>
+          
+          <li class="sub"><a href="#s3">Definition and Nature</a></li>
+          
+          <li class="sub"><a href="#s4">Evidences</a></li>
+          
+          <li class="sub"><a href="#s5">Essential Conditions</a></li>
+          
+          <li class="sub"><a href="#s6">Practical Applications</a></li>
+          
+          <li class="sub"><a href="#s7">Differences of Opinion</a></li>
+          
+          <li class="sub"><a href="#s8">Key Principles</a></li>
+          
+          <li><a href="#s9">2. Confession, Testimony, and Capacity</a></li>
+          
+          <li class="sub"><a href="#s10">Validity of Confession in Minority or Insanity</a></li>
+          
+          <li class="sub"><a href="#s11">Confession vs. Sensory Evidence and Testimony</a></li>
+          
+          <li class="sub"><a href="#s12">Coercion and Free Will</a></li>
+          
+          <li class="sub"><a href="#s13">Legal Capacity and Puberty Claims</a></li>
+          
+          <li><a href="#s14">3. Puberty, Oaths, and Legal Testimonies</a></li>
+          
+          <li class="sub"><a href="#s15">Definition and Determination of Puberty (Bulugh)</a></li>
+          
+          <li class="sub"><a href="#s16">Oaths Regarding Puberty Claims</a></li>
+          
+          <li class="sub"><a href="#s17">Testimony on Age and Puberty</a></li>
+          
+          <li class="sub"><a href="#s18">Legal Status of Minors and Insolvents</a></li>
+          
+          <li><a href="#s19">4. Debt Acknowledgments (Iqrar) and Related Issues</a></li>
+          
+          <li class="sub"><a href="#s20">Acceptance of Debt Acknowledgments</a></li>
+          
+          <li class="sub"><a href="#s21">Trade vs. Non-Trade Debts</a></li>
+          
+          <li class="sub"><a href="#s22">Admissions Involving Penalties (Jinayat)</a></li>
+          
+          <li class="sub"><a href="#s23">Liability and Raqaba (Neck)</a></li>
+          
+          <li class="sub"><a href="#s24">Authorization and Incapacity</a></li>
+          
+          <li class="sub"><a href="#s25">Invalid Transactions</a></li>
+          
+          <li><a href="#s26">5. Practical Action Items</a></li>
+          
+          <li><a href="#s27">6. Key Evidences and Legal Principles</a></li>
+          
+          <li><a href="#s28">7. Scholarly Differences and Notes</a></li>
+          
+          <li><a href="#s29">8. Closing Remarks</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Acknowledgment and Legal Testimony in Fiqh - September 11, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-09-11</span>
-          <span class="meta-chip">&#128336; 16:58</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Comprehensive Summary of Islamic Jurisprudence on Confession (Iqrar), Puberty, Oaths, Testimony, and Debt Acknowledgments</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+          <h1>Acknowledgment and Legal Testimony in Fiqh</h1>
+          <time datetime="2025-09-11T16:58:30">Thursday, September 11, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Comprehensive Summary of Islamic Jurisprudence on Confession (Iqrar), Puberty, Oaths, Testimony, and Debt Acknowledgments</h2>
 <hr>
-<h2>1. Islamic Law on Confession (Iqrar)</h2>
-<h3>Definition and Nature</h3>
+<h2 id="s2">1. Islamic Law on Confession (Iqrar)</h2>
+<h3 id="s3">Definition and Nature</h3>
 <ul>
 <li><strong>Linguistic:</strong> Affirmation or proof; from root meaning "to fix or establish."</li>
 <li><strong>Legal:</strong> A private statement by a person about a right or fact concerning themselves or others.</li>
@@ -224,12 +104,12 @@
 <li><strong>Narration:</strong> General statements about observable facts.</li>
 <li><strong>Fatwa:</strong> Statements about legal rulings.</li>
 </ul>
-<h3>Evidences</h3>
+<h3 id="s4">Evidences</h3>
 <ul>
 <li>Qur'an: "Witnesses for Allah on yourselves" (An-Nisa 4:79) supports self-confession.</li>
 <li>Hadith: Example of Anis and the woman accused of adultery, where confession leads to legal consequences.</li>
 </ul>
-<h3>Essential Conditions</h3>
+<h3 id="s5">Essential Conditions</h3>
 <ul>
 <li>Four pillars:</li>
 </ul>
@@ -245,7 +125,7 @@
 <li>Confession must be <strong>voluntary and free from coercion</strong>; coercion invalidates confession.</li>
 <li>Confession made during minority or insanity is valid if later acknowledged in full capacity.</li>
 </ul>
-<h3>Practical Applications</h3>
+<h3 id="s6">Practical Applications</h3>
 <ul>
 <li>Confession by minors claiming puberty (e.g., wet dreams, menstruation) after 9 lunar years is generally accepted.</li>
 <li>Confession can establish ownership or rights (e.g., leasing, borrowing).</li>
@@ -253,13 +133,13 @@
 <li>Confession about lineage or age requires corroboration.</li>
 <li>Statements in wills (e.g., "the house is for my wife") need analysis to distinguish confession from bequest.</li>
 </ul>
-<h3>Differences of Opinion</h3>
+<h3 id="s7">Differences of Opinion</h3>
 <ul>
 <li>Some scholars require strict corroboration, especially in sensitive cases like age or lineage.</li>
 <li>Others accept confession more leniently if the confessor is trustworthy.</li>
 <li>Confession by guardians or representatives is valid for matters under their authority.</li>
 </ul>
-<h3>Key Principles</h3>
+<h3 id="s8">Key Principles</h3>
 <ul>
 <li>Confession cannot contradict clear sensory evidence or reliable testimony.</li>
 <li>Confession must be consistent and not contradict prior claims.</li>
@@ -267,58 +147,58 @@
 <li>Confession by minors, insane, or mentally impaired persons is invalid unless later acknowledged.</li>
 </ul>
 <hr>
-<h2>2. Confession, Testimony, and Capacity</h2>
-<h3>Validity of Confession in Minority or Insanity</h3>
+<h2 id="s9">2. Confession, Testimony, and Capacity</h2>
+<h3 id="s10">Validity of Confession in Minority or Insanity</h3>
 <ul>
 <li>Confession made during minority or insanity is valid if later acknowledged when sane and mature.</li>
 <li>The principle of <strong>"Speech of status" (خطاب الوضع)</strong> applies equally to all mental states once acknowledged.</li>
 </ul>
-<h3>Confession vs. Sensory Evidence and Testimony</h3>
+<h3 id="s11">Confession vs. Sensory Evidence and Testimony</h3>
 <ul>
 <li>Confession cannot override clear sensory evidence or reliable witness testimony.</li>
 <li>Example: Woman’s confession on dowry amount rejected if contradicting two witnesses.</li>
 </ul>
-<h3>Coercion and Free Will</h3>
+<h3 id="s12">Coercion and Free Will</h3>
 <ul>
 <li>Confession under coercion is invalid if coercion is proven.</li>
 <li>Voluntary confession stands unless evidence of coercion emerges.</li>
 </ul>
-<h3>Legal Capacity and Puberty Claims</h3>
+<h3 id="s13">Legal Capacity and Puberty Claims</h3>
 <ul>
 <li>Minors claiming puberty by physical signs (ejaculation, menstruation) can assert legal capacity.</li>
 <li>Age of puberty for girls is approximately 9 lunar years.</li>
 <li>Claims must be credible and supported by evidence.</li>
 </ul>
 <hr>
-<h2>3. Puberty, Oaths, and Legal Testimonies</h2>
-<h3>Definition and Determination of Puberty (Bulugh)</h3>
+<h2 id="s14">3. Puberty, Oaths, and Legal Testimonies</h2>
+<h3 id="s15">Definition and Determination of Puberty (Bulugh)</h3>
 <ul>
 <li>Puberty is approximate, not fixed to an exact day; about 15 days tolerance.</li>
 <li>Menstruation (Haydh) requires cumulative 24 hours of bleeding, possibly intermittent over 15 days.</li>
 <li>Physical signs (nocturnal emission, menstruation) are key evidence but often known only to the individual.</li>
 </ul>
-<h3>Oaths Regarding Puberty Claims</h3>
+<h3 id="s16">Oaths Regarding Puberty Claims</h3>
 <ul>
 <li>Minors claiming puberty are <strong>not required to swear an oath</strong>.</li>
 <li>If claim is true, no oath needed; if false, minor cannot swear.</li>
 <li>Oaths are accepted only if claim is contested or made after the fact (e.g., war spoils).</li>
 <li>Military commanders may reject puberty claims before war ends.</li>
 </ul>
-<h3>Testimony on Age and Puberty</h3>
+<h3 id="s17">Testimony on Age and Puberty</h3>
 <ul>
 <li>Witnesses must specify exact birth date to establish puberty.</li>
 <li>Acceptable witnesses: two men, or one man and two women; four women’s testimony also accepted but weaker.</li>
 <li>Guardianship applies to minors and insolvents; their declarations require oversight.</li>
 </ul>
-<h3>Legal Status of Minors and Insolvents</h3>
+<h3 id="s18">Legal Status of Minors and Insolvents</h3>
 <ul>
 <li>Minors and insolvents are under guardianship (Hajr).</li>
 <li>Their contracts or admissions are accepted under conditions.</li>
 <li>Criminal admissions require proof beyond confession due to severity.</li>
 </ul>
 <hr>
-<h2>4. Debt Acknowledgments (Iqrar) and Related Issues</h2>
-<h3>Acceptance of Debt Acknowledgments</h3>
+<h2 id="s19">4. Debt Acknowledgments (Iqrar) and Related Issues</h2>
+<h3 id="s20">Acceptance of Debt Acknowledgments</h3>
 <ul>
 <li>Slave’s acknowledgment binds him fully to master.</li>
 <li>Bankrupt person’s acknowledgment binds only to remaining liability.</li>
@@ -326,38 +206,38 @@
 <li>Borrowing for trade with permission is accepted and must be fulfilled from trade assets.</li>
 <li>Agents’ acknowledgments accepted only if authorized.</li>
 </ul>
-<h3>Trade vs. Non-Trade Debts</h3>
+<h3 id="s21">Trade vs. Non-Trade Debts</h3>
 <ul>
 <li>Trade debts must be acknowledged and fulfilled.</li>
 <li>Non-trade debts by slaves or agents require authorization.</li>
 <li>Master’s denial of debt invalidates acknowledgment.</li>
 </ul>
-<h3>Admissions Involving Penalties (Jinayat)</h3>
+<h3 id="s22">Admissions Involving Penalties (Jinayat)</h3>
 <ul>
 <li>Admissions of crimes (adultery, theft, drinking alcohol) accepted and lead to prescribed punishments.</li>
 <li>Slave’s admission to qisas crimes binds liability unless victim forgives.</li>
 <li>Admissions may lead to sale or redemption arrangements.</li>
 </ul>
-<h3>Liability and Raqaba (Neck)</h3>
+<h3 id="s23">Liability and Raqaba (Neck)</h3>
 <ul>
 <li>Debt or penalty attached to slave’s neck obliges master to redeem slave by paying lesser of debt or slave’s value.</li>
 <li>Excess debt beyond slave’s value is waived.</li>
 <li>Debt attached only to slave’s liability (dhimmah) does not obligate master beyond owed amount.</li>
 </ul>
-<h3>Authorization and Incapacity</h3>
+<h3 id="s24">Authorization and Incapacity</h3>
 <ul>
 <li>Agent’s acknowledgment valid only with master’s permission.</li>
 <li>Incapacitated agents’ acknowledgments are invalid.</li>
 <li>Authorization covers only lawful transactions; corrupt or forbidden sales are invalid.</li>
 </ul>
-<h3>Invalid Transactions</h3>
+<h3 id="s25">Invalid Transactions</h3>
 <ul>
 <li>Forbidden or corrupt sales are void.</li>
 <li>Authorization does not cover invalid transactions.</li>
 <li>Agents must fulfill obligations from lawful assets.</li>
 </ul>
 <hr>
-<h2>5. Practical Action Items</h2>
+<h2 id="s26">5. Practical Action Items</h2>
 <ul>
 <li>Verify confessor’s legal capacity (age, sanity, maturity) before accepting confession.</li>
 <li>Ensure confession is voluntary and free from coercion.</li>
@@ -371,7 +251,7 @@
 <li>Reject invalid or corrupt transactions; authorization does not validate them.</li>
 </ul>
 <hr>
-<h2>6. Key Evidences and Legal Principles</h2>
+<h2 id="s27">6. Key Evidences and Legal Principles</h2>
 <ul>
 <li><strong>Qur'an:</strong> "Witnesses for Allah on yourselves" (An-Nisa 4:79).</li>
 <li><strong>Hadith:</strong> Confession leading to legal consequences (e.g., adultery case).</li>
@@ -384,7 +264,7 @@
 <li><strong>Authorization (idhn):</strong> Essential for agents’ valid acknowledgments.</li>
 </ul>
 <hr>
-<h2>7. Scholarly Differences and Notes</h2>
+<h2 id="s28">7. Scholarly Differences and Notes</h2>
 <ul>
 <li>Some jurists require strict corroboration for confessions, especially in lineage and age.</li>
 <li>Others accept confession more leniently if confessor is trustworthy.</li>
@@ -393,18 +273,16 @@
 <li>The classical text <strong>"Kitab al-Iqrar"</strong> (Book of Confession), an abridgment of Imam Nawawi’s commentary on Sahih Muslim, is a key reference in Shafi’i fiqh.</li>
 </ul>
 <hr>
-<h2>8. Closing Remarks</h2>
+<h2 id="s29">8. Closing Remarks</h2>
 <ul>
 <li>The final lesson segment contained no new rulings, only salutations.</li>
 <li>Students are encouraged to study the classical texts for comprehensive understanding.</li>
 </ul>
 <hr>
-<p>This summary consolidates the core Islamic legal rulings, evidences, definitions, differences of opinion, and practical guidelines related to confession, puberty, oaths, testimony, debt acknowledgments, and related fiqh issues.</p></div>
+<p>This summary consolidates the core Islamic legal rulings, evidences, definitions, differences of opinion, and practical guidelines related to confession, puberty, oaths, testimony, debt acknowledgments, and related fiqh issues.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa Al-Muhtaaj lessons</a></footer>
   </body>
 </html>

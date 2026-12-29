@@ -4,231 +4,64 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Opening of Kitab al-Nikah & Indian Fiqh Academy's 21st Session Resolutions - August 04, 2026</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p {
-        margin: 1em 0;
-      }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li {
-        margin: 0.45em 0;
-      }
-      .summary-content strong {
-        font-weight: 600;
-        color: #1a1a1a;
-      }
-      .summary-content em {
-        color: #5d5b54;
-      }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code {
-        background: none;
-        padding: 0;
-      }
-      /* first h1/h2 shouldn't have a huge top margin */
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child {
-        margin-top: 0;
-      }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Opening of Kitab al-Nikah &amp; Indian Fiqh Academy&#39;s 21st Session Resolutions - August 04, 2026</title>
   </head>
-  <body>
+  <body class="lesson c-tuhfa-nikah-fatawa-hind">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Tuhfa: Kitab al-Nikah + Fatawa al-Hind</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Opening of Kitab al-Nikah & Indian Fiqh Academy's 21st Session Resolutions - August 04, 2026</span>
-    </header>
-
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Opening of Kitab al-Nikah & Indian Fiqh Academy's 21st Session Resolutions - August 04, 2026</h1>
-        <div class="session-meta">
-          <span class="meta-chip">📅 2026-08-04</span>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
           
-          <span class="meta-chip">🕐 15:57</span>
+          <li><a href="#s1">Overview</a></li>
           
-        </div>
-      </div>
-    </div>
+          <li><a href="#s2">Part A — Tuhfat al-Muhtaj, Kitab al-Nikah (opening)</a></li>
+          
+          <li class="sub"><a href="#s3">1. Definition of Nikah</a></li>
+          
+          <li class="sub"><a href="#s4">2. Benefits of Marriage &amp; Ownership vs. License</a></li>
+          
+          <li class="sub"><a href="#s5">3. The Five Rulings of Marriage</a></li>
+          
+          <li class="sub"><a href="#s6">Referenced scholars / texts</a></li>
+          
+          <li><a href="#s7">Part B — Indian Fiqh Academy, 21st Fiqh Symposium Resolutions</a></li>
+          
+          <li class="sub"><a href="#s8">4. Resolution 89/1/21 — Takaful (Cooperative Insurance)</a></li>
+          
+          <li class="sub"><a href="#s9">5. Resolution 90/2/21 — Marital Discord (Shiqaq) and Khula</a></li>
+          
+          <li class="sub"><a href="#s10">6. Resolution 91/3/21 — Narcotics</a></li>
+          
+          <li><a href="#s11">7. Closing Q&amp;A: Greetings (Salam) Between Men and Women</a></li>
+          
+          <li class="sub"><a href="#s12">Background / Question</a></li>
+          
+          <li class="sub"><a href="#s13">Ruling</a></li>
+          
+          <li class="sub"><a href="#s14">Referenced scholars / texts</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">كتاب النكاح</span>
+          <h1>Opening of Kitab al-Nikah &amp; Indian Fiqh Academy&#39;s 21st Session Resolutions</h1>
+          <time datetime="2026-08-04T15:57:12">Tuesday, August 4, 2026</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p>This session marks a change in the Tuesday curriculum: the class now opens</p>
 <p>the reading of <em>Tuhfat al-Muhtaj</em>'s <strong>Kitab al-Nikah</strong> (Book of Marriage),</p>
 <p>alongside continuing the Indian Fiqh Academy resolutions that have been read</p>
@@ -240,8 +73,8 @@
 <p>(Takaful insurance, marital discord/khula, and narcotics), followed by a</p>
 <p>closing Q&A on the rules of greeting (<em>salam</em>) between men and women.</p>
 <hr>
-<h2>Part A — Tuhfat al-Muhtaj, Kitab al-Nikah (opening)</h2>
-<h3>1. Definition of Nikah</h3>
+<h2 id="s2">Part A — Tuhfat al-Muhtaj, Kitab al-Nikah (opening)</h2>
+<h3 id="s3">1. Definition of Nikah</h3>
 <h4>Background / Question</h4>
 <p>What does <em>nikah</em> mean linguistically and legally, and why do jurists use</p>
 <p>this term rather than "marriage contract" (<em>'aqd al-zawaj</em>)?</p>
@@ -288,7 +121,7 @@
 <p><em>al-Ifsah 'an Ahadith al-Nikah</em>. Marriage is legislated from the time of</p>
 <p>Adam and continues even in Paradise — unlike every other contract, which</p>
 <p>ends with this worldly life.</p>
-<h3>2. Benefits of Marriage & Ownership vs. License</h3>
+<h3 id="s4">2. Benefits of Marriage & Ownership vs. License</h3>
 <h4>Background / Question</h4>
 <p>What purposes does marriage serve, and is the marriage contract a form of</p>
 <p>ownership (<em>tamlik</em>) of the wife's intimate right, or merely a license</p>
@@ -321,7 +154,7 @@
 <p>his right, not a duty — though some hold it recommended once, to satisfy</p>
 <p>her desire and to make the dower fully due (since the dower is only fully</p>
 <p>secured, rather than halved, once consummation or death occurs).</p>
-<h3>3. The Five Rulings of Marriage</h3>
+<h3 id="s5">3. The Five Rulings of Marriage</h3>
 <h4>Background / Question</h4>
 <p>Is marriage recommended, obligatory, permissible, or disliked, and under</p>
 <p>what conditions does each ruling apply?</p>
@@ -426,7 +259,7 @@
 <p>meet the threshold for recommended marriage on the literal wording of the</p>
 <p>jurists — though this was noted as a point potentially open to</p>
 <p>reasoning-by-cause (<em>ta'lil</em>) rather than mere literal transmission.</p>
-<h3>Referenced scholars / texts</h3>
+<h3 id="s6">Referenced scholars / texts</h3>
 <p>Ibn Hajar al-Haytami (author of <em>Tuhfat al-Muhtaj</em> and of *al-Ifsah 'an</p>
 <p>Ahadith al-Nikah*), al-Baijuri, Shihab al-Din al-Ramli, al-Nawawi, al-Rafi'i,</p>
 <p>Ibn al-Rif'a, al-Subki, al-Zarkashi ("<em>Bahr al-Zarkashi</em>"), al-Shirwani and</p>
@@ -434,8 +267,8 @@
 <p>main text), al-Ghazali's <em>Ihya</em>, Abu Ishaq al-Marwazi, Abu Hanifa (cited</p>
 <p>regarding contraception opinions).</p>
 <hr>
-<h2>Part B — Indian Fiqh Academy, 21st Fiqh Symposium Resolutions</h2>
-<h3>4. Resolution 89/1/21 — Takaful (Cooperative Insurance)</h3>
+<h2 id="s7">Part B — Indian Fiqh Academy, 21st Fiqh Symposium Resolutions</h2>
+<h3 id="s8">4. Resolution 89/1/21 — Takaful (Cooperative Insurance)</h3>
 <h4>Background / Question</h4>
 <p>What is the Shariah-compliant model for Takaful insurance, and what steps</p>
 <p>should the Fiqh Academy and Indian government take regarding it?</p>
@@ -470,7 +303,7 @@
 <p>the mutual pooling practiced by the Ash'ari tribe praised by the Prophet</p>
 <p>ﷺ ("They are of me and I am of them"), who would pool resources during</p>
 <p>hardship and redistribute equally.</p>
-<h3>5. Resolution 90/2/21 — Marital Discord (Shiqaq) and Khula</h3>
+<h3 id="s9">5. Resolution 90/2/21 — Marital Discord (Shiqaq) and Khula</h3>
 <h4>Background / Question</h4>
 <p>What is the Shariah view on preserving the marital bond, and what should</p>
 <p>happen when a wife wants a divorce but the marriage cannot be salvaged?</p>
@@ -519,7 +352,7 @@
 <p>judge to compel a husband into <em>khula</em> (unlike some other schools) — she</p>
 <p>would otherwise need to seek relief through a court following a</p>
 <p>different school's ruling on compulsion.</p>
-<h3>6. Resolution 91/3/21 — Narcotics</h3>
+<h3 id="s10">6. Resolution 91/3/21 — Narcotics</h3>
 <h4>Background / Question</h4>
 <p>What is the Fiqh Academy's position on alcohol versus other narcotics, and</p>
 <p>what obligations follow from that?</p>
@@ -562,13 +395,13 @@
 <p>permitted. The body is a divine gift to be safeguarded from all harm,</p>
 <p>including tobacco and its derivatives.</p>
 <hr>
-<h2>7. Closing Q&A: Greetings (Salam) Between Men and Women</h2>
-<h3>Background / Question</h3>
+<h2 id="s11">7. Closing Q&A: Greetings (Salam) Between Men and Women</h2>
+<h3 id="s12">Background / Question</h3>
 <p>If speaking to an unrelated man is permitted for a woman when there is a</p>
 <p>genuine need, does that permission extend to an initial greeting (<em>salam</em>),</p>
 <p>and how does this apply to phone calls, television appearances, and similar</p>
 <p>modern situations?</p>
-<h3>Ruling</h3>
+<h3 id="s13">Ruling</h3>
 <ul>
 <li>The governing principle is not "speech is permitted for need, so greeting</li>
 </ul>
@@ -597,17 +430,15 @@
 </ul>
 <p>related to jihad) and to <em>I'anat al-Talibin</em> for supporting textual</p>
 <p>citations on the same principle.</p>
-<h3>Referenced scholars / texts</h3>
+<h3 id="s14">Referenced scholars / texts</h3>
 <p>Al-'Allama al-Jifri (<em>Lughat al-Mustarshidin</em>), <em>Nihayat al-Zayn</em>,</p>
 <p><em>I'anat al-Talibin</em>, and the Fiqh Academy of India's 21st Fiqh Symposium</p>
 <p>proceedings (held at the Islamic University in Indore, attended by</p>
 <p>delegates from Egypt, Mauritius, the US, Canada, Britain, South Africa,</p>
-<p>and across India).</p></div>
+<p>and across India).</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Tuhfa: Kitab al-Nikah + Fatawa al-Hind lessons</a></footer>
   </body>
 </html>

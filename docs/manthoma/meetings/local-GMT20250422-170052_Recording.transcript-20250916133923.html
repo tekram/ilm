@@ -4,214 +4,108 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Make-up Fasting Patterns - April 22, 2025</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Make-up Fasting Patterns - April 22, 2025</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Make-up Fasting Patterns - April 22, 2025</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Overview</a></li>
+          
+          <li><a href="#s2">I. Make‑up fasts (taḥṣīl al‑siyām)</a></li>
+          
+          <li class="sub"><a href="#s3">Definitions / scope</a></li>
+          
+          <li class="sub"><a href="#s4">Key methodological rulings</a></li>
+          
+          <li class="sub"><a href="#s5">Representative constructive patterns</a></li>
+          
+          <li class="sub"><a href="#s6">Counts and complexity</a></li>
+          
+          <li class="sub"><a href="#s7">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s8">Practical action items</a></li>
+          
+          <li><a href="#s9">II. Bird droppings and birds in mosques — purity and excuse (ʿudhr / maʿfūn)</a></li>
+          
+          <li class="sub"><a href="#s10">Main ruling</a></li>
+          
+          <li class="sub"><a href="#s11">Conditions for the excuse (three practical conditions)</a></li>
+          
+          <li class="sub"><a href="#s12">Special cases and clarifications</a></li>
+          
+          <li class="sub"><a href="#s13">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s14">Practical action items</a></li>
+          
+          <li><a href="#s15">III. Birds in mosques (keeping, expelling, damage)</a></li>
+          
+          <li class="sub"><a href="#s16">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s17">Practical action items</a></li>
+          
+          <li><a href="#s18">IV. Street mud (ṭīn al‑shawāriʿ) and minor impurities</a></li>
+          
+          <li class="sub"><a href="#s19">Principle and definitions</a></li>
+          
+          <li class="sub"><a href="#s20">Specific rulings</a></li>
+          
+          <li class="sub"><a href="#s21">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s22">Practical action items</a></li>
+          
+          <li><a href="#s23">V. Washing new clothes and other tahāra principles</a></li>
+          
+          <li class="sub"><a href="#s24">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s25">Wet mixtures and indistinguishable impurity</a></li>
+          
+          <li class="sub"><a href="#s26">Practical action items</a></li>
+          
+          <li><a href="#s27">VI. Building/expanding a house while indebted</a></li>
+          
+          <li class="sub"><a href="#s28">Key ruling</a></li>
+          
+          <li class="sub"><a href="#s29">Definition of necessity</a></li>
+          
+          <li class="sub"><a href="#s30">Practical cautions</a></li>
+          
+          <li><a href="#s31">VII. Widespread impurity on roads and in mosques (overlap)</a></li>
+          
+          <li class="sub"><a href="#s32">Core dispute</a></li>
+          
+          <li class="sub"><a href="#s33">Practical synthesis</a></li>
+          
+          <li><a href="#s34">VIII. Evidences and authorities cited (brief)</a></li>
+          
+          <li><a href="#s35">IX. Key practical checklists</a></li>
+          
+          <li><a href="#s36">One-line practical takeaway</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Make-up Fasting Patterns - April 22, 2025</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2025-04-22</span>
-          <span class="meta-chip">&#128336; 17:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Make-up Fasting Patterns</h1>
+          <time datetime="2025-04-22T17:00:52">Tuesday, April 22, 2025</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p>Concise English summary of the Arabic fiqh lessons covering:</p>
 <ul>
 <li>Methods for scheduling make‑up fasts (taḥṣīl al‑siyām).</li>
@@ -220,19 +114,19 @@
 <li>Building or expanding a home while indebted and juridical treatment of widespread impurity on roads and in mosques.</li>
 </ul>
 <p>No Qurʾān or explicit Prophetic hadiths were quoted in the recordings; rulings are drawn from classical juristic reasoning and authorities cited in the lessons.</p>
-<h2>I. Make‑up fasts (taḥṣīl al‑siyām)</h2>
-<h3>Definitions / scope</h3>
+<h2 id="s2">I. Make‑up fasts (taḥṣīl al‑siyām)</h2>
+<h3 id="s3">Definitions / scope</h3>
 <ul>
 <li>Taḥṣīl: arranging chosen days inside a given interval to fulfill a required number of missed fasts (qada’).</li>
 <li>ṭaraf (edge): an endpoint of the span (start or end).</li>
 <li>The lesson develops combinatorial schemes to obtain 2, 3, 4, … fast days inside specified totals (examples mostly 22–30 days).</li>
 </ul>
-<h3>Key methodological rulings</h3>
+<h3 id="s4">Key methodological rulings</h3>
 <ul>
 <li>It is permissible to schedule make‑up fasts in patterned, non‑consecutive ways provided the required days are fulfilled and juristic conditions are met.</li>
 <li>Some constructive templates work only for specific total-length spans; schemes for small spans often do not extend validly to much larger totals.</li>
 </ul>
-<h3>Representative constructive patterns</h3>
+<h3 id="s5">Representative constructive patterns</h3>
 <ul>
 <li>Obtaining 2 days: examples using 5‑day spacing within 22–29 day spans (various symmetric/asymmetric placements; many admissible variants).</li>
 <li>Obtaining 3 days:</li>
@@ -240,34 +134,34 @@
 <li>Al‑Dārimī and Dahamiyya: alternative numeric recipes and extremely detailed permutations; Dahamiyya yields a very large enumeration of cases.</li>
 <li>Four days and higher were noted but treated briefly.</li>
 </ul>
-<h3>Counts and complexity</h3>
+<h3 id="s6">Counts and complexity</h3>
 <ul>
 <li>Numerous distinct admissible schedules: examples given (counts such as 105, 126, 210, 350, 600, 3,003 across ranges). Full tabulation referenced in the instructor’s Mukhtasar.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s7">Differences of opinion</h3>
 <ul>
 <li>Majority (jumhūr) vs Dahamiyya vs al‑Dārimī: differ in construction methods, minimal totals required, and extent of enumerations.</li>
 <li>Some schemes are invertible (can be mirrored from either end); others are asymmetric.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s8">Practical action items</h3>
 <ul>
 <li>For ordinary cases use simple, transparent patterns (e.g., choose two spaced days within the permitted span) or the majority doubling method for three consecutive days.</li>
 <li>Consult the instructor’s Mukhtasar or a jurist for complex spans and for applying schemes that only function for specific totals.</li>
 <li>Do not apply small‑span constructions beyond their valid ranges (e.g., >29 days when teacher warned they fail).</li>
 <li>When in doubt, consult a qualified jurist.</li>
 </ul>
-<h2>II. Bird droppings and birds in mosques — purity and excuse (ʿudhr / maʿfūn)</h2>
-<h3>Main ruling</h3>
+<h2 id="s9">II. Bird droppings and birds in mosques — purity and excuse (ʿudhr / maʿfūn)</h2>
+<h3 id="s10">Main ruling</h3>
 <ul>
 <li>Classical authorities (notably al‑Nawawī, Ibn Daqīq al‑ʿĪd, Abu Isḥāq al‑Shīrāzī) permit an excuse for bird droppings in mosques: worshippers are not required to avoid every spot or continuously remove droppings when avoidance/cleaning is impracticable because birds repeatedly soil the same places. This is the preferred position cited by the instructor.</li>
 </ul>
-<h3>Conditions for the excuse (three practical conditions)</h3>
+<h3 id="s11">Conditions for the excuse (three practical conditions)</h3>
 <ul>
 <li>1) Not deliberate: one must not intentionally step on the impurity.</li>
 <li>2) No wetness involved: if the droppings or the worshipper’s clothes/feet are wet, the excuse commonly does not apply (Ibn Ḥajar emphasizes wetness negates the excuse).</li>
 <li>3) Genuine difficulty/unavoidability: the impurity must be widespread or such that normal worship would be impracticable unless excused.</li>
 </ul>
-<h3>Special cases and clarifications</h3>
+<h3 id="s12">Special cases and clarifications</h3>
 <ul>
 <li>Tawaf: same conditions apply — stepping deliberately on droppings during tawaf invalidates the excuse.</li>
 <li>Wet cleaning by others (e.g., wet‑wiping then re‑drying) may remove the state of excuse if it changes the impurity’s condition.</li>
@@ -278,12 +172,12 @@
 <li>Small blood (from squeezing a pustule) or minor insect secretions may be excused in necessity or hardship.</li>
 <li>Venom: treated as impure if known to be venomous; if uncertain, one may assume purity.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s13">Differences of opinion</h3>
 <ul>
 <li>Majority (al‑Nawawī et al.) allow the concession; Ibn Ḥajar and others emphasize stricter treatment regarding wetness and identifiable impurities.</li>
 <li>Some infer pigeons’ excretions are pure from permissibility of keeping pigeons; others reject that inference and see permissibility as concession, not proof of ritual purity.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s14">Practical action items</h3>
 <ul>
 <li>Do not deliberately step on bird droppings; avoid known wet contamination.</li>
 <li>If Mosque is widely soiled and avoidance is impractical, you may pray without obsessively avoiding each spot; prefer a clean side if the mosque clearly divides into clean and soiled areas and moving is easy.</li>
@@ -291,8 +185,8 @@
 <li>In private property, remove avoidable impurities; do not keep birds in cages that soil the home without cleaning.</li>
 <li>If an issue (e.g., killing a bird in the Haram) arises, consult a local scholar for fidya/compensation specifics.</li>
 </ul>
-<h2>III. Birds in mosques (keeping, expelling, damage)</h2>
-<h3>Key rulings</h3>
+<h2 id="s15">III. Birds in mosques (keeping, expelling, damage)</h2>
+<h3 id="s16">Key rulings</h3>
 <ul>
 <li>Leaving birds that nest or alight in a mosque is generally permitted; one need not expel them unless they cause real harm.</li>
 <li>Deliberately bringing birds into a mosque to keep them there is impermissible.</li>
@@ -300,21 +194,21 @@
 <li>Killing birds in the Haram is strongly condemned; classical reports prescribe expiation (traditionally a sacrificial animal), consult a scholar for current application.</li>
 <li>Consensus reported permitting pigeons to remain in mosques; this permissibility is treated as a concession, not necessarily proof their excrements are ritually pure.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s17">Practical action items</h3>
 <ul>
 <li>Prefer the clean section of a mosque when available and easily accessible.</li>
 <li>Avoid intentionally bringing birds into mosques.</li>
 <li>Clean excused impurities when feasible; remove nesting birds only to prevent serious damage.</li>
 <li>Seek local scholarly guidance on serious violations (harm or killing in Haram).</li>
 </ul>
-<h2>IV. Street mud (ṭīn al‑shawāriʿ) and minor impurities</h2>
-<h3>Principle and definitions</h3>
+<h2 id="s18">IV. Street mud (ṭīn al‑shawāriʿ) and minor impurities</h2>
+<h3 id="s19">Principle and definitions</h3>
 <ul>
 <li>General legal presumption: default is purity (al‑asl ʿadam al‑najāsa). Small, unavoidable traces of street mud (mixed with unknown impurities) are often excused.</li>
 <li>Qalīl (small) vs kathīr (abundant): small amounts commonly excused; abundant/certain impurity is not excused.</li>
 <li>Istihlāk (absorption/dilution): when impurity is so mixed or indistinguishable, many jurists excuse it.</li>
 </ul>
-<h3>Specific rulings</h3>
+<h3 id="s20">Specific rulings</h3>
 <ul>
 <li>Small, unavoidable splashes of mud (including in busy public places) are generally pardoned for prayer/tawāf, provided:</li>
 <li>The amount is small and not due to negligence.</li>
@@ -323,12 +217,12 @@
 <li>Flowing water/drain run‑off: if it removes or dilutes impurity, the result may be treated as pure unless one knows it is sewage.</li>
 <li>Private rooms and homes: no broad pardon — visible impurities must be removed.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s21">Differences of opinion</h3>
 <ul>
 <li>Some jurists (incl. Maliki tendencies, al‑Ramli citations) allow broader pardon for widely spread impurity on roads and public places.</li>
 <li>Others (e.g., cautious readings of Ibn Ḥajar and al‑Nawawī) do not excuse actual visible impurities even if widespread.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s22">Practical action items</h3>
 <ul>
 <li>Shake off/dust clothes before entering a mosque; if contamination is small and unavoidable, you may rely on pardon.</li>
 <li>Do not bring obviously impure garments into a mosque.</li>
@@ -336,59 +230,59 @@
 <li>Treat drain/runoff as pure unless impurity is certain.</li>
 <li>In private homes, always clean visible impurities; use a small prayer mat in uncertain settings.</li>
 </ul>
-<h2>V. Washing new clothes and other tahāra principles</h2>
-<h3>Key rulings</h3>
+<h2 id="s23">V. Washing new clothes and other tahāra principles</h2>
+<h3 id="s24">Key rulings</h3>
 <ul>
 <li>Garments are presumed pure by default. Washing a new garment is recommended (mustahabb) if there is a reasonable possibility of impurity; washing merely from unfounded suspicion is blameworthy (waswasa).</li>
 <li>The exemption from removing small street impurities does not apply when contamination results from one’s negligence, a fall from above, or other culpable causes.</li>
 <li>Seasonal clothing differences do not change the rule of exemption; hardship considerations apply regardless of season.</li>
 </ul>
-<h3>Wet mixtures and indistinguishable impurity</h3>
+<h3 id="s25">Wet mixtures and indistinguishable impurity</h3>
 <ul>
 <li>If a heavy impurity mixes into mud/water and becomes indistinguishable, many jurists excuse it; if the impurity remains identifiable, treat it as najāsa and remove it.</li>
 </ul>
-<h3>Practical action items</h3>
+<h3 id="s26">Practical action items</h3>
 <ul>
 <li>Wash new garments when there is reasonable ground to suspect contamination.</li>
 <li>Avoid scrupulous, obsessive checking of every water source or every garment absent real reason.</li>
 <li>When in doubt, rely on the presumption of purity unless certainty of impurity exists; consult your usual school or local scholar for concrete cases.</li>
 </ul>
-<h2>VI. Building/expanding a house while indebted</h2>
-<h3>Key ruling</h3>
+<h2 id="s27">VI. Building/expanding a house while indebted</h2>
+<h3 id="s28">Key ruling</h3>
 <ul>
 <li>A debtor should not build or expand a house while creditors are entitled to immediate payment unless:</li>
 <li>The creditors have consented to a postponement, or</li>
 <li>A real necessity exists (e.g., family faces eviction or exposure to serious harm).</li>
 </ul>
-<h3>Definition of necessity</h3>
+<h3 id="s29">Definition of necessity</h3>
 <ul>
 <li>Necessity justifying delay: genuine risk of severe harm or being forced to sleep in the street. Mere need for more space or crowding is not sufficient.</li>
 </ul>
-<h3>Practical cautions</h3>
+<h3 id="s30">Practical cautions</h3>
 <ul>
 <li>Prioritize repaying others’ money; avoid spending on non‑essentials when debtors are demanding payment.</li>
 <li>If in true necessity, borrowing to secure shelter is permitted; otherwise, defer non‑urgent expansion.</li>
 </ul>
-<h2>VII. Widespread impurity on roads and in mosques (overlap)</h2>
-<h3>Core dispute</h3>
+<h2 id="s31">VII. Widespread impurity on roads and in mosques (overlap)</h2>
+<h3 id="s32">Core dispute</h3>
 <ul>
 <li>Whether pervasive impurity in public spaces or mosques grants a general pardon for worshipers.</li>
 <li>Two poles:</li>
 <li>Lenient: widespread impurity may be pardoned due to hardship and impracticability (used for busy roads and some public spaces).</li>
 <li>Strict: actual identifiable impurity (ʿayn al‑najāsa) is not pardoned even if widespread; removal is required when certain.</li>
 </ul>
-<h3>Practical synthesis</h3>
+<h3 id="s33">Practical synthesis</h3>
 <ul>
 <li>If impurity is certain and identifiable where you must touch or prostrate, do not pray there unless you can prevent contact.</li>
 <li>If impurity is merely probable or the contamination is small/indistinguishable and unavoidable, many jurists allow proceeding with prayer.</li>
 <li>Carrying a small prayer mat or cloth is recommended when praying in uncertain environments.</li>
 </ul>
-<h2>VIII. Evidences and authorities cited (brief)</h2>
+<h2 id="s34">VIII. Evidences and authorities cited (brief)</h2>
 <ul>
 <li>Authorities mentioned: al‑Nawawī, Ibn Ḥajar, Ibn Daqīq al‑ʿĪd, Abu Isḥāq al‑Shīrāzī (al‑Tadhkira), al‑Ramli, Dahamiyya, al‑Dārimī, the majority (jumhūr), Rushidi, Shubra Milsi (via ʿAbd al‑Hamid).</li>
 <li>The lesson relies on juristic precedent, analogical reasoning, and reports of Companions’ practice (e.g., fidya for killing a pigeon in the Haram). No explicit Qurʾān or hadith texts were cited in the recording.</li>
 </ul>
-<h2>IX. Key practical checklists</h2>
+<h2 id="s35">IX. Key practical checklists</h2>
 <ul>
 <li>Make‑up fasts:</li>
 <li>Use simple patterns for small, common cases; consult Mukhtasar/instructor for complex spans.</li>
@@ -420,13 +314,11 @@
 <li>Debt and housing:</li>
 <li>Do not build/expand while creditors may demand payment; only when creditors agree or real necessity exists.</li>
 </ul>
-<h2>One-line practical takeaway</h2>
-<p>Classical jurists balance ritual purity requirements with practical hardship: small, unavoidable traces (street mud, recurrent bird droppings) can be pardoned under conditions (no deliberate contact, no wetness, genuine unavoidability), but identifiable or avoidable impurities (dog/pig excretions, definite faeces, known sewage) require cleansing and should be treated strictly; consult your regular madhhab authority for borderline cases.</p></div>
+<h2 id="s36">One-line practical takeaway</h2>
+<p>Classical jurists balance ritual purity requirements with practical hardship: small, unavoidable traces (street mud, recurrent bird droppings) can be pardoned under conditions (no deliberate contact, no wetness, genuine unavoidability), but identifiable or avoidable impurities (dog/pig excretions, definite faeces, known sewage) require cleansing and should be treated strictly; consult your regular madhhab authority for borderline cases.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

@@ -4,219 +4,116 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Islamic Learning Materials</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Hero ── */
-      .hero {
-        background: #0a1530;
-        color: #ffffff;
-        padding: 64px 32px 72px;
-        text-align: center;
-      }
-      .hero-eyebrow {
-        display: inline-block;
-        font-size: 11px;
-        font-weight: 600;
-        letter-spacing: 1.2px;
-        text-transform: uppercase;
-        color: #a4a0c8;
-        margin-bottom: 20px;
-      }
-      .hero h1 {
-        font-size: clamp(32px, 5vw, 52px);
-        font-weight: 600;
-        line-height: 1.1;
-        letter-spacing: -1px;
-        color: #ffffff;
-        margin-bottom: 16px;
-      }
-      .hero p {
-        font-size: 18px;
-        font-weight: 400;
-        line-height: 1.5;
-        color: #a4a0c8;
-        max-width: 520px;
-        margin: 0 auto;
-      }
-
-      /* ── Layout ── */
-      .container {
-        max-width: 900px;
-        margin: 0 auto;
-        padding: 0 32px;
-      }
-
-      /* ── Section ── */
-      .section {
-        padding: 56px 0 72px;
-      }
-      .section-label {
-        font-size: 11px;
-        font-weight: 600;
-        letter-spacing: 1.2px;
-        text-transform: uppercase;
-        color: #787671;
-        margin-bottom: 28px;
-      }
-
-      /* ── Type Cards ── */
-      .type-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-        gap: 16px;
-      }
-
-      .type-card {
-        background: #ffffff;
-        border: 1px solid #e5e3df;
-        border-radius: 12px;
-        padding: 28px 28px 24px;
-        text-decoration: none;
-        color: inherit;
-        display: block;
-        transition: box-shadow 0.15s ease, border-color 0.15s ease;
-        position: relative;
-        overflow: hidden;
-      }
-      .type-card::before {
-        content: '';
-        position: absolute;
-        top: 0; left: 0; right: 0;
-        height: 4px;
-        border-radius: 12px 12px 0 0;
-      }
-      .type-card:hover {
-        box-shadow: rgba(15, 15, 15, 0.08) 0px 4px 12px;
-        border-color: #c8c4be;
-        text-decoration: none;
-      }
-
-      /* per-type accent stripes */
-      .type-card--lavender::before { background: #7b3ff2; }
-      .type-card--mint::before     { background: #1aae39; }
-      .type-card--sky::before      { background: #2a9d99; }
-      .type-card--peach::before    { background: #dd5b00; }
-
-      .type-card--lavender { background: #f4f0fc; }
-      .type-card--mint     { background: #f0faf3; }
-      .type-card--sky      { background: #edf6fa; }
-      .type-card--peach    { background: #fff3eb; }
-
-      .type-card-icon {
-        font-size: 24px;
-        margin-bottom: 14px;
-        display: block;
-      }
-      .type-card h2 {
-        font-size: 18px;
-        font-weight: 600;
-        line-height: 1.3;
-        color: #1a1a1a;
-        margin-bottom: 8px;
-      }
-      .type-card p {
-        font-size: 14px;
-        color: #5d5b54;
-        line-height: 1.5;
-        margin-bottom: 20px;
-      }
-      .type-card-link {
-        display: inline-flex;
-        align-items: center;
-        gap: 6px;
-        font-size: 13px;
-        font-weight: 500;
-        color: #5645d4;
-      }
-      .type-card-link::after {
-        content: '→';
-        transition: transform 0.15s ease;
-      }
-      .type-card:hover .type-card-link::after {
-        transform: translateX(3px);
-      }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="assets/site.css" rel="stylesheet" />
+    <script src="assets/site.js" defer></script>
+    <title>Islamic Learning Materials</title>
   </head>
-  <body>
+  <body class="home">
+    <main class="wrap">
+      <header class="intro">
+        <h1>Islamic Learning Materials</h1>
+        <p>Written notes from weekly fiqh classes: the text that was read, the rulings discussed, and the questions students asked.</p>
+      </header>
 
-    <div class="hero">
-      <span class="hero-eyebrow">Islamic Studies</span>
-      <h1>Islamic Learning Materials</h1>
-      <p>Summaries and transcripts from various Islamic studies lessons</p>
-    </div>
+      <ul class="shelf">
+        
+        
+        <li class="book c-tuhfa-al-muhtaaj">
+          <a href="tuhfa-al-muhtaaj/index.html">
+            <span class="cover" aria-hidden="true"><span lang="ar" dir="rtl">تحفة المحتاج</span></span>
+            <span class="book-name">Tuhfa Al-Muhtaaj</span>
+          </a>
+          <p>43 lessons, latest December 2026</p>
+        </li>
+        
+        
+        <li class="book c-manthoma">
+          <a href="manthoma/index.html">
+            <span class="cover" aria-hidden="true"><span lang="ar" dir="rtl">المنظومة</span></span>
+            <span class="book-name">Manthoma</span>
+          </a>
+          <p>29 lessons, latest September 2025</p>
+        </li>
+        
+        
+        <li class="book c-majma-al-fatawa-bilhind">
+          <a href="majma-al-fatawa-bilhind/index.html">
+            <span class="cover" aria-hidden="true"><span lang="ar" dir="rtl">مجمع الفتاوى بالهند</span></span>
+            <span class="book-name">Majma Al-Fatawa Bilhind</span>
+          </a>
+          <p>13 lessons, latest July 2026</p>
+        </li>
+        
+        
+        <li class="book c-tuhfa-nikah-fatawa-hind">
+          <a href="tuhfa-nikah-fatawa-hind/index.html">
+            <span class="cover" aria-hidden="true"><span lang="ar" dir="rtl">كتاب النكاح</span></span>
+            <span class="book-name">Tuhfa: Kitab al-Nikah + Fatawa al-Hind</span>
+          </a>
+          <p>22 lessons, latest December 2026</p>
+        </li>
+        
+      </ul>
 
-    <div class="container">
-      <div class="section">
-        <p class="section-label">Study Circles</p>
-        <div class="type-grid">
+      
+      <section class="latest">
+        <h2>Latest lessons</h2>
+        <ul class="lessons">
           
           
+          <li class="c-tuhfa-nikah-fatawa-hind">
+            <a href="tuhfa-nikah-fatawa-hind/meetings/local-GMT20261229-155836_Recording.transcript-20261229122032.html">
+              <time datetime="2026-12-29">Tue 29 Dec</time>
+              <span class="lesson-title">Freedwomen, the Ruler as Guardian &amp; Wrongful Refusal (Tuhfa)<span class="second">Fatawa al-Hindi: Animal Rights</span></span>
+            </a>
+          </li>
           
           
-          
-          <a href="tuhfa-al-muhtaaj/index.html" class="type-card type-card--lavender">
-            <span class="type-card-icon">📖</span>
-            <h2>Tuhfa Al-Muhtaaj</h2>
-            <p>Islamic jurisprudence lessons from Tuhfa Al-Muhtaaj</p>
-            <span class="type-card-link">View sessions</span>
-          </a>
-          
+          <li class="c-tuhfa-al-muhtaaj">
+            <a href="tuhfa-al-muhtaaj/meetings/local-GMT20261224-150048_Recording.transcript-20261229091502.html">
+              <time datetime="2026-12-24">Thu 24 Dec</time>
+              <span class="lesson-title">Kitab al-Waqf: Trailing Conditions, Guests &amp; Paid Posts (Tuhfa)<span class="second">Fiqh Academy: Zakat on Shares</span></span>
+            </a>
+          </li>
           
           
-          <a href="manthoma/index.html" class="type-card type-card--mint">
-            <span class="type-card-icon">🌿</span>
-            <h2>Manthoma</h2>
-            <p>Manthoma lessons</p>
-            <span class="type-card-link">View sessions</span>
-          </a>
+          <li class="c-tuhfa-nikah-fatawa-hind">
+            <a href="tuhfa-nikah-fatawa-hind/meetings/local-GMT20261222-160037_Recording.transcript-20261229091455.html">
+              <time datetime="2026-12-22">Tue 22 Dec</time>
+              <span class="lesson-title">Permission of the Bride &amp; Order of Guardians (Tuhfa)<span class="second">Ihram via Jeddah Q&amp;A</span></span>
+            </a>
+          </li>
           
           
-          
-          <a href="majma-al-fatawa-bilhind/index.html" class="type-card type-card--sky">
-            <span class="type-card-icon">🕌</span>
-            <h2>Majma Al-Fatawa Bilhind</h2>
-            <p>Majma Al-Fatawa Bilhind sessions</p>
-            <span class="type-card-link">View sessions</span>
-          </a>
-          
+          <li class="c-tuhfa-al-muhtaaj">
+            <a href="tuhfa-al-muhtaaj/meetings/local-GMT20261217-150056_Recording.transcript-20261217110113.html">
+              <time datetime="2026-12-17">Thu 17 Dec</time>
+              <span class="lesson-title">Kitab al-Waqf: Wording Rulings, &#39;Children&#39; &amp; &#39;Descendants&#39; (Tuhfa)<span class="second">Fiqh Academy: Zakat &amp; the Islamic Solidarity Fund</span></span>
+            </a>
+          </li>
           
           
-          <a href="tuhfa-nikah-fatawa-hind/index.html" class="type-card type-card--peach">
-            <span class="type-card-icon">✨</span>
-            <h2>Tuhfa: Kitab al-Nikah + Fatawa al-Hind</h2>
-            <p>Tuesday lessons: Tuhfat al-Muhtaj, Kitab al-Nikah, and Fatawa al-Hind</p>
-            <span class="type-card-link">View sessions</span>
-          </a>
+          <li class="c-tuhfa-nikah-fatawa-hind">
+            <a href="tuhfa-nikah-fatawa-hind/meetings/local-GMT20261215_Text.transcript-20261217100152.html">
+              <time datetime="2026-12-15">Tue 15 Dec</time>
+              <span class="lesson-title">Marrying the Virgin &amp; Previously Married Woman: Conditions of Compulsion (Tuhfa)<span class="second">Real Estate Sales Resolutions (Fatawa al-Hindi)</span></span>
+            </a>
+          </li>
           
-        </div>
-      </div>
-    </div>
-
-    <footer>
-      Islamic Learning Materials &mdash; lesson notes &amp; summaries
-    </footer>
-
+          
+          <li class="c-tuhfa-al-muhtaaj">
+            <a href="tuhfa-al-muhtaaj/meetings/local-GMT20261210-145742_Recording.transcript-20261217101423.html">
+              <time datetime="2026-12-10">Thu 10 Dec</time>
+              <span class="lesson-title">Kitab al-Waqf: Restricted Waqf &amp; Successive Beneficiaries (Tuhfa)<span class="second">Fiqh Academy: Organ Transplantation</span></span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+    </main>
   </body>
 </html>

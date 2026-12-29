@@ -4,621 +4,479 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Tuhfa Al-Muhtaaj – Sessions</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current { color: #d0ccf0; font-size: 14px; font-weight: 500; }
-
-      /* ── Hero ── */
-      .hero {
-        background: #0a1530;
-        color: #ffffff;
-        padding: 36px 32px 48px;
-      }
-      .hero-inner {
-        max-width: 860px;
-        margin: 0 auto;
-      }
-      .hero h1 {
-        font-size: clamp(24px, 4vw, 36px);
-        font-weight: 600;
-        line-height: 1.15;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 10px;
-      }
-      .hero p {
-        font-size: 15px;
-        color: #a4a0c8;
-        line-height: 1.5;
-      }
-
-      /* ── Container ── */
-      .container {
-        max-width: 860px;
-        margin: 0 auto;
-        padding: 40px 32px 72px;
-      }
-
-      /* ── Sessions ── */
-      .sessions-label {
-        font-size: 11px;
-        font-weight: 600;
-        letter-spacing: 1.2px;
-        text-transform: uppercase;
-        color: #787671;
-        margin-bottom: 20px;
-      }
-
-      .session-list {
-        list-style: none;
-        display: flex;
-        flex-direction: column;
-        gap: 8px;
-      }
-
-      .session-item {
-        background: #ffffff;
-        border: 1px solid #e5e3df;
-        border-radius: 10px;
-        transition: box-shadow 0.12s ease, border-color 0.12s ease;
-      }
-      .session-item:hover {
-        box-shadow: rgba(15, 15, 15, 0.06) 0px 3px 10px;
-        border-color: #c8c4be;
-      }
-
-      .session-link {
-        display: flex;
-        align-items: center;
-        justify-content: space-between;
-        gap: 16px;
-        padding: 16px 20px;
-        text-decoration: none;
-        color: inherit;
-      }
-
-      .session-title {
-        font-size: 15px;
-        font-weight: 500;
-        color: #1a1a1a;
-        flex: 1;
-        min-width: 0;
-      }
-
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 10px;
-        flex-shrink: 0;
-      }
-      .session-date {
-        font-size: 13px;
-        color: #787671;
-        white-space: nowrap;
-        font-variant-numeric: tabular-nums;
-      }
-      .session-arrow {
-        font-size: 14px;
-        color: #c8c4be;
-        transition: transform 0.12s ease, color 0.12s ease;
-      }
-      .session-item:hover .session-arrow {
-        transform: translateX(3px);
-        color: #5645d4;
-      }
-
-      .empty-state {
-        padding: 48px 0;
-        text-align: center;
-        color: #a4a097;
-        font-size: 15px;
-      }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .hero, .site-header { padding-left: 20px; padding-right: 20px; }
-        .container { padding-left: 20px; padding-right: 20px; }
-        .session-link { padding: 14px 16px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../assets/site.css" rel="stylesheet" />
+    <script src="../assets/site.js" defer></script>
+    <title>Tuhfa Al-Muhtaaj – Lessons</title>
   </head>
-  <body>
-
-    <header class="site-header">
-      <a href="../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <span class="current">Tuhfa Al-Muhtaaj</span>
+  <body class="c-tuhfa-al-muhtaaj">
+    <header class="band">
+      <div class="wrap">
+        <nav aria-label="Breadcrumb"><a href="../index.html">All classes</a></nav>
+        <div class="band-title">
+          <div>
+            <h1>Tuhfa Al-Muhtaaj</h1>
+            <p>Islamic jurisprudence lessons from Tuhfa Al-Muhtaaj</p>
+          </div>
+          <span class="band-arabic" lang="ar" dir="rtl">تحفة المحتاج</span>
+        </div>
+      </div>
     </header>
 
-    <div class="hero">
-      <div class="hero-inner">
-        <h1>Tuhfa Al-Muhtaaj</h1>
-        <p>Islamic jurisprudence lessons from Tuhfa Al-Muhtaaj</p>
+    <main class="wrap">
+      
+      <div class="find" hidden>
+        <label for="find">Find a lesson</label>
+        <input id="find" type="search" placeholder="Topic, book or month" autocomplete="off" />
+        <output for="find">43 lessons</output>
       </div>
-    </div>
-
-    <div class="container">
-      <p class="sessions-label">
-        43 sessions
-      </p>
-
-      <ul class="session-list">
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261224-150048_Recording.transcript-20261229091502.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Trailing Conditions, Guests & Paid Posts (Tuhfa) + Fiqh Academy: Zakat on Shares - December 24, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-12-24</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261217-150056_Recording.transcript-20261217110113.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Wording Rulings, 'Children' & 'Descendants' (Tuhfa) + Fiqh Academy: Zakat & the Islamic Solidarity Fund - December 17, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-12-17</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261210-145742_Recording.transcript-20261217101423.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Restricted Waqf & Successive Beneficiaries (Tuhfa) + Fiqh Academy: Organ Transplantation - December 10, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-12-10</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261203-170028_Recording.transcript-20261208095205.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Conditions of Waqf (Tuhfa) + Fiqh Academy: Scientific Projects & Recommendations - December 3, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-12-03</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261112-160013_Recording.transcript-20261117094717.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Wording & Acceptance (Tuhfa) + Fiqh Academy: Attending Sinful Gatherings & Crescent Sighting - November 12, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-11-12</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261029-160043_Recording.transcript-20261117094707.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Beneficiary Categories & Waqf by Deed or Act (Tuhfa) + Fiqh Academy: Mosque Weddings, Churches & Handshakes - October 29, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-10-29</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261022-155527_Recording.transcript-20261029094143.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Waqf on Oneself & Sinful Purposes (Tuhfa) + Fiqh Academy: Mosque Sale, Cemeteries & Alcohol in Medicine - October 22, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-10-22</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261015-155507_Recording.transcript-20261015140019.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Beneficiary Conditions (Tuhfa) + Fiqh Academy: Muqarada Bonds & Muslim Woman Marrying a Non-Muslim - October 15, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-10-15</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20261001-160122_Recording.transcript-20261005151803.html" class="session-link">
-            <span class="session-title">Kitab al-Waqf: Waqif & Endowed Property (Tuhfa) + Fiqh Academy: Resuscitation Devices - October 1, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-10-01</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260924-160020_Recording.transcript-20261005151755.html" class="session-link">
-            <span class="session-title">Ihya al-Mawat: Public Water & Irrigation Rights (Tuhfa) + Fiqh Academy: Zakat Funds & IVF - September 24, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-09-24</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260917-160020_Recording.transcript-20260922204914.html" class="session-link">
-            <span class="session-title">Ihya al-Mawat: Apparent & Hidden Minerals (Tuhfa) + Fiqh Academy Resolutions - September 17, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-09-17</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260910-160027_Recording.transcript-20260917100357.html" class="session-link">
-            <span class="session-title">Prayer Spot Rights, Religious Institutions & Waqf Custom - Sep 10, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-09-10</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260903-160058_Recording.transcript-20260908142355.html" class="session-link">
-            <span class="session-title">Claiming a Mosque Spot, Milk Banks & Islamic Insurance - September 03, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-09-03</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260827-160023_Recording.transcript-20260908142349.html" class="session-link">
-            <span class="session-title">Rights of the Public Street, Qadianis & Test-Tube Babies - August 27, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-08-27</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260820-155947_Recording.transcript-20260820203532.html" class="session-link">
-            <span class="session-title">Iḥyā' al-Mawāt (Land Reclamation), Ḥimā & Zakat on Debts and Rented Property - August 20, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-08-20</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260813-155956_Recording.transcript-20260813174930.html" class="session-link">
-            <span class="session-title">Well and House Easements (Ḥarīm) & Intro to the International Islamic Fiqh Academy - August 13, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-08-13</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260806-160034_Recording.transcript-20260813084440.html" class="session-link">
-            <span class="session-title">Kitab Ihya al-Mawat: Land Reclamation Rules & Opening the International Fiqh Academy Compendium - August 06, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-08-06</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260730-155857_Recording.transcript-20260730134033.html" class="session-link">
-            <span class="session-title">Hired Animals That Flee, Lease Transfers & Traffic Accident Liability - July 30, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-07-30</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260716-160021_Recording.transcript-20260716140759.html" class="session-link">
-            <span class="session-title">Kitāb al-Ijāra: Post-Lease Obligations, Overloaded Cargo, Tailor Disputes & Wages for Teaching — July 16, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-07-16</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260625-160054_Recording.transcript-20260625224602.html" class="session-link">
-            <span class="session-title">Ijāra for Nursing & Childcare, Physician Liability, Landlord Duties & Talfīq Q&A — June 25, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-06-25</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260618-160147_Recording.transcript-20260625170224.html" class="session-link">
-            <span class="session-title">Ijāra for Worship Acts: Jihad, Prayer Leadership, Quran Recitation & The Prophet's Grave — June 18, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-06-18</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260521-155816_Recording.transcript-20260521180400.html" class="session-link">
-            <span class="session-title">Ijarah of Land and Mounts: Use-Specification, Carried Loads & Trespass on Property - May 21, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-05-21</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260514-160050_Recording.transcript-20260514173759.html" class="session-link">
-            <span class="session-title">Ijarah: Bathhouse Fees, Time vs. Work Pricing & Teaching Quran - May 14, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-05-14</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260507-160114_Recording.transcript-20260514152925.html" class="session-link">
-            <span class="session-title">Ijarah: Conditions for Valid Benefits, Future Leases & Promoting Zionist Brands - May 07, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-05-07</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260430-160019_Recording.transcript-20260430160019.html" class="session-link">
-            <span class="session-title">Kitab al-Ijarah: Foundations, Contract Forms, and Wage Conditions - April 30, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-04-30</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260423-160027_Recording.transcript-20260423160027.html" class="session-link">
-            <span class="session-title">Musaqat Rulings, Commercial Incentives, and Miscellaneous Fiqh Questions - April 23, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-04-23</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20260402-160412_Recording.transcript-20260402160412.html" class="session-link">
-            <span class="session-title">Musaqat: Conditions, Obligations & Rulings on Irrigation Contracts - April 02, 2026</span>
-            <span class="session-meta">
-              <span class="session-date">2026-04-02</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250911-165830_Recording.transcript-20250911132320.html" class="session-link">
-            <span class="session-title">Acknowledgment and Legal Testimony in Fiqh - September 11, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-09-11</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250904-170151_Recording.transcript-20250910084433.html" class="session-link">
-            <span class="session-title">Agency and Trustee Responsibilities in Transact... - September 04, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-09-04</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250902-170026_Recording.transcript-20250909112119.html" class="session-link">
-            <span class="session-title">## Sale of Land with Trees and Water Rights - September 02, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-09-02</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250828-170039_Recording.transcript-20250910084439.html" class="session-link">
-            <span class="session-title">Agency (Wakala) Rules and Termination - August 28, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-08-28</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250821-153232_Recording.transcript-20250910084444.html" class="session-link">
-            <span class="session-title">## Agency and Trustee Liability in Islamic Law - August 21, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-08-21</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250814-170158_Recording.transcript-20250910084455.html" class="session-link">
-            <span class="session-title">## Agency and Power of Attorney Rules - August 14, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-08-14</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250807-170050_Recording.transcript-20250918100201.html" class="session-link">
-            <span class="session-title">Agency and Sale Rules - August 07, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-08-07</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250731-165943_Recording.transcript-20250918100206.html" class="session-link">
-            <span class="session-title">Agency in Contracts - July 31, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-31</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250724-170027_Recording.transcript-20250918100211.html" class="session-link">
-            <span class="session-title">Rules of Agency - July 24, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-24</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250717-170015_Recording.transcript-20250918100217.html" class="session-link">
-            <span class="session-title">Agency and Representation - July 17, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-17</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250710-170017_Recording.transcript-20250918100223.html" class="session-link">
-            <span class="session-title">Commercial Partnership Rules - July 10, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-10</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250703-170021_Recording.transcript-20250910084428.html" class="session-link">
-            <span class="session-title">Partnership in Islamic Law - July 03, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-07-03</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250626-170028_Recording.transcript-20250910084526.html" class="session-link">
-            <span class="session-title">Guarantee and Suretyship Formulations - June 26, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-06-26</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250619-165814_Recording.transcript-20250910084518.html" class="session-link">
-            <span class="session-title">Suretyship and Guarantee in Islamic Law - June 19, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-06-19</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250612-170429_Recording.transcript-20250910084513.html" class="session-link">
-            <span class="session-title">Contractual Guarantees and Obligations in Sales - June 12, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-06-12</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-        <li class="session-item">
-          <a href="meetings/local-GMT20250529-170107_Recording.transcript-20250910084504.html" class="session-link">
-            <span class="session-title">Comprehensive Guarantee (Kafalah) Rules - May 29, 2025</span>
-            <span class="session-meta">
-              <span class="session-date">2025-05-29</span>
-              <span class="session-arrow">›</span>
-            </span>
-          </a>
-        </li>
-        
-      </ul>
-    </div>
-
-    <footer>
-      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← All Study Circles</a>
-    </footer>
-
+      
+      <section class="month">
+        <h2>December 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261224-150048_Recording.transcript-20261229091502.html">
+              <time datetime="2026-12-24">Thu 24 Dec</time>
+              <span class="lesson-title">Kitab al-Waqf: Trailing Conditions, Guests &amp; Paid Posts (Tuhfa)<span class="second">Fiqh Academy: Zakat on Shares</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261217-150056_Recording.transcript-20261217110113.html">
+              <time datetime="2026-12-17">Thu 17 Dec</time>
+              <span class="lesson-title">Kitab al-Waqf: Wording Rulings, &#39;Children&#39; &amp; &#39;Descendants&#39; (Tuhfa)<span class="second">Fiqh Academy: Zakat &amp; the Islamic Solidarity Fund</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261210-145742_Recording.transcript-20261217101423.html">
+              <time datetime="2026-12-10">Thu 10 Dec</time>
+              <span class="lesson-title">Kitab al-Waqf: Restricted Waqf &amp; Successive Beneficiaries (Tuhfa)<span class="second">Fiqh Academy: Organ Transplantation</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261203-170028_Recording.transcript-20261208095205.html">
+              <time datetime="2026-12-03">Thu 3 Dec</time>
+              <span class="lesson-title">Kitab al-Waqf: Conditions of Waqf (Tuhfa)<span class="second">Fiqh Academy: Scientific Projects &amp; Recommendations</span></span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>November 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261112-160013_Recording.transcript-20261117094717.html">
+              <time datetime="2026-11-12">Thu 12 Nov</time>
+              <span class="lesson-title">Kitab al-Waqf: Wording &amp; Acceptance (Tuhfa)<span class="second">Fiqh Academy: Attending Sinful Gatherings &amp; Crescent Sighting</span></span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>October 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261029-160043_Recording.transcript-20261117094707.html">
+              <time datetime="2026-10-29">Thu 29 Oct</time>
+              <span class="lesson-title">Kitab al-Waqf: Beneficiary Categories &amp; Waqf by Deed or Act (Tuhfa)<span class="second">Fiqh Academy: Mosque Weddings, Churches &amp; Handshakes</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261022-155527_Recording.transcript-20261029094143.html">
+              <time datetime="2026-10-22">Thu 22 Oct</time>
+              <span class="lesson-title">Kitab al-Waqf: Waqf on Oneself &amp; Sinful Purposes (Tuhfa)<span class="second">Fiqh Academy: Mosque Sale, Cemeteries &amp; Alcohol in Medicine</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261015-155507_Recording.transcript-20261015140019.html">
+              <time datetime="2026-10-15">Thu 15 Oct</time>
+              <span class="lesson-title">Kitab al-Waqf: Beneficiary Conditions (Tuhfa)<span class="second">Fiqh Academy: Muqarada Bonds &amp; Muslim Woman Marrying a Non-Muslim</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20261001-160122_Recording.transcript-20261005151803.html">
+              <time datetime="2026-10-01">Thu 1 Oct</time>
+              <span class="lesson-title">Kitab al-Waqf: Waqif &amp; Endowed Property (Tuhfa)<span class="second">Fiqh Academy: Resuscitation Devices</span></span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>September 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260924-160020_Recording.transcript-20261005151755.html">
+              <time datetime="2026-09-24">Thu 24 Sep</time>
+              <span class="lesson-title">Ihya al-Mawat: Public Water &amp; Irrigation Rights (Tuhfa)<span class="second">Fiqh Academy: Zakat Funds &amp; IVF</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260917-160020_Recording.transcript-20260922204914.html">
+              <time datetime="2026-09-17">Thu 17 Sep</time>
+              <span class="lesson-title">Ihya al-Mawat: Apparent &amp; Hidden Minerals (Tuhfa)<span class="second">Fiqh Academy Resolutions</span></span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260910-160027_Recording.transcript-20260917100357.html">
+              <time datetime="2026-09-10">Thu 10 Sep</time>
+              <span class="lesson-title">Prayer Spot Rights, Religious Institutions &amp; Waqf Custom</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260903-160058_Recording.transcript-20260908142355.html">
+              <time datetime="2026-09-03">Thu 3 Sep</time>
+              <span class="lesson-title">Claiming a Mosque Spot, Milk Banks &amp; Islamic Insurance</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>August 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260827-160023_Recording.transcript-20260908142349.html">
+              <time datetime="2026-08-27">Thu 27 Aug</time>
+              <span class="lesson-title">Rights of the Public Street, Qadianis &amp; Test-Tube Babies</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260820-155947_Recording.transcript-20260820203532.html">
+              <time datetime="2026-08-20">Thu 20 Aug</time>
+              <span class="lesson-title">Iḥyā&#39; al-Mawāt (Land Reclamation), Ḥimā &amp; Zakat on Debts and Rented Property</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260813-155956_Recording.transcript-20260813174930.html">
+              <time datetime="2026-08-13">Thu 13 Aug</time>
+              <span class="lesson-title">Well and House Easements (Ḥarīm) &amp; Intro to the International Islamic Fiqh Academy</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260806-160034_Recording.transcript-20260813084440.html">
+              <time datetime="2026-08-06">Thu 6 Aug</time>
+              <span class="lesson-title">Kitab Ihya al-Mawat: Land Reclamation Rules &amp; Opening the International Fiqh Academy Compendium</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>July 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260730-155857_Recording.transcript-20260730134033.html">
+              <time datetime="2026-07-30">Thu 30 Jul</time>
+              <span class="lesson-title">Hired Animals That Flee, Lease Transfers &amp; Traffic Accident Liability</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260716-160021_Recording.transcript-20260716140759.html">
+              <time datetime="2026-07-16">Thu 16 Jul</time>
+              <span class="lesson-title">Kitāb al-Ijāra: Post-Lease Obligations, Overloaded Cargo, Tailor Disputes &amp; Wages for Teaching</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>June 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260625-160054_Recording.transcript-20260625224602.html">
+              <time datetime="2026-06-25">Thu 25 Jun</time>
+              <span class="lesson-title">Ijāra for Nursing &amp; Childcare, Physician Liability, Landlord Duties &amp; Talfīq Q&amp;A</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260618-160147_Recording.transcript-20260625170224.html">
+              <time datetime="2026-06-18">Thu 18 Jun</time>
+              <span class="lesson-title">Ijāra for Worship Acts: Jihad, Prayer Leadership, Quran Recitation &amp; The Prophet&#39;s Grave</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>May 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260521-155816_Recording.transcript-20260521180400.html">
+              <time datetime="2026-05-21">Thu 21 May</time>
+              <span class="lesson-title">Ijarah of Land and Mounts: Use-Specification, Carried Loads &amp; Trespass on Property</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260514-160050_Recording.transcript-20260514173759.html">
+              <time datetime="2026-05-14">Thu 14 May</time>
+              <span class="lesson-title">Ijarah: Bathhouse Fees, Time vs. Work Pricing &amp; Teaching Quran</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260507-160114_Recording.transcript-20260514152925.html">
+              <time datetime="2026-05-07">Thu 7 May</time>
+              <span class="lesson-title">Ijarah: Conditions for Valid Benefits, Future Leases &amp; Promoting Zionist Brands</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>April 2026</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260430-160019_Recording.transcript-20260430160019.html">
+              <time datetime="2026-04-30">Thu 30 Apr</time>
+              <span class="lesson-title">Kitab al-Ijarah: Foundations, Contract Forms, and Wage Conditions</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260423-160027_Recording.transcript-20260423160027.html">
+              <time datetime="2026-04-23">Thu 23 Apr</time>
+              <span class="lesson-title">Musaqat Rulings, Commercial Incentives, and Miscellaneous Fiqh Questions</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20260402-160412_Recording.transcript-20260402160412.html">
+              <time datetime="2026-04-02">Thu 2 Apr</time>
+              <span class="lesson-title">Musaqat: Conditions, Obligations &amp; Rulings on Irrigation Contracts</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>September 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250911-165830_Recording.transcript-20250911132320.html">
+              <time datetime="2025-09-11">Thu 11 Sep</time>
+              <span class="lesson-title">Acknowledgment and Legal Testimony in Fiqh</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250904-170151_Recording.transcript-20250910084433.html">
+              <time datetime="2025-09-04">Thu 4 Sep</time>
+              <span class="lesson-title">Agency and Trustee Responsibilities in Transact...</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250902-170026_Recording.transcript-20250909112119.html">
+              <time datetime="2025-09-02">Tue 2 Sep</time>
+              <span class="lesson-title">## Sale of Land with Trees and Water Rights</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>August 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250828-170039_Recording.transcript-20250910084439.html">
+              <time datetime="2025-08-28">Thu 28 Aug</time>
+              <span class="lesson-title">Agency (Wakala) Rules and Termination</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250821-153232_Recording.transcript-20250910084444.html">
+              <time datetime="2025-08-21">Thu 21 Aug</time>
+              <span class="lesson-title">## Agency and Trustee Liability in Islamic Law</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250814-170158_Recording.transcript-20250910084455.html">
+              <time datetime="2025-08-14">Thu 14 Aug</time>
+              <span class="lesson-title">## Agency and Power of Attorney Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250807-170050_Recording.transcript-20250918100201.html">
+              <time datetime="2025-08-07">Thu 7 Aug</time>
+              <span class="lesson-title">Agency and Sale Rules</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>July 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250731-165943_Recording.transcript-20250918100206.html">
+              <time datetime="2025-07-31">Thu 31 Jul</time>
+              <span class="lesson-title">Agency in Contracts</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250724-170027_Recording.transcript-20250918100211.html">
+              <time datetime="2025-07-24">Thu 24 Jul</time>
+              <span class="lesson-title">Rules of Agency</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250717-170015_Recording.transcript-20250918100217.html">
+              <time datetime="2025-07-17">Thu 17 Jul</time>
+              <span class="lesson-title">Agency and Representation</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250710-170017_Recording.transcript-20250918100223.html">
+              <time datetime="2025-07-10">Thu 10 Jul</time>
+              <span class="lesson-title">Commercial Partnership Rules</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250703-170021_Recording.transcript-20250910084428.html">
+              <time datetime="2025-07-03">Thu 3 Jul</time>
+              <span class="lesson-title">Partnership in Islamic Law</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>June 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250626-170028_Recording.transcript-20250910084526.html">
+              <time datetime="2025-06-26">Thu 26 Jun</time>
+              <span class="lesson-title">Guarantee and Suretyship Formulations</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250619-165814_Recording.transcript-20250910084518.html">
+              <time datetime="2025-06-19">Thu 19 Jun</time>
+              <span class="lesson-title">Suretyship and Guarantee in Islamic Law</span>
+            </a>
+          </li>
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250612-170429_Recording.transcript-20250910084513.html">
+              <time datetime="2025-06-12">Thu 12 Jun</time>
+              <span class="lesson-title">Contractual Guarantees and Obligations in Sales</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <section class="month">
+        <h2>May 2025</h2>
+        <ul class="lessons">
+          
+          
+          <li>
+            <a href="meetings/local-GMT20250529-170107_Recording.transcript-20250910084504.html">
+              <time datetime="2025-05-29">Thu 29 May</time>
+              <span class="lesson-title">Comprehensive Guarantee (Kafalah) Rules</span>
+            </a>
+          </li>
+          
+        </ul>
+      </section>
+      
+      <p class="none" hidden>No lesson matches that. Try a shorter word, or clear the box to see every lesson.</p>
+      
+    </main>
   </body>
 </html>

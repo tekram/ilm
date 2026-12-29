@@ -4,247 +4,103 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Waqf Scope and Bank Card Rulings - May 05, 2026</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Waqf Scope and Bank Card Rulings - May 05, 2026</title>
   </head>
-  <body>
+  <body class="lesson c-majma-al-fatawa-bilhind">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Majma Al-Fatawa Bilhind</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Waqf Scope and Bank Card Rulings - May 05, 2026</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Waqf scope — does general language include ʿāmir (cultivated) and ghāmir (uncultivated) land?</a></li>
+          
+          <li class="sub"><a href="#s2">The question</a></li>
+          
+          <li class="sub"><a href="#s3">Ruling</a></li>
+          
+          <li class="sub"><a href="#s4">Four reasons given</a></li>
+          
+          <li class="sub"><a href="#s5">Supporting precedent</a></li>
+          
+          <li><a href="#s6">Waqf income distribution when designated beneficiaries (widows/orphans) are absent</a></li>
+          
+          <li class="sub"><a href="#s7">The question</a></li>
+          
+          <li class="sub"><a href="#s8">Ruling</a></li>
+          
+          <li class="sub"><a href="#s9">Rules for distribution during absence of beneficiaries</a></li>
+          
+          <li><a href="#s10">5th Fiqh Seminar of Majmaʿ al-Fatāwā Bilhind — Resolution 63 (1/15): Bank cards</a></li>
+          
+          <li class="sub"><a href="#s11">Background</a></li>
+          
+          <li class="sub"><a href="#s12">Rulings on bank cards</a></li>
+          
+          <li class="sub"><a href="#s13">Extended discussion: credit card fee structures and potential ḥalāl formulations</a></li>
+          
+          <li><a href="#s14">Side discussion: Zakat valuation of commercial inventory (ʿurūḍ al-tijāra) vs. compensation for destruction (ḍamān)</a></li>
+          
+          <li class="sub"><a href="#s15">The question</a></li>
+          
+          <li class="sub"><a href="#s16">Ruling — distinction between zakat valuation and ḍamān valuation</a></li>
+          
+          <li><a href="#s17">Overarching methodological note</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Waqf Scope and Bank Card Rulings - May 05, 2026</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2026-05-05</span>
-          <span class="meta-chip">&#128336; 16:00</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Waqf scope — does general language include ʿāmir (cultivated) and ghāmir (uncultivated) land?</h2>
-<h3>The question</h3>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">مجمع الفتاوى بالهند</span>
+          <h1>Waqf Scope and Bank Card Rulings</h1>
+          <time datetime="2026-05-05T16:00:26">Tuesday, May 5, 2026</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Waqf scope — does general language include ʿāmir (cultivated) and ghāmir (uncultivated) land?</h2>
+<h3 id="s2">The question</h3>
 <ul>
 <li>A person made a waqf using the phrase "what is in my ownership and under my control" (ما هو في ملكي وتحت سطوتي), then specified: "and that is the garden which Kawkab built" (وذلك البستان الذي أنشأته كوكب).</li>
 <li>The question: does the waqf cover all owned property — both cultivated/developed land (ʿāmir) and undeveloped/fallow land (ghāmir) — or only the specific garden?</li>
 </ul>
-<h3>Ruling</h3>
+<h3 id="s3">Ruling</h3>
 <ul>
 <li>The waqf is restricted to the specifically described property (the garden and what is mentioned alongside it); the ghāmir (undeveloped land) is not included.</li>
 </ul>
-<h3>Four reasons given</h3>
+<h3 id="s4">Four reasons given</h3>
 <ul>
 <li><strong>Reason 1 — Taqyīd overrides iṭlāq:</strong> The phrase "and that is…" (وذلك) is a tafsīr (explanation) and taqyīd (restriction) of the earlier general phrase "what is in my ownership." The legal rule is: when the absolute (muṭlaq) and the restricted (muqayyad) share the same ruling and cause (ḥukm and mūjib), are both affirmative, and the restriction comes before one acts on the absolute, the muṭlaq is interpreted in light of the muqayyad. In this case the restriction appeared in the same deed before anyone acted on the general phrase, so it governs.</li>
 <li><strong>Reason 2 — The certain vs. the doubtful:</strong> The garden is certain (mutayaqqan); the ghāmir land's inclusion is doubtful (mashkūk fīh). The legal maxim applies: the doubtful is treated as non-existent (al-mashkūk ka-l-maʿdūm).</li>
 <li><strong>Reason 3 — Contradiction with notarial practice:</strong> If general ownership language in a waqf deed automatically included all one's property, the same logic would invalidate sale and gift deeds — which routinely say "sold/gave all he owns" and then specify the item. This would contradict established practice of notarial scribes (muwwarriqūn) and invalidate countless transactions.</li>
 <li><strong>Reason 4 — Uṣūl rule on specifying members of a general category:</strong> Mentioning specific members (afrād) of a general category does not specialize (yukhṣṣiṣ) the general if the mention is a laqab (proper noun/title), but it does specialize if it is not a laqab. "The garden" is not a laqab; therefore its mention restricts the general formula to that specific property.</li>
 </ul>
-<h3>Supporting precedent</h3>
+<h3 id="s5">Supporting precedent</h3>
 <ul>
 <li>Ibn Makhrama's fatwas contain a directly analogous case: a man declared waqf over "all he owns" (جميع ما أملكه) and then specified particular properties. When shops outside the enumerated properties were claimed under the general phrase, he ruled they do not enter the waqf — "the absolute is interpreted by what he specified last" (إطلاق الملك محمول على ما فسّر به أخيرًا).</li>
 </ul>
 <hr>
-<h2>Waqf income distribution when designated beneficiaries (widows/orphans) are absent</h2>
-<h3>The question</h3>
+<h2 id="s6">Waqf income distribution when designated beneficiaries (widows/orphans) are absent</h2>
+<h3 id="s7">The question</h3>
 <ul>
 <li>A man made a waqf on his descendants, allocating 6 qīrāṭ of 24 (one quarter) to widows and orphans from his lineage who have no fathers or husbands. The remaining 18 qīrāṭ were further divided: 4.5 qīrāṭ for waqf servants and descendants, and 13.5 qīrāṭ for the founder's descendants with a substitution clause ("whoever dies out, their share goes to the nearest male relative").</li>
 <li>The question: in years when no qualifying widows or orphans exist, where does that quarter go? Options proposed: to the nearest male relatives, to women who have fathers or husbands, shared equally or with male preference, or held until a qualifying beneficiary appears?</li>
 </ul>
-<h3>Ruling</h3>
+<h3 id="s8">Ruling</h3>
 <ul>
 <li>When the qualifying condition (being a widow or orphan with no father/husband) is absent, the share is treated like a munqaṭiʿ al-wasaṭ/al-ākhir (interrupted middle/end endowment) and transferred to the closest relatives of the founder by degree of kinship (aqrab al-nās raḥiman lil-wāqif).</li>
 <li>When the qualifying condition returns (i.e., a widow or orphan from the lineage exists), the share reverts to them.</li>
 </ul>
-<h3>Rules for distribution during absence of beneficiaries</h3>
+<h3 id="s9">Rules for distribution during absence of beneficiaries</h3>
 <ul>
 <li>Recipient must be poor (faqīr); wealthy relatives do not receive this share.</li>
 <li>Males and females are equal in priority — unlike inheritance, where males receive double.</li>
@@ -255,20 +111,20 @@
 <li>If all closest relatives are wealthy: the share goes to maṣāliḥ al-muslimīn (public Muslim interest); some scholars say it goes to the fuqarāʾ wa-l-masākīn (the poor and needy in general). Both views are recorded.</li>
 </ul>
 <hr>
-<h2>5th Fiqh Seminar of Majmaʿ al-Fatāwā Bilhind — Resolution 63 (1/15): Bank cards</h2>
-<h3>Background</h3>
+<h2 id="s10">5th Fiqh Seminar of Majmaʿ al-Fatāwā Bilhind — Resolution 63 (1/15): Bank cards</h2>
+<h3 id="s11">Background</h3>
 <ul>
 <li>The 5th seminar was held at Dār al-ʿUlūm al-Ṣiddīqiyya, Mysore (South India), 10–12 Dhū al-Qaʿda 1426 AH / 11–13 December 2005, attended by approximately 200 scholars, economists, and medical experts from across India (Kashmir to Kerala) as well as UAE, Iran, and Nepal.</li>
 <li>Topics: bank cards, health insurance, genetic testing, DNA fingerprinting.</li>
 </ul>
-<h3>Rulings on bank cards</h3>
+<h3 id="s12">Rulings on bank cards</h3>
 <ul>
 <li><strong>ATM cards (Automated Teller Machine / ṣarrāf ālī):</strong> Permissible. The card simply accesses one's own deposited balance. Default permissibility (al-aṣl fī l-ashyāʾ al-ibāḥa) applies.</li>
 <li><strong>Debit cards (bīṭāqat al-saḥb al-fawrī):</strong> Permissible. Used for withdrawals, purchases, and account-to-account transfers; the money drawn is one's own.</li>
 <li><strong>Fees for ATM and debit cards:</strong> Permissible. The fee is compensation for the card itself and the service rendered, not payment for a loan.</li>
 <li><strong>Credit cards (bīṭāqat al-iʾtimān / krīdīt):</strong> Not permissible in their common prevalent form, because that form involves ribā (interest charged when balances are not repaid within the grace period).</li>
 </ul>
-<h3>Extended discussion: credit card fee structures and potential ḥalāl formulations</h3>
+<h3 id="s13">Extended discussion: credit card fee structures and potential ḥalāl formulations</h3>
 <ul>
 <li>The core problem with credit cards is the interest charged on outstanding balances after the grace period — this is ribā.</li>
 <li>Islamic banks have attempted alternative structures, including charging an upfront annual fee in exchange for a credit line. Sheikh Salem's assessment: charging a fee merely for "readiness to lend" (al-istiʿdād lil-iqrāḍ) with no tangible item sold is impermissible — there is no ʿain (object) sold and no manfaʿa (usufruct) provided in return for the payment, so the fee is in substance a payment for a loan, which is ribā.</li>
@@ -278,13 +134,13 @@
 <li>AAOIFI (Accounting and Auditing Organization for Islamic Financial Institutions) approach was discussed: AAOIFI primarily follows the Ḥanbalī school on ribā-related issues; it focuses on regulating existing market practices rather than theorizing ideal structures; it revised its position on credit card fees (initially permitted certain costs, then moved to restrict them). Its standards reflect regulatory constraints of existing financial systems, not purely theoretical fiqh.</li>
 </ul>
 <hr>
-<h2>Side discussion: Zakat valuation of commercial inventory (ʿurūḍ al-tijāra) vs. compensation for destruction (ḍamān)</h2>
-<h3>The question</h3>
+<h2 id="s14">Side discussion: Zakat valuation of commercial inventory (ʿurūḍ al-tijāra) vs. compensation for destruction (ḍamān)</h2>
+<h3 id="s15">The question</h3>
 <ul>
 <li>Sheikh Salem's position (citing Sheikh Muḥammad Ḥasan Hīṭū): commercial goods should be valued for zakat purposes as a single bulk lot (dafʿa wāḥida) at the price achievable if all were sold together (wholesale/bulk pricing), not at individual retail unit prices.</li>
 <li>The question arose: does the same bulk-lot valuation apply when goods are destroyed and compensation (ḍamān) is owed to the owner?</li>
 </ul>
-<h3>Ruling — distinction between zakat valuation and ḍamān valuation</h3>
+<h3 id="s16">Ruling — distinction between zakat valuation and ḍamān valuation</h3>
 <ul>
 <li><strong>Zakat:</strong> Valued as a bulk lot at the price achievable for the whole inventory sold together, because zakat is premised on muwāsāt (mutual solidarity/sharing of actual wealth). The wealth must be assessed as it truly stands — if the entire stock is what the merchant holds, the relevant market price is what a buyer would pay for all of it at once.</li>
 <li><strong>Ḍamān (compensation for destruction):</strong> Each item is valued individually at its own market price (retail), regardless of whether the whole stock was destroyed or only part. The destruction event attaches to each specific item destroyed; the fact that items might be cheaper in bulk is irrelevant. The compensating party owes the value of what was actually destroyed, item by item.</li>
@@ -292,16 +148,14 @@
 <li>Nizar raised a further point: zakat attaches to the totality of stock (the whole is subject to the obligation); ḍamān attaches only to the specific items destroyed — reinforcing why valuation methods differ.</li>
 </ul>
 <hr>
-<h2>Overarching methodological note</h2>
+<h2 id="s17">Overarching methodological note</h2>
 <ul>
 <li>On maqāṣid al-sharīʿa (objectives of Islamic law): Sheikh Salem cautioned against using maqāṣid as an independent source for deriving legal rulings. Maqāṣid explain the wisdom (ḥikma) behind the sharīʿa's rules; they are not themselves ʿilal (legal causes/rationale) from which new rulings are deduced. Rulings are derived from the established sources and their ʿilal; maqāṣid clarify meaning but cannot override or modify rules derived through proper legal methodology.</li>
 </ul>
-<p>Allah knows best.</p></div>
+<p>Allah knows best.</p></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Majma Al-Fatawa Bilhind lessons</a></footer>
   </body>
 </html>

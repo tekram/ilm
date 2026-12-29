@@ -4,234 +4,146 @@
     <meta charset="utf-8" />
     <meta name="color-scheme" content="light" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Menstruation Rulings - December 24, 2024</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
-    <style>
-      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-      html { background: #fafaf9; color: #37352f; color-scheme: light; }
-      body {
-        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
-        font-size: 16px;
-        line-height: 1.55;
-        color: #37352f;
-        background: #fafaf9;
-      }
-
-      /* ── Site Header ── */
-      .site-header {
-        background: #0a1530;
-        padding: 0 32px;
-        height: 56px;
-        display: flex;
-        align-items: center;
-        gap: 8px;
-      }
-      .site-header a {
-        color: #a4a0c8;
-        text-decoration: none;
-        font-size: 14px;
-        font-weight: 500;
-        transition: color 0.12s;
-      }
-      .site-header a:hover { color: #ffffff; }
-      .site-header .sep { color: #3a4a72; font-size: 14px; }
-      .site-header .current {
-        color: #d0ccf0;
-        font-size: 14px;
-        font-weight: 500;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 320px;
-      }
-
-      /* ── Page Header ── */
-      .page-header {
-        background: #0a1530;
-        padding: 36px 32px 48px;
-        border-bottom: 1px solid #1a2a52;
-      }
-      .page-header-inner {
-        max-width: 760px;
-        margin: 0 auto;
-      }
-      .page-header h1 {
-        font-size: clamp(22px, 3.5vw, 32px);
-        font-weight: 600;
-        line-height: 1.2;
-        letter-spacing: -0.5px;
-        color: #ffffff;
-        margin-bottom: 12px;
-      }
-      .session-meta {
-        display: flex;
-        align-items: center;
-        gap: 16px;
-        flex-wrap: wrap;
-      }
-      .meta-chip {
-        display: inline-flex;
-        align-items: center;
-        gap: 5px;
-        font-size: 12px;
-        font-weight: 500;
-        color: #a4a0c8;
-        background: rgba(255,255,255,0.06);
-        border: 1px solid rgba(255,255,255,0.10);
-        border-radius: 9999px;
-        padding: 3px 10px;
-      }
-
-      /* ── Content ── */
-      .content-wrapper {
-        max-width: 760px;
-        margin: 0 auto;
-        padding: 48px 32px 80px;
-      }
-
-      /* Markdown content typography */
-      .summary-content {
-        font-size: 16px;
-        line-height: 1.7;
-        color: #37352f;
-      }
-      .summary-content h1 {
-        font-size: 26px;
-        font-weight: 600;
-        letter-spacing: -0.3px;
-        color: #1a1a1a;
-        margin-top: 2.2em;
-        margin-bottom: 0.7em;
-        padding-bottom: 0.3em;
-        border-bottom: 2px solid #e5e3df;
-      }
-      .summary-content h2 {
-        font-size: 21px;
-        font-weight: 600;
-        letter-spacing: -0.2px;
-        color: #1a1a1a;
-        margin-top: 2em;
-        margin-bottom: 0.6em;
-        padding-bottom: 0.25em;
-        border-bottom: 1px solid #e5e3df;
-      }
-      .summary-content h3 {
-        font-size: 18px;
-        font-weight: 600;
-        color: #1a1a1a;
-        margin-top: 1.6em;
-        margin-bottom: 0.5em;
-      }
-      .summary-content h4 {
-        font-size: 15px;
-        font-weight: 600;
-        color: #5d5b54;
-        margin-top: 1.4em;
-        margin-bottom: 0.4em;
-        text-transform: uppercase;
-        letter-spacing: 0.5px;
-      }
-      .summary-content p { margin: 1em 0; }
-      .summary-content ul,
-      .summary-content ol {
-        margin: 1em 0;
-        padding-left: 1.8em;
-      }
-      .summary-content li { margin: 0.45em 0; }
-      .summary-content strong { font-weight: 600; color: #1a1a1a; }
-      .summary-content em { color: #5d5b54; }
-      .summary-content blockquote {
-        border-left: 3px solid #5645d4;
-        padding: 0.6em 0 0.6em 1.2em;
-        margin: 1.2em 0;
-        color: #5d5b54;
-        background: #f4f0fc;
-        border-radius: 0 8px 8px 0;
-      }
-      .summary-content hr {
-        border: none;
-        border-top: 2px solid #e5e3df;
-        margin: 2.5em 0;
-      }
-      .summary-content code {
-        background: #f0eeec;
-        padding: 0.1em 0.35em;
-        border-radius: 4px;
-        font-size: 0.9em;
-        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
-      }
-      .summary-content pre {
-        background: #f0eeec;
-        padding: 1.2em;
-        border-radius: 8px;
-        overflow-x: auto;
-        margin: 1.2em 0;
-      }
-      .summary-content pre code { background: none; padding: 0; }
-      .summary-content > h1:first-child,
-      .summary-content > h2:first-child,
-      .summary-content > h3:first-child { margin-top: 0; }
-
-      /* ── Footer ── */
-      footer {
-        border-top: 1px solid #e5e3df;
-        padding: 28px 32px;
-        text-align: center;
-        font-size: 13px;
-        color: #a4a097;
-      }
-
-      @media (max-width: 560px) {
-        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
-        .content-wrapper { padding-left: 20px; padding-right: 20px; }
-        .site-header .current { max-width: 160px; }
-      }
-    </style>
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700;800&family=Amiri:wght@400;700&family=Gentium+Book+Plus:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet" />
+    <link href="../../assets/site.css" rel="stylesheet" />
+    <script src="../../assets/site.js" defer></script>
+    <title>Menstruation Rulings - December 24, 2024</title>
   </head>
-  <body>
+  <body class="lesson c-manthoma">
+    <nav class="trail" aria-label="Breadcrumb">
+      <a href="../../index.html">All classes</a>
+      <a href="../index.html">Manthoma</a>
+    </nav>
 
-    <header class="site-header">
-      <a href="../../../index.html">Islamic Learning Materials</a>
-      <span class="sep">/</span>
-      <a href="../../index.html">Sessions</a>
-      <span class="sep">/</span>
-      <span class="current">Menstruation Rulings - December 24, 2024</span>
-    </header>
+    <div class="leaf">
+      
+      <details class="margin" open>
+        <summary>In this lesson</summary>
+        <ol>
+          
+          <li><a href="#s1">Overview</a></li>
+          
+          <li><a href="#s2">Sexual acts and ritual impurity (junub)</a></li>
+          
+          <li class="sub"><a href="#s3">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s4">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s5">Practical actions</a></li>
+          
+          <li><a href="#s6">Touching/carrying the Mushaf, Qur’an recitation, and entering mosques (for menstruating women)</a></li>
+          
+          <li class="sub"><a href="#s7">Key rulings</a></li>
+          
+          <li class="sub"><a href="#s8">Differences of opinion</a></li>
+          
+          <li class="sub"><a href="#s9">Practical actions</a></li>
+          
+          <li><a href="#s10">Voluntary worship (nawāfil): permissibility and limits</a></li>
+          
+          <li class="sub"><a href="#s11">Three positions presented</a></li>
+          
+          <li class="sub"><a href="#s12">Evidence/reasoning</a></li>
+          
+          <li class="sub"><a href="#s13">Practical actions</a></li>
+          
+          <li><a href="#s14">‘Iddah (waiting period) for a divorced woman</a></li>
+          
+          <li class="sub"><a href="#s15">Definitions &amp; main rule</a></li>
+          
+          <li class="sub"><a href="#s16">Important variants &amp; disputes</a></li>
+          
+          <li class="sub"><a href="#s17">Practical steps to compute iddah (majority approach)</a></li>
+          
+          <li class="sub"><a href="#s18">Practical actions</a></li>
+          
+          <li><a href="#s19">Guidance (huda): linguistic and theological senses</a></li>
+          
+          <li class="sub"><a href="#s20">Definitions</a></li>
+          
+          <li class="sub"><a href="#s21">Evidence</a></li>
+          
+          <li class="sub"><a href="#s22">Practical implication</a></li>
+          
+          <li><a href="#s23">The Prophet’s name “Muhammad”: grammar, meaning, etiquette</a></li>
+          
+          <li class="sub"><a href="#s24">Grammar notes</a></li>
+          
+          <li class="sub"><a href="#s25">Meaning and origin</a></li>
+          
+          <li class="sub"><a href="#s26">Practical action</a></li>
+          
+          <li><a href="#s27">The Prophet as universal mercy</a></li>
+          
+          <li class="sub"><a href="#s28">Evidence cited</a></li>
+          
+          <li class="sub"><a href="#s29">Explanations</a></li>
+          
+          <li class="sub"><a href="#s30">Practical takeaway</a></li>
+          
+          <li><a href="#s31">Ease in the religion (removal of hardship; rukhas)</a></li>
+          
+          <li class="sub"><a href="#s32">Evidence and hadith principles</a></li>
+          
+          <li class="sub"><a href="#s33">Examples of legal concessions</a></li>
+          
+          <li class="sub"><a href="#s34">Practical action</a></li>
+          
+          <li><a href="#s35">Warnings: misuse and ignorance</a></li>
+          
+          <li><a href="#s36">Spiritual struggle (waswasa), moderation (wasat) and knowledge</a></li>
+          
+          <li class="sub"><a href="#s37">Key points</a></li>
+          
+          <li class="sub"><a href="#s38">Practical action</a></li>
+          
+          <li><a href="#s39">Impurities (blood, stains) and when small stains are excused</a></li>
+          
+          <li class="sub"><a href="#s40">General rule</a></li>
+          
+          <li class="sub"><a href="#s41">Definitions / criteria</a></li>
+          
+          <li class="sub"><a href="#s42">Special cases &amp; juristic differences</a></li>
+          
+          <li class="sub"><a href="#s43">Practical actions</a></li>
+          
+          <li><a href="#s44">Evidences and authorities cited in the lessons</a></li>
+          
+          <li><a href="#s45">Consolidated practical checklist (what to do)</a></li>
+          
+        </ol>
+      </details>
+      
 
-    <div class="page-header">
-      <div class="page-header-inner">
-        <h1>Menstruation Rulings - December 24, 2024</h1>
-        <div class="session-meta">
-          <span class="meta-chip">&#128197; 2024-12-24</span>
-          <span class="meta-chip">&#128336; 16:57</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="content-wrapper">
-      <div class="summary-content"><h2>Overview</h2>
+      <main class="page">
+        <header class="headpiece">
+          <span class="band-arabic" lang="ar" dir="rtl">المنظومة</span>
+          <h1>Menstruation Rulings</h1>
+          <time datetime="2024-12-24T16:57:53">Tuesday, December 24, 2024</time>
+        </header>
+        <div class="summary-content"><h2 id="s1">Overview</h2>
 <p>Concise synthesis of the lessons on sexual acts and ritual purity, mosque entry and Qur’an recitation, voluntary worship (nawāfil), ‘iddah (waiting period), meanings of guidance (huda), grammar/meaning of the Prophet’s name, the Prophet as mercy, ease in religion, spiritual struggle (waswasa) and practical fiqh about impurities (blood/stains). Emphasizes key rulings, definitions, evidences (Qur’an/hadith where cited), differences of opinion, and clear action items.</p>
-<h2>Sexual acts and ritual impurity (junub)</h2>
-<h3>Key rulings</h3>
+<h2 id="s2">Sexual acts and ritual impurity (junub)</h2>
+<h3 id="s3">Key rulings</h3>
 <ul>
 <li>Intercourse with penetration (whether by a body part or an object) mandates ghusl (full ritual bath) for junub.</li>
 <li>Sexual enjoyment that stops short of intercourse has disputed rulings (classical disagreement on acts “between the navel and the knee”).</li>
 <li>Doubt about intercourse during menses: if certainty of intercourse is lacking, do not treat it as intercourse for legal penalties/obligations.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s4">Differences of opinion</h3>
 <ul>
 <li>Some authors/early scholars permitted certain sexual enjoyment short of penetration; others prohibited it. Names mentioned: ad‑Dārīnī, ar‑Rāfʿī.</li>
 <li>Practical rulings follow majority caution: ghusl is required only with confirmed penetration.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s5">Practical actions</h3>
 <ul>
 <li>If penetration occurred (even by an object), perform ghusl before prayer/other acts requiring purity.</li>
 <li>In cases of doubt, avoid declaring intercourse occurred; follow the cautious majority and consult a scholar if consequences (e.g., charity due) are at stake.</li>
 </ul>
-<h2>Touching/carrying the Mushaf, Qur’an recitation, and entering mosques (for menstruating women)</h2>
-<h3>Key rulings</h3>
+<h2 id="s6">Touching/carrying the Mushaf, Qur’an recitation, and entering mosques (for menstruating women)</h2>
+<h3 id="s7">Key rulings</h3>
 <ul>
 <li>Touching or carrying the physical Mushaf: majority rule — forbidden for a menstruant.</li>
 <li>Entering mosques:</li>
@@ -242,39 +154,39 @@
 <li>Outside ritual prayer: majority view — forbidden for a menstruant to recite the Qur’an from the Mushaf; a weak transmission permitted it (Khurasaniyyūn).</li>
 <li>In prayer (for those who view menstruants as permitted to perform some prayer): reciting al‑Fātiḥah is allowed; additional surah recitation has differing opinions.</li>
 </ul>
-<h3>Differences of opinion</h3>
+<h3 id="s8">Differences of opinion</h3>
 <ul>
 <li>Tawaf and voluntary recitation: two main positions exist; instructor promised fuller clarification on voluntary tawaf later.</li>
 <li>Some minority transmissions allow recitation/touching in certain conditions; majority practice is restrictive.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s9">Practical actions</h3>
 <ul>
 <li>Do not touch or carry the Mushaf if menstruating; if reading, do so via memory or digital devices according to your local madhhab’s allowance.</li>
 <li>Avoid staying in mosques; passing through is permissible only when contamination is impossible.</li>
 <li>Follow your madhhab on Qur’an recitation during menses; when in doubt, consult local scholars.</li>
 </ul>
-<h2>Voluntary worship (nawāfil): permissibility and limits</h2>
-<h3>Three positions presented</h3>
+<h2 id="s10">Voluntary worship (nawāfil): permissibility and limits</h2>
+<h3 id="s11">Three positions presented</h3>
 <p>1. Complete prohibition: nawāfil invalid/forbidden for a menstruant (stringent view).</p>
 <p>2. Permissibility (favored by several authorities: ad‑Darimī, ash‑Shāshī, ar‑Rāfʿī, etc.): many nawāfil allowed despite ritual impurity — reasoning: facilitation, importance of voluntary acts, reports from prominent authorities.</p>
 <p>3. Limited allowance: permit certain established sundry sunnahs (e.g., regular sunnah prayers, arrival tawāf) tied to obligations.</p>
-<h3>Evidence/reasoning</h3>
+<h3 id="s12">Evidence/reasoning</h3>
 <ul>
 <li>Nawāfil are part of facilitation and mercy; forbidding them imposes undue hardship.</li>
 <li>Reported precedent from notable jurists and some companions supports permissibility.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s13">Practical actions</h3>
 <ul>
 <li>If following authorities permitting some nawāfil, perform them while recognizing disagreement.</li>
 <li>When unsure, consult the madhhab you follow or a local scholar before engaging in contested voluntary acts.</li>
 </ul>
-<h2>‘Iddah (waiting period) for a divorced woman</h2>
-<h3>Definitions & main rule</h3>
+<h2 id="s14">‘Iddah (waiting period) for a divorced woman</h2>
+<h3 id="s15">Definitions & main rule</h3>
 <ul>
 <li>Default rule (majority): iddah of a menstruating divorced woman = three menstrual cycles (three clean periods), counted from the time the divorce takes legal effect.</li>
 <li>Start of iddah: begins at separation; jurists differ whether divorce takes effect at the last divorce word or immediately upon utterance—this affects counting.</li>
 </ul>
-<h3>Important variants & disputes</h3>
+<h3 id="s16">Important variants & disputes</h3>
 <ul>
 <li>Cautionary opinion (less common): require waiting until menses ceases (to menopause-like cessation) then count three months — described as distant from mainstream.</li>
 <li>Minority/overly strict practices (criticized): e.g., a 32 days + 2 hours restriction and three months before remarriage — criticized as excessive.</li>
@@ -282,53 +194,53 @@
 <li>Some jurists count that existing tuhr as one of the required clean periods for iddah.</li>
 <li>Others dispute whether a portion of a tuhr counts, depending on when the legal moment of divorce is fixed.</li>
 </ul>
-<h3>Practical steps to compute iddah (majority approach)</h3>
+<h3 id="s17">Practical steps to compute iddah (majority approach)</h3>
 <ul>
 <li>If divorced during menses: wait through three successive full clean periods.</li>
 <li>If divorced during purity and intercourse occurred in that purity: generally count that purity toward the three required clean periods.</li>
 <li>Establish when the divorce legally took effect (ask details); if uncertain, follow the majority’s practical interpretation to avoid hardship.</li>
 <li>For irregular cycles, adopt the easier majority view and seek local guidance.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s18">Practical actions</h3>
 <ul>
 <li>Track cycles carefully after divorce; start counting from the legally effective moment.</li>
 <li>Consult your madhhab or a local scholar for borderline or complicated cases.</li>
 </ul>
-<h2>Guidance (huda): linguistic and theological senses</h2>
-<h3>Definitions</h3>
+<h2 id="s19">Guidance (huda): linguistic and theological senses</h2>
+<h3 id="s20">Definitions</h3>
 <ul>
 <li>Huda as gentle guidance (dallāla bil‑lutf): a soft, kind leading.</li>
 <li>Huda as instrumental/directed guidance (dallāla muwsila): guidance that delivers one to the intended goal.</li>
 </ul>
-<h3>Evidence</h3>
+<h3 id="s21">Evidence</h3>
 <ul>
 <li>Qur’anic phrase cited: “على هدى أو في ضلال مبين” — used to show both gentleness and efficacy of guidance.</li>
 </ul>
-<h3>Practical implication</h3>
+<h3 id="s22">Practical implication</h3>
 <ul>
 <li>When the Qur’an calls something huda, it can mean compassionate direction and/or an effective means to salvation; both senses are used in exegesis.</li>
 </ul>
-<h2>The Prophet’s name “Muhammad”: grammar, meaning, etiquette</h2>
-<h3>Grammar notes</h3>
+<h2 id="s23">The Prophet’s name “Muhammad”: grammar, meaning, etiquette</h2>
+<h3 id="s24">Grammar notes</h3>
 <ul>
 <li>“صَلُّوا عَلَيْهِ وَسَلِّمُوا تَسْلِيمًا” — debate whether “Muhammad” is in the genitive (explanatory) or nominative (appositive); many prefer nominative (raising) as a mark of adab (respect).</li>
 <li>Minor grammatical/phonetic notes (e.g., al‑yusr, sukun) discussed as stylistic care.</li>
 </ul>
-<h3>Meaning and origin</h3>
+<h3 id="s25">Meaning and origin</h3>
 <ul>
 <li>“Muhammad” is the passive-participle root meaning “praised” — name chosen in hope he would be widely praised.</li>
 <li>Anecdote: Abd al‑Muttalib named him Muhammad expressing hope for praise in heaven and earth.</li>
 </ul>
-<h3>Practical action</h3>
+<h3 id="s26">Practical action</h3>
 <ul>
 <li>Observe adab (respectful phrasing) when invoking blessings/greetings on the Prophet; prefer dignified grammatical forms when possible.</li>
 </ul>
-<h2>The Prophet as universal mercy</h2>
-<h3>Evidence cited</h3>
+<h2 id="s27">The Prophet as universal mercy</h2>
+<h3 id="s28">Evidence cited</h3>
 <ul>
 <li>Qur’an: “وما أرسلناك إلا رحمة للعالمين” — “We did not send you except as a mercy to the worlds.” (Q. 21:107)</li>
 </ul>
-<h3>Explanations</h3>
+<h3 id="s29">Explanations</h3>
 <ul>
 <li>Mercy manifests differently:</li>
 <li>For believers: guidance to eternal felicity.</li>
@@ -336,56 +248,56 @@
 <li>For disbelievers: delay of immediate punishment; opportunity until natural death.</li>
 <li>Narration cited: Prophet’s interaction with Gabriel illustrating spiritual effect of mercy.</li>
 </ul>
-<h3>Practical takeaway</h3>
+<h3 id="s30">Practical takeaway</h3>
 <ul>
 <li>The Prophet’s mission provides spiritual, social and legal mercy; laws are designed to preserve life, property, and community.</li>
 </ul>
-<h2>Ease in the religion (removal of hardship; rukhas)</h2>
-<h3>Evidence and hadith principles</h3>
+<h2 id="s31">Ease in the religion (removal of hardship; rukhas)</h2>
+<h3 id="s32">Evidence and hadith principles</h3>
 <ul>
 <li>Qur’anic principle: “وما جعل عليكم في الدين من حرج” — “Allah did not place upon you in religion any hardship.”</li>
 <li>Hadith principle cited: “If I command you a matter, then do from it what you can.”</li>
 <li>Prophetic descriptions: “sent gentler and easygoing” and “Allah intends ease, not hardship.”</li>
 </ul>
-<h3>Examples of legal concessions</h3>
+<h3 id="s33">Examples of legal concessions</h3>
 <ul>
 <li>Praying sitting when unable to stand; shortening/combining prayers when traveling; breaking fast when illness/travel prevents it; exemptions from military duty for incapable persons; prescribed expiations for mistakes.</li>
 </ul>
-<h3>Practical action</h3>
+<h3 id="s34">Practical action</h3>
 <ul>
 <li>Use legitimate concessions (rukhas) when genuinely unable to perform obligations.</li>
 <li>Do not invent harsher requirements than the shar‘i allowances.</li>
 </ul>
-<h2>Warnings: misuse and ignorance</h2>
+<h2 id="s35">Warnings: misuse and ignorance</h2>
 <ul>
 <li>Danger of literalist or ignorant application of texts (example: misuse of a verse leading to self-harm) — principle: “Do not kill yourselves” (Q. 4:29; lesson referenced “ولا تقتلوا أنفسكم”).</li>
 <li>Rule: consult scholars and avoid applying texts without proper legal and contextual methodology.</li>
 </ul>
-<h2>Spiritual struggle (waswasa), moderation (wasat) and knowledge</h2>
-<h3>Key points</h3>
+<h2 id="s36">Spiritual struggle (waswasa), moderation (wasat) and knowledge</h2>
+<h3 id="s37">Key points</h3>
 <ul>
 <li>Satan is an enemy; he attacks via the nafs (lower-self), desires (hawa), and attachments — one restrains Satan by disciplining these “troops.”</li>
 <li>Waswasa (whispering/doubts): do not abandon obligations for mere whisperings; do not interrupt prayer for mere uncertain sensations (only clear external evidence—sound or smell—may justify interruption).</li>
 <li>Moderation: the middle path is best; avoid over‑scrupulosity (tanattuʿ) that harms health or causes neglect of fard duties.</li>
 <li>Knowledge before ritual: knowledge prevents deception by whims and Satan.</li>
 </ul>
-<h3>Practical action</h3>
+<h3 id="s38">Practical action</h3>
 <ul>
 <li>Ignore fleeting doubts during worship; continue obligations unless clear external signs.</li>
 <li>Prefer balance: sufficient devotion without harming body, time, or communal duties.</li>
 <li>Train the heart through knowledge and persistent inner struggle (mujāhadah).</li>
 </ul>
-<h2>Impurities (blood, stains) and when small stains are excused</h2>
-<h3>General rule</h3>
+<h2 id="s39">Impurities (blood, stains) and when small stains are excused</h2>
+<h3 id="s40">General rule</h3>
 <ul>
 <li>A small stain that by custom is considered minor is excused and does not invalidate prayer; a manifest/large impurity must be removed.</li>
 </ul>
-<h3>Definitions / criteria</h3>
+<h3 id="s41">Definitions / criteria</h3>
 <ul>
 <li>“Small” vs “large” judged by local custom (‘urf): common-sense visibility (not a single fixed sharʿī unit).</li>
 <li>Classical illustrative measures mentioned in texts: a dinar, a dirham, the palm, fingernail length — used as explanatory examples, not universal measures.</li>
 </ul>
-<h3>Special cases & juristic differences</h3>
+<h3 id="s42">Special cases & juristic differences</h3>
 <ul>
 <li>Blood flowing in its natural course (active bleeding): generally excused even if abundant; specifics vary.</li>
 <li>Blood outside its natural course (stain on clothes/skin): excused only if small by custom.</li>
@@ -395,20 +307,20 @@
 <li>Dog/pig impurities: treated as severe; generally not excused unless truly imperceptible and a school permits.</li>
 <li>Sweat/tears from pure humans/animals: generally pure; dog tears impure.</li>
 </ul>
-<h3>Practical actions</h3>
+<h3 id="s43">Practical actions</h3>
 <ul>
 <li>Rely on local custom to judge small vs large stains.</li>
 <li>If actively bleeding, continue worship when feasible but stop bleeding and clean when possible.</li>
 <li>If stain seems large or is from a severe impurity (dog/pig/blood obviously visible), clean or change the garment before praying.</li>
 <li>Follow your madhhab on original‑orifice blood cases (Jamāl al‑Ramli vs Ibn Hajar) or consult a local mufti.</li>
 </ul>
-<h2>Evidences and authorities cited in the lessons</h2>
+<h2 id="s44">Evidences and authorities cited in the lessons</h2>
 <ul>
 <li>Qur’an verses quoted in lessons: “وما أرسلناك إلا رحمة للعالمين” and “ما جعل عليكم في الدين من حرج” and admonitions about Satan and “ولا تقتلوا أنفسكم.”</li>
 <li>Hadith principles quoted: “If I command you… do from it what you can” and transmission from Musnad Aḥmad (via Muʿammar from Qatāda) about favors to this nation.</li>
 <li>Juristic authorities referenced: ad‑Dārīnī, ar‑Rāfʿī, ad‑Darimī, ash‑Shāshī, al‑Ghazzālī, Ibn Hajar, Jamāl al‑Ramli, al‑Hāwī’s author, Sheikh al‑Rashidi.</li>
 </ul>
-<h2>Consolidated practical checklist (what to do)</h2>
+<h2 id="s45">Consolidated practical checklist (what to do)</h2>
 <ul>
 <li>Sexual impurity:</li>
 <li>Perform ghusl after any confirmed penetration (even by object).</li>
@@ -432,12 +344,10 @@
 <ul>
 <li>Summarize these rulings according to a specific madhhab (Hanafi, Shāfiʿī, Ḥanbalī, Mālikī) with direct textual evidences and examples for counting iddah.</li>
 <li>Produce a one‑page prayer checklist to handle waswasa and impurity questions during worship.</li>
-</ul></div>
+</ul></div><!-- /summary-content -->
+      </main>
     </div>
 
-    <footer>
-      <a href="../../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">&larr; Back to sessions</a>
-    </footer>
-
+    <footer><a href="../index.html">All Manthoma lessons</a></footer>
   </body>
 </html>

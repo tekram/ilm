@@ -16,6 +16,7 @@ class MeetingTypeConfig:
     source_dir: str  # relative to recordings/
     output_dir: str  # relative to docs/
     topics: List[str] = None  # optional topic filters
+    arabic_name: str = ""  # shown on the cover and page headers
 
 
 @dataclass
@@ -85,28 +86,32 @@ def load_config() -> AppConfig:
             display_name="Tuhfa Al-Muhtaaj",
             description="Islamic jurisprudence lessons from Tuhfa Al-Muhtaaj",
             source_dir="tuhfa-al-muhtaaj",
-            output_dir="tuhfa-al-muhtaaj"
+            output_dir="tuhfa-al-muhtaaj",
+            arabic_name="تحفة المحتاج"
         ),
         "manthoma": MeetingTypeConfig(
             name="manthoma",
             display_name="Manthoma",
             description="Manthoma lessons",
             source_dir="manthoma", 
-            output_dir="manthoma"
+            output_dir="manthoma",
+            arabic_name="المنظومة"
         ),
         "majma-al-fatawa-bilhind": MeetingTypeConfig(
             name="majma-al-fatawa-bilhind",
             display_name="Majma Al-Fatawa Bilhind",
             description="Majma Al-Fatawa Bilhind sessions",
             source_dir="majma-al-fatawa-bilhind",
-            output_dir="majma-al-fatawa-bilhind"
+            output_dir="majma-al-fatawa-bilhind",
+            arabic_name="مجمع الفتاوى بالهند"
         ),
         "tuhfa-nikah-fatawa-hind": MeetingTypeConfig(
             name="tuhfa-nikah-fatawa-hind",
             display_name="Tuhfa: Kitab al-Nikah + Fatawa al-Hind",
             description="Tuesday lessons: Tuhfat al-Muhtaj, Kitab al-Nikah, and Fatawa al-Hind",
             source_dir="tuhfa-nikah-fatawa-hind",
-            output_dir="tuhfa-nikah-fatawa-hind"
+            output_dir="tuhfa-nikah-fatawa-hind",
+            arabic_name="كتاب النكاح"
         )
     }
 

@@ -1,0 +1,166 @@
+/* Shared styles for the whole site.
+   Each class is a bound book: --leather is its cover, --paper its dyed page. */
+
+:root {
+  --ink: #1b2329;
+  --ink-soft: #505b62;
+  --rubric: #a3202c;
+  --gilt: #dcbc66;
+  --leather: #26343d;
+  --paper: #e9edec;
+  --leaf: #fdfefd;
+  --rule: color-mix(in srgb, var(--leather) 26%, transparent);
+  --read: "Gentium Book Plus", "Amiri", Georgia, serif;
+  --ui: "Alegreya Sans", "Amiri", "Segoe UI", sans-serif;
+  --naskh: "Amiri", "Traditional Arabic", serif;
+}
+.c-tuhfa-al-muhtaaj        { --leather: #12493d; --paper: #e1ece5; }
+.c-manthoma                { --leather: #74203a; --paper: #f2e5e9; }
+.c-majma-al-fatawa-bilhind { --leather: #1d3f7c; --paper: #e3e9f4; }
+.c-tuhfa-nikah-fatawa-hind { --leather: #4c2c63; --paper: #ebe5f1; }
+/* custom properties resolve where declared, so re-derive the rule per class */
+[class*="c-"] { --rule: color-mix(in srgb, var(--leather) 26%, transparent); }
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+body { background: var(--paper); color: var(--ink); font: 400 18px/1.5 var(--ui); min-height: 100vh; }
+a { color: var(--leather); text-underline-offset: 0.18em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 3px solid var(--rubric); outline-offset: 3px; }
+[hidden] { display: none !important; }
+ul, ol { list-style: none; }
+h1, h2, h3, h4 { text-wrap: balance; line-height: 1.15; }
+
+.wrap { width: min(1080px, 100% - 48px); margin-inline: auto; }
+
+/* Home */
+.home .wrap { padding: 72px 0 96px; }
+.intro h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
+.intro p { margin-top: 18px; max-width: 34em; font-size: 1.25rem; color: var(--ink-soft); }
+
+.shelf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin: 56px 0 80px; }
+.book a { display: block; text-decoration: none; color: var(--ink); }
+.cover {
+  display: grid; place-items: center; aspect-ratio: 3 / 4; margin-bottom: 16px;
+  background: url("cover.svg") center / 100% 100% no-repeat, var(--leather);
+  border-radius: 2px 7px 7px 2px;
+  box-shadow: inset 7px 0 8px -5px rgb(0 0 0 / 0.5), 0 14px 22px -14px var(--leather);
+  transition: transform 0.2s ease;
+  container-type: inline-size;
+}
+.cover span { width: 54%; text-align: center; color: var(--gilt); font: 700 15cqi/1.35 var(--naskh); }
+.book a:hover .cover { transform: translateY(-6px); }
+.book-name { font-size: 1.2rem; font-weight: 700; line-height: 1.2; display: block; text-wrap: balance; }
+.book a:hover .book-name { text-decoration: underline; }
+.book p { margin-top: 4px; color: var(--ink-soft); font-size: 1rem; }
+
+.latest h2 { font-size: 1.6rem; font-weight: 800; margin-bottom: 12px; }
+
+/* Lesson lists */
+.lessons li { border-top: 1px solid var(--rule); }
+.lessons a {
+  display: grid; grid-template-columns: 6.5em 1fr; gap: 20px; padding: 15px 0;
+  color: var(--ink); text-decoration: none;
+}
+.lessons time { color: var(--leather); font-weight: 500; font-size: 1rem; line-height: 1.6; font-variant-numeric: lining-nums tabular-nums; }
+.lesson-title { font-size: 1.15rem; font-weight: 700; line-height: 1.35; }
+.second { display: block; font-weight: 400; }
+.lesson-title .second { color: var(--ink-soft); font-size: 1.05rem; margin-top: 2px; }
+.lessons a:hover .lesson-title { color: var(--leather); text-decoration: underline; text-decoration-thickness: 1px; }
+
+/* Class page */
+.band { background: var(--leather); color: #fff; padding: 24px 0 40px; border-bottom: 4px double var(--gilt); }
+.band a { color: #fff; }
+.band-title { display: flex; justify-content: space-between; align-items: end; gap: 40px; margin-top: 40px; }
+.band h1 { font-size: clamp(2rem, 4.6vw, 3.25rem); font-weight: 800; letter-spacing: -0.015em; }
+.band p { margin-top: 10px; font-size: 1.15rem; opacity: 0.86; }
+.band-arabic { color: var(--gilt); font: 700 clamp(2rem, 5vw, 3.5rem)/1.3 var(--naskh); }
+.band .band-arabic { flex-shrink: 0; max-width: 45%; }
+
+.find { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 32px 0 0; }
+.find label { font-weight: 700; }
+.find input {
+  flex: 1 1 260px; max-width: 420px; font: inherit; color: var(--ink); padding: 9px 14px;
+  background: var(--leaf); border: 1px solid var(--leather); border-radius: 3px;
+}
+.find output { color: var(--ink-soft); }
+.month { display: grid; grid-template-columns: 200px 1fr; gap: 32px; margin-top: 44px; }
+.month h2 { font-size: 1.35rem; font-weight: 800; color: var(--rubric); position: sticky; top: 16px; align-self: start; padding-top: 12px; }
+.month:last-of-type { margin-bottom: 96px; }
+.none { padding: 56px 0; font-size: 1.15rem; }
+
+/* Lesson: the text in a ruled frame, its contents in the margin */
+.trail { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 20px 32px; max-width: 1158px; margin-inline: auto; }
+.leaf { display: grid; grid-template-columns: 270px minmax(0, 780px); gap: 44px; justify-content: center; padding: 12px 32px 0; }
+.page {
+  grid-column: 2; background: var(--leaf); min-width: 0;
+  border: 1px solid var(--leather);
+  box-shadow: 0 0 0 5px var(--leaf), 0 0 0 8px var(--gilt), 0 0 0 9px var(--leather);
+}
+.headpiece { background: var(--leather); color: #fff; padding: 32px 56px 36px; border-bottom: 4px double var(--gilt); }
+.headpiece .band-arabic { display: block; font-size: 2.1rem; text-align: right; margin-bottom: 14px; }
+.headpiece h1 { font-size: clamp(1.7rem, 3.4vw, 2.4rem); font-weight: 800; letter-spacing: -0.01em; }
+.headpiece .second { font-size: 0.68em; line-height: 1.3; margin-top: 12px; opacity: 0.9; }
+.headpiece time { display: block; margin-top: 18px; font-size: 1.05rem; opacity: 0.86; }
+
+.margin { position: sticky; top: 24px; align-self: start; max-height: calc(100vh - 48px); overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--rule) transparent; font-size: 1rem; line-height: 1.3; }
+.margin summary { font-weight: 800; font-size: 1.15rem; padding: 4px 0 10px; cursor: pointer; }
+.margin li a { display: block; padding: 5px 10px; text-decoration: none; color: var(--ink); font-weight: 700; border-left: 3px solid var(--rule); }
+.margin .sub a { font-weight: 400; padding-left: 22px; color: var(--ink-soft); }
+.margin a:hover { text-decoration: underline; }
+.margin a[aria-current] { border-left-color: var(--rubric); color: var(--rubric); }
+
+.summary-content { padding: 40px 56px 64px; font: 400 1.0625rem/1.72 var(--read); overflow-wrap: break-word; }
+.summary-content > :first-child { margin-top: 0; }
+.summary-content :is(h1, h2, h3, h4) { font-family: var(--ui); }
+.summary-content :is(h1, h2) { font-size: 1.75rem; font-weight: 800; color: var(--rubric); margin: 2em 0 0.6em; }
+.summary-content h3 { font-size: 1.3rem; font-weight: 700; color: var(--leather); margin: 1.9em 0 0.5em; }
+.summary-content h4 { font-size: 1.12rem; font-weight: 700; margin: 1.5em 0 0.4em; }
+.summary-content :is(h1, h2) + h3 { margin-top: 0.8em; }
+.summary-content p { margin: 0.9em 0; }
+.summary-content :is(ul, ol) { margin: 0.8em 0; padding-left: 1.3em; }
+.summary-content ul { list-style: disc; }
+.summary-content ol { list-style: decimal; }
+.summary-content li { margin: 0.55em 0; padding-left: 0.2em; }
+.summary-content li::marker { color: var(--rubric); }
+.summary-content hr { border: 0; height: 4px; border-block: 1px solid var(--rule); margin: 3em 0; }
+.summary-content hr + :is(h1, h2) { margin-top: 0; }
+.summary-content blockquote { margin: 1.2em 0; padding: 0.4em 1.2em; background: var(--paper); }
+.summary-content :is(code, pre) { font: inherit; background: var(--paper); padding: 0 0.25em; white-space: pre-wrap; }
+
+footer { padding: 48px 32px 64px; text-align: center; font-size: 1.1rem; font-weight: 700; }
+
+@media (max-width: 1020px) {
+  .leaf { grid-template-columns: minmax(0, 780px); gap: 28px; }
+  .page { grid-column: 1; }
+  .trail { max-width: 844px; }
+  .margin { position: static; max-height: none; }
+}
+@media (max-width: 760px) {
+  .wrap { width: calc(100% - 40px); }
+  .home .wrap { padding: 44px 0 64px; }
+  .shelf { grid-template-columns: 1fr 1fr; gap: 32px 20px; margin: 40px 0 56px; }
+  .book-name { font-size: 1.1rem; }
+  .band-title { flex-direction: column-reverse; align-items: start; gap: 8px; margin-top: 24px; }
+  .band .band-arabic { max-width: none; }
+  .month { grid-template-columns: 1fr; gap: 10px; margin-top: 36px; }
+  .month h2 { position: static; padding: 0; }
+  .lessons a { grid-template-columns: 1fr; gap: 0; }
+  .trail { padding: 14px 20px; }
+  .leaf { padding: 8px 14px 0; }
+  .headpiece { padding: 20px 20px 24px; }
+  .headpiece .band-arabic { font-size: 1.7rem; margin-bottom: 8px; }
+  .summary-content { padding: 26px 20px 40px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .cover { transition: none; }
+}
+@media print {
+  body { background: none; }
+  .trail, .margin, footer, .find { display: none; }
+  .leaf { display: block; padding: 0; }
+  .page { border: 0; box-shadow: none; }
+  .headpiece { background: none; color: #000; padding: 0 0 16px; }
+  .headpiece .band-arabic { color: #000; }
+  .summary-content { padding: 16px 0; }
+}
