@@ -1,0 +1,338 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="color-scheme" content="light" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kitab al-Waqf: Trailing Conditions, Guests & Paid Posts (Tuhfa) + Fiqh Academy: Zakat on Shares - December 24, 2026</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+    <style>
+      *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+      html { background: #fafaf9; color: #37352f; color-scheme: light; }
+      body {
+        font-family: Inter, -apple-system, system-ui, 'Segoe UI', Helvetica, sans-serif;
+        font-size: 16px;
+        line-height: 1.55;
+        color: #37352f;
+        background: #fafaf9;
+      }
+
+      /* ── Site Header ── */
+      .site-header {
+        background: #0a1530;
+        padding: 0 32px;
+        height: 56px;
+        display: flex;
+        align-items: center;
+        gap: 8px;
+      }
+      .site-header a {
+        color: #a4a0c8;
+        text-decoration: none;
+        font-size: 14px;
+        font-weight: 500;
+        transition: color 0.12s;
+      }
+      .site-header a:hover { color: #ffffff; }
+      .site-header .sep { color: #3a4a72; font-size: 14px; }
+      .site-header .current {
+        color: #d0ccf0;
+        font-size: 14px;
+        font-weight: 500;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 320px;
+      }
+
+      /* ── Page Header ── */
+      .page-header {
+        background: #0a1530;
+        padding: 36px 32px 48px;
+        border-bottom: 1px solid #1a2a52;
+      }
+      .page-header-inner {
+        max-width: 760px;
+        margin: 0 auto;
+      }
+      .page-header h1 {
+        font-size: clamp(22px, 3.5vw, 32px);
+        font-weight: 600;
+        line-height: 1.2;
+        letter-spacing: -0.5px;
+        color: #ffffff;
+        margin-bottom: 12px;
+      }
+      .session-meta {
+        display: flex;
+        align-items: center;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+      .meta-chip {
+        display: inline-flex;
+        align-items: center;
+        gap: 5px;
+        font-size: 12px;
+        font-weight: 500;
+        color: #a4a0c8;
+        background: rgba(255,255,255,0.06);
+        border: 1px solid rgba(255,255,255,0.10);
+        border-radius: 9999px;
+        padding: 3px 10px;
+      }
+
+      /* ── Content ── */
+      .content-wrapper {
+        max-width: 760px;
+        margin: 0 auto;
+        padding: 48px 32px 80px;
+      }
+
+      /* Markdown content typography */
+      .summary-content {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #37352f;
+      }
+      .summary-content h1 {
+        font-size: 26px;
+        font-weight: 600;
+        letter-spacing: -0.3px;
+        color: #1a1a1a;
+        margin-top: 2.2em;
+        margin-bottom: 0.7em;
+        padding-bottom: 0.3em;
+        border-bottom: 2px solid #e5e3df;
+      }
+      .summary-content h2 {
+        font-size: 21px;
+        font-weight: 600;
+        letter-spacing: -0.2px;
+        color: #1a1a1a;
+        margin-top: 2em;
+        margin-bottom: 0.6em;
+        padding-bottom: 0.25em;
+        border-bottom: 1px solid #e5e3df;
+      }
+      .summary-content h3 {
+        font-size: 18px;
+        font-weight: 600;
+        color: #1a1a1a;
+        margin-top: 1.6em;
+        margin-bottom: 0.5em;
+      }
+      .summary-content h4 {
+        font-size: 15px;
+        font-weight: 600;
+        color: #5d5b54;
+        margin-top: 1.4em;
+        margin-bottom: 0.4em;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+      .summary-content p {
+        margin: 1em 0;
+      }
+      .summary-content ul,
+      .summary-content ol {
+        margin: 1em 0;
+        padding-left: 1.8em;
+      }
+      .summary-content li {
+        margin: 0.45em 0;
+      }
+      .summary-content strong {
+        font-weight: 600;
+        color: #1a1a1a;
+      }
+      .summary-content em {
+        color: #5d5b54;
+      }
+      .summary-content blockquote {
+        border-left: 3px solid #5645d4;
+        padding: 0.6em 0 0.6em 1.2em;
+        margin: 1.2em 0;
+        color: #5d5b54;
+        background: #f4f0fc;
+        border-radius: 0 8px 8px 0;
+      }
+      .summary-content hr {
+        border: none;
+        border-top: 2px solid #e5e3df;
+        margin: 2.5em 0;
+      }
+      .summary-content code {
+        background: #f0eeec;
+        padding: 0.1em 0.35em;
+        border-radius: 4px;
+        font-size: 0.9em;
+        font-family: ui-monospace, 'SF Mono', Menlo, monospace;
+      }
+      .summary-content pre {
+        background: #f0eeec;
+        padding: 1.2em;
+        border-radius: 8px;
+        overflow-x: auto;
+        margin: 1.2em 0;
+      }
+      .summary-content pre code {
+        background: none;
+        padding: 0;
+      }
+      /* first h1/h2 shouldn't have a huge top margin */
+      .summary-content > h1:first-child,
+      .summary-content > h2:first-child,
+      .summary-content > h3:first-child {
+        margin-top: 0;
+      }
+
+      /* ── Footer ── */
+      footer {
+        border-top: 1px solid #e5e3df;
+        padding: 28px 32px;
+        text-align: center;
+        font-size: 13px;
+        color: #a4a097;
+      }
+
+      @media (max-width: 560px) {
+        .site-header, .page-header { padding-left: 20px; padding-right: 20px; }
+        .content-wrapper { padding-left: 20px; padding-right: 20px; }
+        .site-header .current { max-width: 160px; }
+      }
+    </style>
+  </head>
+  <body>
+
+    <header class="site-header">
+      <a href="../../index.html">Islamic Learning Materials</a>
+      <span class="sep">/</span>
+      <a href="../index.html">Sessions</a>
+      <span class="sep">/</span>
+      <span class="current">Kitab al-Waqf: Trailing Conditions, Guests & Paid Posts (Tuhfa) + Fiqh Academy: Zakat on Shares - December 24, 2026</span>
+    </header>
+
+    <div class="page-header">
+      <div class="page-header-inner">
+        <h1>Kitab al-Waqf: Trailing Conditions, Guests & Paid Posts (Tuhfa) + Fiqh Academy: Zakat on Shares - December 24, 2026</h1>
+        <div class="session-meta">
+          <span class="meta-chip">📅 2026-12-24</span>
+          
+          <span class="meta-chip">🕐 15:00</span>
+          
+        </div>
+      </div>
+    </div>
+
+    <div class="content-wrapper">
+      <div class="summary-content"><h2>Overview</h2>
+<p><strong>Book 1 (Tuhfat al-Muhtaj, Kitab al-Waqf, end of the verbal rulings):</strong> the "benefit" about passing a share to those "in his rank who are entitled", waqf on one's <em>mawali</em>, how a condition or exception applies across several groups, what "brothers" includes, conditions about remarriage or poverty, and waqfs for guests, Qur'an reading and paid posts. <strong>Book 2 (Fatawa al-Majma' al-Fiqhi al-Islami al-Duwali):</strong> Resolution 28 (3/4) on zakat on company shares, with discussion. The session also included a question on giving zakat to a repentant debtor, and a review of a draft fatwa on how to sit in prayer.</p>
+<hr>
+<h2>Book 1: Tuhfat al-Muhtaj, Kitab al-Waqf</h2>
+<h3>1. "His Share Passes to Those of His Rank Among the Entitled Beneficiaries"</h3>
+<ul>
+<li>The phrase is from the wording of waqf documents.</li>
+<li><strong>"The entitled" adds a condition; it is not mere emphasis</strong> (adding meaning is better than repeating it). So a person must actually be entitled <strong>at the time of the death</strong> of the one whose share passes, not at the time of the waqf, and not merely "entitled at some future time", since "among the people of the waqf" already covers that.</li>
+<li><strong>"Share" and "entitlement":</strong> do they include a share only potentially held (someone screened out by another)? One side, with al-Subki (who nearly reported agreement of the four imams), al-Bulqini and others, said yes. The other side restricted it to the actual share, as the words first suggest.</li>
+<li>Ibn Hajar, in <em>Sawabigh al-Madad</em>, preferred the second view, and his shaykh returned to it after first ruling the other way. The exception is where the waqif's words show he meant the potential share too.</li>
+</ul>
+<h3>2. A Waqf on His <em>Mawali</em></h3>
+<ul>
+<li>The word covers both the one who freed him and those he freed, voluntarily or as an obligation (e.g. expiation). The yield is divided <strong>per head</strong>; al-Mughni divided it in two halves, one per class.</li>
+<li>A <em>mudabbar</em> and an <em>umm walad</em> do not enter: neither is a <em>mawla</em> at the time of the waqf or of death.</li>
+<li>A weak view voids it as ambiguous. The sounder view treats the shared word like a general one, covering both meanings.</li>
+<li>If only one kind exists, it applies to them. If the other later arises, Ibn al-Naqib said they share, by analogy with a new brother; Abu Zur'a objected that the word here has two different meanings.</li>
+<li>A waqf on freed <em>mawali</em> includes their children however far down, but not their own freedmen. Al-Isnawi's analogy for the upper <em>mawali</em> was answered with the hadith "<em>wala'</em> is a bond like lineage", which covers the manumitter's male relatives.</li>
+</ul>
+<h3>3. A Description or Exception Across Several Groups</h3>
+<ul>
+<li><strong>A description before joined groups applies to all:</strong> "on the needy among my children, grandchildren and brothers."</li>
+<li><strong>A description after them also applies to all:</strong> "on my children and grandchildren, the needy among them." So does an exception joined with <em>wa</em>: "...except those who become sinful" or "who travel".</li>
+<li><strong>A description in the middle</strong> applies to all, all the more so.</li>
+<li>The reason: joined items normally share all qualifications (description, state, condition, exception).</li>
+<li>Al-Isnawi thought a preceding description should not reach all the sentences; the text answers that it is like the middle one. Ibn al-'Imad's claim that Imam al-Haramayn's examples are several separate waqfs is rejected.</li>
+<li>The exception differs from "my slave is free and my wife is divorced, God willing", where it does not reach back without that intention: there a certain right is only removed by something strong, while here the default is no entitlement.</li>
+<li><strong>With <em>thumma</em> or <em>fa</em>:</strong> Ibn Hajar's text limits a trailing condition to the <strong>last</strong> group. Al-Ramli and al-Khatib (and Imam al-Haramayn in <em>al-Burhan</em>) apply it to all, as with <em>wa</em>. All agree <em>bal</em> and <em>lakin</em> are different.</li>
+<li><strong>A long separating speech</strong> also limits it to the last group. No fixed measure is given; custom or the mufti decides.</li>
+<li>Unjoined sentences are treated like joined ones, against one commentator.</li>
+<li><strong>"Sinful" (<em>fisq</em>) here:</strong> a major sin, or persisting in minor ones so that obedience no longer outweighs them. This is not the same as having one's testimony rejected (e.g. for breach of dignity or heedlessness).</li>
+<li><strong>If he repents,</strong> he is entitled from the time of repentance, like the widowed daughter. No waiting year is stated.</li>
+</ul>
+<h3>4. "Brothers" and "Children"</h3>
+<ul>
+<li>"My brothers" does <strong>not</strong> include sisters, since the word has a feminine counterpart. "My children" (<em>awlad</em>) includes both.</li>
+</ul>
+<h3>5. "Unless She Remarries" and "While He Is Poor"</h3>
+<ul>
+<li><strong>A waqf on a wife or <em>umm walad</em> unless she marries:</strong> her right is lost on marrying and does <strong>not</strong> return if she is later divorced or widowed. His aim is that no one succeed him with her.</li>
+<li><strong>A widowed daughter</strong> differs: her entitlement is tied to being in need or widowed, so it returns. Al-Sharaf al-Munawi's ruling that the wife's also returns is rejected.</li>
+<li><strong>A waqf on his son "while he is poor":</strong> if he becomes rich and then poor, al-Isnawi (followed by al-Ramli in <em>al-Nihaya</em>) said he is not entitled, since continuity was broken. Ibn Hajar says he is, because the waqif's aim ties entitlement to poverty. The teacher found Ibn Hajar's view closer.</li>
+</ul>
+<h3>6. Guests, Charity and Qur'an Reading</h3>
+<ul>
+<li><strong>A waqf or bequest for the guest:</strong> whoever arrives, as custom defines, whether he came for the person or happened to pass and needed a safe place. No more than three days; grain is not given unless stipulated; poverty is apparently not required.</li>
+<li>The teacher: Ramadan <em>iftar</em> invitations or gatherings for local people are <strong>not</strong> "guests".</li>
+<li>Whoever is required to read a <em>juz'</em> daily satisfies it with that amount, even in parts and from the text; the "in parts" is questionable.</li>
+<li>"Give its yield in Ramadan (or 'Ashura')": if missed, give it afterwards; but "for the breaking of the fast of those fasting" waits for the next time.</li>
+<li><strong>Reading Ya-Sin at a grave every Friday:</strong> several muftis said it is followed if a period or a yearly yield is set, and otherwise void, like an open-ended monthly bequest. Ibn Hajar: that applies only if linked to death; an ordinary waqf is valid, and the administrator appoints readers who earn it while reading.</li>
+<li>"On so-and-so to do such a thing": Ibn al-Salah: it may be a condition or a recommendation; if unclear it does not block entitlement. Where the work is not normally paid for, such as to read or study, it is a condition.</li>
+<li>Al-Ghazali: "I endow all my properties" means real estate. Ibn Hajar: everything that can validly be endowed.</li>
+</ul>
+<h3>7. Paid Posts and Absence</h3>
+<ul>
+<li>Ibn 'Abd al-Salam: the holder of a post, such as reading, who misses some days is not entitled. (The teacher raised whether this means entirely or only for those days.)</li>
+<li>Al-Nawawi: if he is absent for an excuse such as illness or imprisonment and appoints a substitute, he keeps his entitlement; otherwise not for that period. This is for posts that can be delegated, like teaching, not for studying.</li>
+<li>Some require a substitute of equal standard, not lower.</li>
+<li><strong>Holidays:</strong> as the waqif stipulated, else the settled custom of his time, else the custom where the beneficiaries are.</li>
+<li>A teacher is not paid for one year from another year's yield, even if the first gave nothing. The text calls this questionable and suggests it applies where the waqif's condition or circumstances show it.</li>
+</ul>
+<hr>
+<h2>A Question: Zakat for a Debtor Who Gambled</h2>
+<ul>
+<li>A man borrowed for gambling, has stopped, but does not pray. Can zakat pay his debt?</li>
+<li>A sinner may receive zakat, except for a debt taken for sin, unless he has repented and is believed. <strong>Repenting from one sin and not another is valid</strong> on the relied-upon view.</li>
+<li>But there must be real grounds to believe him. If he may have stopped only for lack of money, doubt is not enough and he is not given.</li>
+</ul>
+<hr>
+<h2>Book 2: Fatawa al-Majma' al-Fiqhi al-Islami al-Duwali</h2>
+<h3>Resolution 28 (3/4): Zakat on Company Shares</h3>
+<p><em>Fourth Session, Jeddah, 18-23 Jumada II 1408 AH (February 6-11, 1988).</em></p>
+<p>1. <strong>Zakat on shares is due from their owners, and the company pays it on their behalf</strong> if its statute says so, or the general assembly decides it, or state law requires it, or the shareholder authorises it.</p>
+<ul>
+<li>The teacher: on our school this works where the statute (which the shareholder accepted) or his own authorisation is the basis. A general assembly decision without each one's permission, or state law alone, does not suffice, unless one accepts later approval of an unauthorised act. If he knows it will be deducted and <strong>intends zakat beforehand</strong>, it counts.</li>
+<li>Ibn Hajar: zakat given to (or taken by force by) the ruler as zakat counts; taxes not taken as zakat do not. Whether this covers a state that only <em>orders</em> companies to pay the poor was left to be checked.</li>
+<li>A student asked about state-licensed charities: a licence is permission to collect, not appointment as the state's agent.</li>
+</ul>
+<p>2. <strong>The company pays as a single individual would,</strong> treating all shareholders' money as one person's for the type of wealth, the threshold (<em>nisab</em>), the rate and so on, on the view that pooling (<em>khulta</em>) applies to all wealth. Shares exempt from zakat are removed: public treasury, general charitable waqf, charities, and non-Muslims. The teacher: a waqf on a named person is liable; one on a general purpose or office is not.</p>
+<p>3. <strong>If the company does not pay,</strong> the shareholders must. If one can work out his share's portion from the accounts, he pays on that basis. If he cannot:</p>
+<ul>
+<li><strong>Held for yearly income:</strong> treated like income-producing assets, following the Academy's Second Session on rented property. No zakat on the share itself, only 2.5% on the income after a year from receiving it, with the usual conditions. The teacher noted the school's detail: one who <em>rents</em> a building in order to sublet it for profit owes trade zakat, while buying it to let does not.</li>
+<li><strong>Held for trade:</strong> trade zakat. When its year comes, pay 2.5% of the market value (or experts' valuation if there is no market) and of any profit.</li>
+</ul>
+<p>4. <strong>If he sells during the year,</strong> the price joins his other money and is paid with it at its year; the buyer pays on the shares he bought as above. The teacher noted shares bought on credit, not with the trade capital itself, start a new year.</p>
+<h3>Discussion</h3>
+<ul>
+<li><strong>Shares in a company that makes wine:</strong> buying in is forbidden even if only part of its business is wine. One who has nevertheless done so pays zakat on the lawful part (juice, dairy); wine money is not owned, so carries no zakat.</li>
+<li>A student asked whether unlawfully gained money could complete a <em>nisab</em> by pooling. No: unlawful money is treated as non-existent, since it must be removed.</li>
+</ul>
+<hr>
+<h2>A Draft Fatwa on Sitting in Prayer</h2>
+<p>A student presented a draft answer on someone able to stand, bow and prostrate but unable to fold the knees to sit between the two prostrations and for <em>tashahhud</em>.</p>
+<ul>
+<li>The teacher judged it sound overall but long: give the summary ruling for the general reader and the evidence for students.</li>
+<li>Those able must <strong>sit fully upright</strong> between the prostrations with calmness; being merely closer to sitting is not enough (al-Nawawi and al-Rafi'i; unlike Abu Hanifa and Malik).</li>
+<li>Uprightness means the seat rests with the back straight, supported by al-Nasa'i's narration of Rifa'a ibn Rafi'.</li>
+<li>A possible objection from Ibn Hajar's wording about losing the name of "sitting" was answered: that concerned standing's substitute, and the explicit statement in its proper place takes priority.</li>
+<li>The session ended when the connection dropped; the rest of the draft, on the levels for one who cannot, was to be sent for review.</li>
+</ul></div>
+    </div>
+
+    <footer>
+      <a href="../index.html" style="color:#5645d4;text-decoration:none;font-weight:500;">← Back to sessions</a>
+    </footer>
+
+  </body>
+</html>
