@@ -63,7 +63,7 @@ def load_config() -> AppConfig:
 
     llm = LlmConfig(
         provider=os.getenv("LLM_PROVIDER", "openai"),
-        openai_api_key=os.getenv("OPENAI_API_KEY", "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"),
+        openai_api_key=os.getenv("OPENAI_API_KEY"),
         openai_model=os.getenv("OPENAI_MODEL", "gpt-5-mini"),
         gemini_api_key=os.getenv("GEMINI_API_KEY"),
         gemini_model=os.getenv("GEMINI_MODEL", "gemini-2.0-flash"),
