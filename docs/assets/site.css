@@ -1,5 +1,5 @@
 /* Shared styles for the whole site.
-   Each class is a bound book: --leather is its cover, --paper its dyed page. */
+   Each class has its own colors: --leather for bands, --paper for the page. */
 
 :root {
   --ink: #1b2329;
@@ -37,21 +37,16 @@ h1, h2, h3, h4 { text-wrap: balance; line-height: 1.15; }
 .intro h1 { font-size: clamp(2.5rem, 6vw, 4.25rem); font-weight: 800; letter-spacing: -0.02em; line-height: 1; }
 .intro p { margin-top: 18px; max-width: 34em; font-size: 1.25rem; color: var(--ink-soft); }
 
-.shelf { display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px; margin: 56px 0 80px; }
-.book a { display: block; text-decoration: none; color: var(--ink); }
-.cover {
-  display: grid; place-items: center; aspect-ratio: 3 / 4; margin-bottom: 16px;
-  background: url("cover.svg") center / 100% 100% no-repeat, var(--leather);
-  border-radius: 2px 7px 7px 2px;
-  box-shadow: inset 7px 0 8px -5px rgb(0 0 0 / 0.5), 0 14px 22px -14px var(--leather);
-  transition: transform 0.2s ease;
-  container-type: inline-size;
+.shelf { display: grid; gap: 6px; margin: 44px 0 72px; }
+.book a {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; column-gap: 32px;
+  padding: 18px 28px; background: var(--leather); color: #fff; text-decoration: none; border-radius: 3px;
+  transition: padding-left 0.18s ease;
 }
-.cover span { width: 54%; text-align: center; color: var(--gilt); font: 700 15cqi/1.35 var(--naskh); }
-.book a:hover .cover { transform: translateY(-6px); }
-.book-name { font-size: 1.2rem; font-weight: 700; line-height: 1.2; display: block; text-wrap: balance; }
-.book a:hover .book-name { text-decoration: underline; }
-.book p { margin-top: 4px; color: var(--ink-soft); font-size: 1rem; }
+.book a:hover { padding-left: 38px; }
+.book-name { font-size: 1.5rem; font-weight: 700; line-height: 1.2; }
+.book-count { text-wrap: balance; font-size: 1.05rem; opacity: 0.86; }
+.book-arabic { grid-column: 2; grid-row: 1 / span 2; color: var(--gilt); font: 700 1.9rem/1.5 var(--naskh); }
 
 .latest h2 { font-size: 1.6rem; font-weight: 800; margin-bottom: 12px; }
 
@@ -138,8 +133,11 @@ footer { padding: 48px 32px 64px; text-align: center; font-size: 1.1rem; font-we
 @media (max-width: 760px) {
   .wrap { width: calc(100% - 40px); }
   .home .wrap { padding: 44px 0 64px; }
-  .shelf { grid-template-columns: 1fr 1fr; gap: 32px 20px; margin: 40px 0 56px; }
-  .book-name { font-size: 1.1rem; }
+  .shelf { margin: 32px 0 52px; }
+  .book a { padding: 14px 18px; column-gap: 16px; }
+  .book a:hover { padding-left: 18px; }
+  .book-name { font-size: 1.25rem; }
+  .book-arabic { font-size: 1.35rem; max-width: 6em; }
   .band-title { flex-direction: column-reverse; align-items: start; gap: 8px; margin-top: 24px; }
   .band .band-arabic { max-width: none; }
   .month { grid-template-columns: 1fr; gap: 10px; margin-top: 36px; }
@@ -153,7 +151,7 @@ footer { padding: 48px 32px 64px; text-align: center; font-size: 1.1rem; font-we
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .cover { transition: none; }
+  .book a { transition: none; }
 }
 @media print {
   body { background: none; }

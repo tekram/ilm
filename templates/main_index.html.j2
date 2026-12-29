@@ -17,10 +17,10 @@
         {% set lessons = pages | selectattr("meeting_type", "equalto", type_name) | list %}
         <li class="book c-{{ type_name }}">
           <a href="{{ t.output_dir }}/index.html">
-            <span class="cover" aria-hidden="true"><span lang="ar" dir="rtl">{{ t.arabic_name or t.display_name }}</span></span>
             <span class="book-name">{{ t.display_name | e }}</span>
+            <span class="book-arabic" lang="ar" dir="rtl">{{ t.arabic_name }}</span>
+            <span class="book-count">{{ lessons | length }} lesson{{ "s" if lessons | length != 1 }}{% if lessons %}, latest {{ lessons[0].start_time | month_name }}{% endif %}</span>
           </a>
-          <p>{{ lessons | length }} lesson{{ "s" if lessons | length != 1 }}{% if lessons %}, latest {{ lessons[0].start_time | month_name }}{% endif %}</p>
         </li>
         {% endfor %}
       </ul>
